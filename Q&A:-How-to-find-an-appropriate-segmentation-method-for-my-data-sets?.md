@@ -1,4 +1,8 @@
 # How to find an appropriate segmentation method for my data sets?
+<p align="center">
+<i>Answer provided on 8th of October 2020.</i>
+</p>
+
 CiliaQ Preparator offers multiple methods to perform image segmentation:
 1. Segmentation based on a standard intensity threshold (e.g. determined by an automatic algorithm)
 2. Using a hysteresis threshold
@@ -15,7 +19,7 @@ Usually, we first try to establish the segmentation based on a standard threshol
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2001.png" width=680>
    <br>
-   <i>maximum-intensity-projection image - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 What do we see in this image?
@@ -31,7 +35,7 @@ We **first** try to solve these issue by normalizing intensities in the image. W
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2002.png" width=680>
    <br>
-   <i>Background-subtracted maximum-intensity-projection image - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>Background-subtracted maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 Next, we try to find a good threshold algorithm and check whether we can find a threshold that allows to separate cilia from background, even though the intensities within cilia largely vary.
@@ -43,7 +47,7 @@ We see that, when using the method *Huang*, many cilia are not continuously dete
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2003.png" width=680>
    <br>
-   <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 With the method *Triangle* it looks much better but we face the problem that some cilia are so bright, that the detection gets them as big blobs. While others are fine and well detected. If we used that threshold algorithm fro segmentation, we will face a lot of bias in the morphological output parameters from CiliaQ.
@@ -51,7 +55,7 @@ With the method *Triangle* it looks much better but we face the problem that som
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2004.png" width=680>
    <br>
-   <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 The method *Li* seems to work best among all thresholding methods. However, still also some background structures and some cilia are discontinuous. With a little bit of editing the analysis pipeline would work.
@@ -59,7 +63,7 @@ The method *Li* seems to work best among all thresholding methods. However, stil
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2005.png" width=680>
    <br>
-   <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 Nonetheles, we can still try a **second**, alternative way to cope with the intensity differences in the image. 
@@ -84,7 +88,7 @@ When CiliaQ Preparator is done, open the generated ...CQP.tif file. You will not
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2008.png" width=680>
    <br>
-   <i>Individual slice of the 3D image segmented using Canny 3D - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>Individual slice of the 3D image segmented using Canny 3D - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 Here we see that the cilia are actually all equally well detected. Some are empty in the core. This happens when the ciliary segmentations touch the Z borders. One could circumvent that during imaging by recording a wider z stack. But one can also ignore this here, because for drawing the ciliary skeletons, CiliaQ allows to blur the image before skeletonization. Blurring will basically fill the gaps later. For example, if we just run this CQP file in CiliaQ and select a Gaussian XY Blur of 2.0 in the Skeletonization settings, you get nice ciliary skeletons in the CQ_SKL_3D output file meaning that the cilia were well tracked.
@@ -92,7 +96,7 @@ Here we see that the cilia are actually all equally well detected. Some are empt
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-09%20SKL_3D.png" width=680>
    <br>
-   <i>3D Skeleton visualization by CiliaQ for the image segmented using Canny 3D - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>3D Skeleton visualization by CiliaQ for the image segmented using Canny 3D - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 Still there are some cilia that lie so close that they are detected as a merged object. These you should cut apart *CiliaQ Editor* into their individual domains (you see in the SKL_3D picture above that such closely connected multiple cilia incorrectly appear as ultra long cilia in the image).
@@ -100,7 +104,7 @@ Still there are some cilia that lie so close that they are detected as a merged 
 <p align="center">
    <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202020-10-08%2009.png" width=680>
    <br>
-   <i>Multiple connected cilia objects in an individual slice of the 3D image segmented using Canny 3D - original image supplied by (c) Eirini Tsekitsidou</i>
+   <i>Multiple connected cilia objects in an individual slice of the 3D image segmented using Canny 3D - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
 Lastly, you can always optimize it further. What you can still try is to play a bit with the Canny settings. E.g. one could try to get finer cilia by reducing the blur in the canny settings but this could also make the cilia objects less connected. One could also play with the alpha from the sobel filter and see whether it gets still better.
