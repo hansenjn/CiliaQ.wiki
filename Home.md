@@ -1,5 +1,5 @@
 # ![CiliaQ](https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/20200618%20CiliaQ%20Logo%20Small.png?raw=true)
-Welcome to the CiliaQ wiki!
+Welcome to the CiliaQ wiki! Please note that construction of the CiliaQ wiki is still in progress - more content and functions of the wiki will soon be realized.
 
 # Q&A: Questions And Answers
 
