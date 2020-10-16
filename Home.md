@@ -8,3 +8,4 @@ We will provide and extend a Questions & Answers section here to help you perfor
 The following Q&As are available right now:
 
 * [How to find an appropriate segmentation method for my data sets?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
+* [How to solve that the Plugin Installer throws a java.io.FileNotFoundException during installation of the CiliaQ plugins?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-that-plugin-installer-throws-FileNotFoundException-during-installation-of-the-CiliaQ-plugins%3F)
