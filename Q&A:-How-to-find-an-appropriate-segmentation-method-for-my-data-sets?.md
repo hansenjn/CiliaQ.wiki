@@ -8,7 +8,7 @@ CiliaQ Preparator offers multiple methods to perform image segmentation:
 2. Using a hysteresis threshold
 3. Using a custom developed method that we coined “Canny3D”
 
-The different methods are described in detail in the CiliaQ preprint (https://doi.org/10.1101/2020.09.28.317065).
+The different methods are described in detail in the CiliaQ publication (https://doi.org/10.1140/epje/s10189-021-00031-y).
 
 In the following, I document how I searched for and optimized the settings for an exemplary image from a CiliaQ User.
 
