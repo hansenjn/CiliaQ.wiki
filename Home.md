@@ -2,6 +2,9 @@
 Welcome to the CiliaQ wiki! Please note that construction of the CiliaQ wiki is an ongoing process and more content and functions of the wiki will soon be realized.
 
 # Tutorials
+## The CiliaQ workflow - running example data sets
+Try analyzing images with CiliaQ in our [example data sets](https://github.com/hansenjn/CiliaQ/tree/master/Examples/), providing images with instructions on how we analyzed them.
+
 ## How to find an appropriate segmentation method for my data sets?
 Here you can learn how you optimize CiliaQ Preparator settings to your image. Follow us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
 * [Example 1: Analysis of a 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
