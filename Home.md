@@ -1,5 +1,7 @@
 # ![CiliaQ](https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/20200618%20CiliaQ%20Logo%20Small.png?raw=true) Wiki
-Welcome to the CiliaQ wiki! Please note that the CiliaQ wiki is a lively platform and more content and functions of the wiki will be realized.
+Welcome to the CiliaQ wiki! You are encountering problem with your own CiliaQ analysis or want to learn more about how to apply CiliaQ? See our [Q&A section](https://github.com/hansenjn/CiliaQ/wiki#qa-question-and-answer) or follow one of our [tutorials](https://github.com/hansenjn/CiliaQ/wiki#tutorials).
+
+_Please note that the CiliaQ wiki is a lively platform and more content and functions of the wiki will be realized._
 
 # Tutorials
 We are currently developing video tutorials and more written tutorials - stay tuned!
