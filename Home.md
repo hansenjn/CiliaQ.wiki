@@ -12,11 +12,13 @@ Learn how you optimize CiliaQ Preparator settings to your image by following us 
 * [Example 1: Analysis of a 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
 * [Example 2: Analysis of a 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
 
-# Q&A: Questions And Answers
+# Q&A: Question And Answer
 We provide Questions & Answers for commonly asked questions to help you perform and optimize your CiliaQ analysis. If you want to submit additional questions of common interest, please let us know (e.g. by e-mail to: jan.hansen (at) uni-bonn.de).
 
-The following Q&As are available right now:
+## Q&As for installations and troubleshooting errors
+* [How to install a new version of a CiliaQ plugin?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-install-a-new-version-of-a-CiliaQ-plugin%3F)
+* [How to solve that the Plugin Installer throws a java.io.FileNotFoundException during installation of the CiliaQ plugins?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-that-plugin-installer-throws-FileNotFoundException-during-installation-of-the-CiliaQ-plugins%3F)
+
+## Q&As for CiliaQ
 * [Most of my analyzed cilia show more than one branch - does this mean tracking of the cilia is incorrect?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Most-of-my-analyzed-cilia-show-more-than-one-branch---what-does-it-mean%3F)
 * [After CiliaQ analysis, some cilia are labeled with grey numbers in the 3D output file. For these cilia, no results appear in the output files. How can I retrieve the results for these cilia?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-After-CiliaQ,-results-for-cilia-labeled-grey-in-the-3D-output-images-are-not-output.-Why%3F)
-* [How to solve that the Plugin Installer throws a java.io.FileNotFoundException during installation of the CiliaQ plugins?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-that-plugin-installer-throws-FileNotFoundException-during-installation-of-the-CiliaQ-plugins%3F)
-* [How to install a new version of a CiliaQ plugin?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-install-a-new-version-of-a-CiliaQ-plugin%3F)
