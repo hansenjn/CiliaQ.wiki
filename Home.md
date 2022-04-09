@@ -14,6 +14,9 @@ Learn how you optimize CiliaQ Preparator settings to your image by following us 
 * [Example 1: Analysis of a 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
 * [Example 2: Analysis of a 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
 
+## Interpreting CiliaQ results / output parameters
+[Here](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters) we provide an overview about the output parameters that you generate with CiliaQ, how to retrieve them from the output file, how they are calculated, and how they can be interpreted.
+
 # Q&A: Question And Answer
 We provide Questions & Answers for commonly asked questions to help you perform and optimize your CiliaQ analysis. If you want to submit additional questions of common interest, please let us know (e.g. by e-mail to: jan.hansen (at) uni-bonn.de).
 
