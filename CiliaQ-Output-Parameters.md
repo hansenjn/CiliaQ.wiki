@@ -32,13 +32,13 @@ What to do with my .txt files?
 A) One option is to simply open the appropriate .txt file and copy-pasting everything into another program, such as excel. When using the CQ.txt file it might look something like this:
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/27991883/162586953-9503b640-85aa-491a-b95a-192651bb98f1.png" width=800px>
+   <img src="https://user-images.githubusercontent.com/27991883/162586953-9503b640-85aa-491a-b95a-192651bb98f1.png" width=600px>
 </p>
 
 In the Results part, columns show different parameters, rows show different cilia. The “ID” is unique for each cilium – it allows to connect the data for the same cilium in the **CQ.txt** file and the **CQl.txt** file. You can also find the IDs in output images, which allows you to look up where the information for the cilium comes from.
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/27991883/162586295-472e032d-d379-418b-a70b-eff3edf93749.png" width=680px>
+   <img src="https://user-images.githubusercontent.com/27991883/162586295-472e032d-d379-418b-a70b-eff3edf93749.png" width=500px>
    <br>
    <i>Images show the identified cilia, labelled with their ID. Left image: “SKL_3D.png” file, right image: “CQ_RP.tif” file</i>
 </p>
@@ -54,7 +54,7 @@ Which parameters are relevant to you will depend on your biological question but
 Another thing to keep in mind is the effect of the Gaussian blur selected in the skeletonization settings in CiliaQ. It affects only skeleton-based parameters (e.g. “centerline” parameters and intensity profiles). Generally, the blur helps eliminate side branches to create more defined cilia but a higher blur will also lead to shorter cilia. You might need to optimize these settings to find those that are suitable for your data. The figure below depicts how different Gaussian blur settings impact cilia parameters. 
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/27991883/162586419-af173e9e-9210-4cfc-81c1-0cbdf795edb8.png" width=800px>
+   <img src="https://user-images.githubusercontent.com/27991883/162586419-af173e9e-9210-4cfc-81c1-0cbdf795edb8.png" width=600px>
    <br>
    Source: Hansen, et al. CiliaQ: a simple, open-source software for automated quantification of ciliary morphology and fluorescence in 2D, 3D, and 4D images. <i>Eur. Phys. J. E_ 44, 18</i> (2021).  <a href="https://doi.org/10.1140/epje/s10189-021-00031-y">doi: 10.1140/epje/s10189-021-00031-y</a>. Licensed under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>.
 </p>
@@ -85,7 +85,7 @@ Another thing to keep in mind is the effect of the Gaussian blur selected in the
 - **Cilia length [μm]**: Measures the shortest path based on the skeleton of each cilium. The skeletonization function reduces each ciliary object to the finest possible line by removing pixels to create the skeleton for each cilium. Note that not every cilium may yield a skeleton: spherical cilia will not reveal a skeleton because in the skeletonization process they are reduced to a point, which has no length. Thus, these spherical cilia will show up blank in the output table. You may edit this in R or Excel by replacing N/A with 0 and adding a small arbitrary value to the length of each cilium if desired. In our analysis, we usually convert NAs to 0s and add the length of one pixel to all length values to also consider spherical cilia in length estimates.
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/27991883/162586617-5d7b323c-01ed-4030-82f4-64553ac72a07.png" width=800px>
+   <img src="https://user-images.githubusercontent.com/27991883/162586617-5d7b323c-01ed-4030-82f4-64553ac72a07.png" width=600px>
    <br>
    <i>Example of skeletonization process for a cilium and a perfectly round object</i>
 </p>
@@ -95,7 +95,7 @@ Another thing to keep in mind is the effect of the Gaussian blur selected in the
 - **Orientation vector x, y, z [μm]**: Determined by the first and last point of the skeleton. The first point is marked in the skeleton output files with a cyan point and is considered as the base of the cilium. The orientation vector has a direction but without a basal stain it is difficult to determine the correct orientation of the cilium. If no basal stain was added and indicated in CiliaQ, the base detected by CiliaQ may not be the actual base of the cilium. You may still draw conclusions from this parameter based on the orientation of the cilia relative to the x, y, or z axis of the image, e.g., by determining the angle between orientation vector and the y axis of the image. 
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/27991883/162586717-1ea1db4f-f19e-4508-96e0-09f3e3429c0d.png" width=300px>
+   <img src="https://user-images.githubusercontent.com/27991883/162586717-1ea1db4f-f19e-4508-96e0-09f3e3429c0d.png" width=250px>
 </p>
 
 - **Cilia bending index**: This index describes how much a cilium is bent – the higher the index the more it is bent. Note that this parameter does not correspond to the mathematical definition of curvature but still it relates to the curvature.
@@ -108,7 +108,7 @@ These parameters are measured in the channels specified by you, depending on how
 - **Profile A, B (Fluorescence intensity profile)**: The values for this parameter are obtained by interpolating the pixels along the centerline of the cilium. This parameter is dependent on the orientation of the cilium. When looking at the **..._SKL_3D.png** output image, the basal part of each cilium as determined by CiliaQ is represented by the cyan dot (see image below). Without a basal stain it is not always clear which tip of the cilium is really the base. However, you can align the cilia by a custom post-hoc analysis in R, for example if you know your protein of interest shows a localization preference.  
 
 <p align="center">
-   <img src="https://user-images.githubusercontent.com/27991883/162586717-1ea1db4f-f19e-4508-96e0-09f3e3429c0d.png" width=300px>
+   <img src="https://user-images.githubusercontent.com/27991883/162586717-1ea1db4f-f19e-4508-96e0-09f3e3429c0d.png" width=250px>
 </p>
 
 - **Average intensity**: This parameter considers all the voxels contained in the entire ciliary volume to determine the average intensity of the signal. It is, therefore, influenced by how broad the mask is. 
