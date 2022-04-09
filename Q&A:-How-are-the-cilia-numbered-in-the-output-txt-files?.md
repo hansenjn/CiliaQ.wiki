@@ -1,4 +1,4 @@
-# How are the cilia numbered in the output txt-files? How can I find specific cilia in the output image more easily?
+# How are the cilia numbered in the output txt-files?
 <p align="center">
 <i>Answer provided by Lilian Fu, in July 2021.</i>
 </p>
