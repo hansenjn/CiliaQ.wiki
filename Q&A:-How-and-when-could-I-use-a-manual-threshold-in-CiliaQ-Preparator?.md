@@ -1,6 +1,6 @@
 # How and when could I use a manual threshold in CiliaQ Preparator?
 <p align="center">
-<i>Answer provided by Lilian Fu, in July 2021.</i>
+<i>Answer provided by Lilian Fu, in July 2021. Updated by Jan N. Hansen.</i>
 </p>
 
 ---
