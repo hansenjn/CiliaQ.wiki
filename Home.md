@@ -6,16 +6,28 @@ _Please note that the CiliaQ wiki is a lively platform and more content and func
 # Tutorials
 We are currently developing video tutorials and more written tutorials - stay tuned!
 
-## The CiliaQ workflow - running example data sets
-Try analyzing images with CiliaQ in our [example data sets](https://github.com/hansenjn/CiliaQ/tree/master/Examples/), providing images with instructions on how to analyze them.
+## The CiliaQ workflow in steps
+1. Installing the software and getting an overview about the CiliaQ workflow
+    - See the written tutorial (soon available)
+    - Watch video tutorial on YouTube (soon available)
+2. CiliaQ Preparator - automatically segmenting cilia from background
+    - See the written tutorial (soon available)
+    - Watch video tutorial on YouTube (soon available)
+    - Extended tutorials:
+        - How to find good CiliaQ Preparator settings for your data set? Learn how you **optimize CiliaQ Preparator settings** to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
+             - [Example 1: A 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
+             - [Example 2: A 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
+3. CiliaQ Editor - editing segmentations
+    - See the written tutorial (soon available)
+    - Watch video tutorial on YouTube (soon available)
+4. CiliaQ - detecting and quantifying cilia from the segmented image and visualizing results
+    - See the written tutorial (soon available)
+    - Watch video tutorial on YouTube (soon available)
+5. Understand the parameters and interpret the results
+    - [Here](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters) we provide a written tutorial on the output parameters that you generate with CiliaQ, how to retrieve them from the output file, how they are calculated, and how they can be interpreted.
 
-## How to find an appropriate segmentation method for my data sets?
-Learn how you optimize CiliaQ Preparator settings to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
-* [Example 1: Analysis of a 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
-* [Example 2: Analysis of a 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
-
-## Interpreting CiliaQ results / output parameters
-[Here](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters) we provide an overview about the output parameters that you generate with CiliaQ, how to retrieve them from the output file, how they are calculated, and how they can be interpreted.
+## Learning CiliaQ analysis - run an example data set
+Try analyzing images with CiliaQ with our [example data sets](https://github.com/hansenjn/CiliaQ/tree/master/Examples/), providing images with instructions on how to analyze them.
 
 # Q&A: Question And Answer
 We provide Questions & Answers for commonly asked questions to help you perform and optimize your CiliaQ analysis. If you want to submit additional questions of common interest, please let us know (e.g. by e-mail to: jan.hansen (at) uni-bonn.de).
