@@ -40,4 +40,4 @@ We provide Questions & Answers for commonly asked questions to help you perform 
 * [Most of my analyzed cilia show more than one branch - does this mean tracking of the cilia is incorrect?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Most-of-my-analyzed-cilia-show-more-than-one-branch---what-does-it-mean%3F)
 * [After CiliaQ analysis, some cilia are labeled with grey numbers in the 3D output file. For these cilia, no results appear in the output files. How can I retrieve the results for these cilia?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-After-CiliaQ,-results-for-cilia-labeled-grey-in-the-3D-output-images-are-not-output.-Why%3F)
 * [How are the cilia numbered in the output txt-files?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-are-the-cilia-numbered-in-the-output-txt-files%3F)
-
+* [How and when could I use a manual threshold in CiliaQ Preparator?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-and-when-could-I-use-a-manual-threshold-in-CiliaQ-Preparator%3F)
