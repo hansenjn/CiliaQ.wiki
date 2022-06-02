@@ -214,7 +214,7 @@ Both ways are explained below:
 * **Save date in output file names:** It is helpful in avoiding that a CiliaQ analyses overwrites already existing CiliaQ results files from a different CiliaQ analysis on the same image. Example: If you want to compare the CiliaQ results obtained by different settings.
 
 * **Save result images for each individual cilium:** It creates a folder containing stack images for each detected cilium. Example: Folder name = name of the analysed image name + suffix “_CQ”.
-   * It is necessary to check this option if you want to look at individual cilia in time-lapse images, as for time-lapse images the common output files will just give averaged results for all cilia. However, if you select this option, you get output files for individual cilia in time lapse images as well. If you do not used time-lapse images, the common output files provide all information for each cilium separately and there is no need to activate this checkbox for standard applications.
+   * It is necessary to check this option if you want to look at individual cilia in time-lapse images, as for time-lapse images the common output files will just give averaged results for all cilia. However, if you select this option, you get output files for individual cilia in time lapse images as well. If you did not use time-lapse images, the common output files provide all information for each cilium separately and there is no need to activate this checkbox for standard applications.
 
 * **Save 3D visualizations for each individual cilium:** It saves 3D visualizations for each individual cilium in the same folder as result images for each individual cilium. Example: Folder name = name of the analyzed image name + suffix “_CQ”
    * Note: 3D visualizations can slow down the analysis pipeline because their generation is time-consuming. If you analyze many cilia and create a 3D projection for each cilium this will take very long.
@@ -237,7 +237,7 @@ CiliaQ always outputs the following files:
 
 --- 
 
-To learn more about the outputs of CiliaQ, visit the next tutorial: 
+To learn more about the **CiliaQ Outputs**, visit the [next tutorial](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters).
 
 --- 
 
