@@ -18,6 +18,7 @@ We provide video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.c
         - How to find good CiliaQ Preparator settings for your data set? Learn how you **optimize CiliaQ Preparator settings** to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
              - [Example 1: A 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
              - [Example 2: A 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
+             - [Example 3: A 3D image acquired from cilia in cell culture whose intensity largely varied (high background signals, low signal to noise ratio)](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Finding-better-segmentation-settings-(Example-3))
 3. CiliaQ Editor - editing segmentations
     - See the written tutorial (soon available)
     - Watch [video tutorial on YouTube](https://youtu.be/MJYeIk_jsCw)
