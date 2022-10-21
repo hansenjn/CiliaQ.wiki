@@ -1,6 +1,7 @@
 # How to find an appropriate segmentation method for my data sets (Example 1)?
-See also a similar Q&A for a different image here: [How to find an appropriate segmentation method for my data sets (Example 2)?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
-
+See also a similar Q&A for a different image here: 
+* [How to find an appropriate segmentation method for my data sets (Example 2)?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
+* [How to find an appropriate segmentation method for my data sets (Example 3)?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Finding-better-segmentation-settings-(Example-3))
 <p align="center">
 <i>Answer provided on 8th of October 2020.</i>
 </p>
