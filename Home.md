@@ -37,6 +37,7 @@ We provide Questions & Answers for commonly asked questions to help you perform 
 ## Q&As for installations and troubleshooting errors
 * [How to install a new version of a CiliaQ plugin?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-install-a-new-version-of-a-CiliaQ-plugin%3F)
 * [How to solve that the Plugin Installer throws a java.io.FileNotFoundException during installation of the CiliaQ plugins?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-that-plugin-installer-throws-FileNotFoundException-during-installation-of-the-CiliaQ-plugins%3F)
+* [How to solve java.lang.NullPointerException in CiliaQ Preparator?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-java.lang.NullPointerException-in-CiliaQ-Preparator%3F)
 
 ## Q&As for CiliaQ
 * [Most of my analyzed cilia show more than one branch - does this mean tracking of the cilia is incorrect?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Most-of-my-analyzed-cilia-show-more-than-one-branch---what-does-it-mean%3F)
