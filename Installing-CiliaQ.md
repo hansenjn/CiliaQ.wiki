@@ -1,10 +1,25 @@
-CiliaQ is a plugin for ImageJ and thus, it requires the installation of [ImageJ](https://imagej.net/Downloads) (tested on versions 1.51r, 1.51u, and 1.52i) or ideally, the ImageJ distribution [Fiji](https://imagej.net/Fiji/Downloads) (tested with Fiji including ImageJ version 1.51r) on your computer.
+## System requirements
+CiliaQ is a plugin for ImageJ and thus, it requires the installation of ImageJ (tested on versions 1.51n, 1.51r, 1.51u, 1.52i) or the ImageJ distribution Fiji on your computer (see below).
 
+### Hardware requirements
+ImageJ/FIJI does not require any specific hardware and can also run on low-performing computers. However, a RAM is required that allows to load one image sequence that you aim to analyze into your RAM at least twice. ImageJ does not require any specific graphics card. The speed of the analysis depends mainly on the processor speed. Only the generation of 3D visualizations, an optional function of CiliaQ, will use the graphics card of the computer.
+
+### Operating system
+The ImageJ plugins were developed and tested on Windows 8.1, Windows 10, and macOS Catalina (version 10.15.6). ImageJ is also available for Linux operating systems, where the ImageJ plugins and Java software in theory can be equally run.
+
+### Installing FIJI / ImageJ to your computer
+ImageJ/FIJI is open-source, freely available software that can be downloaded [here](https://imagej.net/downloads). If all your images to be analyzed are .tif files, we recommend you to use a pure "ImageJ" for the CiliaQ analysis, since CiliaQ is slightly faster on ImageJ than on FIJI. If your images are stored as "raw" microscopy files (e.g., ".oib", ".czi", ".nd2", ".lif"), you should use FIJI (at least for CiliaQ Preparator) since when used in FIJI CiliaQ Preparator can read these custom microscopy file formats using FIJI's Bioformats integration.
+
+To install ImageJ / FIJI, you only need to download the distribution of your choice and fitting to your Operating system and extract the software directory from the downloaded archive.
+
+On Mac OS, do not place the ImageJ / FIJI application into the "Applications" folder. Instead place it somewhere else than in the *Applications* folder, i.e. to the *desktop* or the *documents* directory. Thereby you can avoid [an issue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-that-plugin-installer-throws-FileNotFoundException-during-installation-of-the-CiliaQ-plugins%3F) that might otherwise appear later.
+
+---
+
+## Installing CiliaQ
 Once you have an instance of FIJI or ImageJ running on your computer, you can install CiliaQ. There are two ways for installing CiliaQ:
 1. Via the update manager of FIJI / ImageJ2. To do this scroll down to heading 1. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#1-installing-ciliaq-to-fiji--imagej2)
 2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually).
-
----
 
 ### 1. Installing CiliaQ to FIJI / ImageJ2
 Since December 2022, CiliaQ can be simply installed through FIJIs update manager. This also ensures that you always get the latest CiliaQ release when you update your FIJI / ImageJ2. Pursue the installation as follows:
