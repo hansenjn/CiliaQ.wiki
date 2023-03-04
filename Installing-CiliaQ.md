@@ -2,7 +2,7 @@ CiliaQ is a plugin for ImageJ and thus, it requires the installation of [ImageJ]
 
 Once you have an instance of FIJI or ImageJ running on your computer, you can install CiliaQ. There are two ways for installing CiliaQ:
 1. Via the update manager of FIJI / ImageJ2. To do this scroll down to heading 1. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#1-installing-ciliaq-to-fiji--imagej2)
-2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually)
+2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually).
 
 ---
 
@@ -69,7 +69,7 @@ Use these installation instructions if ...
 - you cannot access the internet from your FIJI/ImageJ distribution
 - you do not want to use the update manager
 
-Perform the installation as follows:
+Perform the installation as follows (we also show this type of installing CiliaQ in a [video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w) - note, however, that the video is not fully up to date while the written guide is more up to date):
 - Download the ImageJ plugins directly from the release pages of the individual repositories - Download the newest releases and download only the .jar files from these releases:
    - [CiliaQ_Preparator](https://github.com/hansenjn/CiliaQ_Preparator/releases)
    - [CiliaQ_Editor](https://github.com/hansenjn/CiliaQ_Editor/releases)
