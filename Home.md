@@ -8,7 +8,9 @@ We provide video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.c
 
 ## The CiliaQ workflow in steps
 1. Installing the software and getting an overview about the CiliaQ workflow
-    - See this [tutorial](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ)
+    - To install CiliaQ follow this [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ)
+    - Watch [this video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w)
+        - Note: Since we generated the video, a new / better way to install the ImageJ 3D Suite has been become available. Please follow the [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ) for installing CiliaQ. The video tutorial, however, also introduces CiliaQ and thus, may still be helpful.
 2. CiliaQ Preparator - automatically segmenting cilia from background
     - See the written tutorial (soon available)[
     - Watch [video tutorial on YouTube](https://youtu.be/2H-jR04kPqY)
