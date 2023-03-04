@@ -2,6 +2,9 @@
 <i>Answer provided on 4th of March 2023.</i>
 </p>
 
+Note that this Q&A is also similar to the following Q&A, which you may also want to read:
+- [After CiliaQ analysis, some cilia are labeled with grey numbers in the 3D output file. For these cilia, no results appear in the output files. How can I retrieve the results for these cilia?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-After-CiliaQ,-results-for-cilia-labeled-grey-in-the-3D-output-images-are-not-output.-Why%3F)
+
 ---
 
 By default CiliaQ is set to "additionally exclude cilia touching x or y or z borders". Since in a 2D image all objects "touch" the z borders as it has just one plane, CiliaQ by default will exclude all cilia from the results file. The results file then looks e.g. as follows:
