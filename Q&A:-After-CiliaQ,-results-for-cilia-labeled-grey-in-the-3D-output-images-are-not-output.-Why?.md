@@ -1,4 +1,3 @@
-# CiliaQ: Results for cilia labeled with grey numbers in the 3D files are missing.
 Question: "Once I have finished running my images through CiliaQ, some of the cilia turn out grey in the 3D output file and I cannot see results for their IDs in the text-files provided. Do you know of a way to make sure all of the cilia are recognised?"
 
 <p align="center">
