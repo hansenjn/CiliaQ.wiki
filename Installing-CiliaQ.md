@@ -85,10 +85,10 @@ Use these installation instructions if ...
 - you do not want to use the update manager
 
 Perform the installation as follows (we also show this type of installing CiliaQ in a [video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w) - note, however, that the video is not fully up to date while the written guide is more up to date):
-- Download the ImageJ plugins directly from the release pages of the individual repositories - Download the newest releases and download only the .jar files from these releases:
-   - [CiliaQ_Preparator](https://github.com/hansenjn/CiliaQ_Preparator/releases)
-   - [CiliaQ_Editor](https://github.com/hansenjn/CiliaQ_Editor/releases)
-   - [CiliaQ](https://github.com/hansenjn/CiliaQ/releases)
+- Download the ImageJ plugins directly from the release pages of the individual repositories - Download the latest releases and download only the .jar files from these releases:
+   - [CiliaQ_Preparator](https://github.com/hansenjn/CiliaQ_Preparator/releases/latest)
+   - [CiliaQ_Editor](https://github.com/hansenjn/CiliaQ_Editor/releases/latest)
+   - [CiliaQ](https://github.com/hansenjn/CiliaQ/releases/latest)
 
 <p align="center">
    <img src="https://user-images.githubusercontent.com/27991883/205485343-8ed2ed25-9813-48b5-8b01-cf2bb1e3a814.PNG" width=500>
