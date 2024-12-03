@@ -40,12 +40,30 @@ We provide Questions & Answers for commonly asked questions to help you perform 
 * [How to solve java.lang.NullPointerException in CiliaQ Preparator?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-java.lang.NullPointerException-in-CiliaQ-Preparator%3F)
 
 ## Q&As for CiliaQ
-* [Most of my analyzed cilia show more than one branch - does this mean tracking of the cilia is incorrect?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Most-of-my-analyzed-cilia-show-more-than-one-branch---what-does-it-mean%3F)
-* [After CiliaQ analysis, some cilia are labeled with grey numbers in the 3D output file. For these cilia, no results appear in the output files. How can I retrieve the results for these cilia?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-After-CiliaQ,-results-for-cilia-labeled-grey-in-the-3D-output-images-are-not-output.-Why%3F)
-* [How are the cilia numbered in the output txt-files?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-are-the-cilia-numbered-in-the-output-txt-files%3F)
-* [How and when could I use a manual threshold in CiliaQ Preparator?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-and-when-could-I-use-a-manual-threshold-in-CiliaQ-Preparator%3F)
-* [When I run CiliaQ on a 2D image I cannot see a single cilium in the output results files. Why?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-When-I-run-CiliaQ-on-a-2D-image,-the-results-files-are-missing-results.-Why%3F)
-* [For some cilia, I obtain no cilium length value, with the # of found skeletons value equal to 0. Why? And how to fix it?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Some-cilia-have-no-cilium-length-value.-Why%3F) (This answer also provides insight into how the cilium length is measured and why the cilium length measurements by CiliaQ may be a little bit shorter than manual measurements)
-* [The detected ciliary objects (```_RP_3D.tif``` file) are much wider and deformed compared to how I see the cilia in the image? Why?](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F)
-* I am using non-confocal epifluorescence microscopy and get wrong length estimates. What could be the reason? Please read [this Q&A](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F) to see how to deal with off-focus blur in such images and set appropriate segmentation settings.
-* What should I consider when I analyze images from a non-confocal fluorescent microscope? Please read [this Q&A](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F) to see how to deal with off-focus blur in such images and set appropriate segmentation settings.
+### Most of my analyzed cilia show more than one branch - does this mean tracking of the cilia is incorrect?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Most-of-my-analyzed-cilia-show-more-than-one-branch---what-does-it-mean%3F).
+
+### After CiliaQ analysis, some cilia are labeled with grey numbers in the 3D output file. For these cilia, no results appear in the output files. How can I retrieve the results for these cilia?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-After-CiliaQ,-results-for-cilia-labeled-grey-in-the-3D-output-images-are-not-output.-Why%3F).
+
+### How are the cilia numbered in the output txt-files?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-are-the-cilia-numbered-in-the-output-txt-files%3F).
+
+### How and when could I use a manual threshold in CiliaQ Preparator?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-and-when-could-I-use-a-manual-threshold-in-CiliaQ-Preparator%3F).
+
+### When I run CiliaQ on a 2D image I cannot see a single cilium in the output results files. Why?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-When-I-run-CiliaQ-on-a-2D-image,-the-results-files-are-missing-results.-Why%3F).
+
+### For some cilia, I obtain no cilium length value, with the # of found skeletons value equal to 0. Why? And how to fix it?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Some-cilia-have-no-cilium-length-value.-Why%3F) (This answer also provides insight into how the cilium length is measured and why the cilium length measurements by CiliaQ may be a little bit shorter than manual measurements).
+
+### The detected ciliary objects (```_RP_3D.tif``` file) are much wider and deformed compared to how I see the cilia in the image? Why?
+Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F).
+
+### I am using non-confocal epifluorescence microscopy and get wrong length estimates. What could be the reason?
+Read [this related wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F) to see how to deal with off-focus blur in such images and set appropriate segmentation settings.
+
+### What should I consider when I analyze images from a non-confocal fluorescent microscope?
+Read [this related wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F) to see how to deal with off-focus blur in such images and set appropriate segmentation settings.
+
