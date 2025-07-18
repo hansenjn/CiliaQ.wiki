@@ -45,6 +45,9 @@ Read [this related wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-sh
 ### Should I use 2D or 3D imaging?
 Read [this related wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-should-I-set-up-my-microscope-for-creating-images-for-CiliaQ-analysis%3F).
 
+### Do I need to preprocess my data for CiliaQ analysis (export as .tif, split channels)?
+No, thanks to FIJI's inbuilt bioformats tool, CiliaQ can directly process raw microscopy files (e.g., .lif, .nd2, .czi) or .tif files. CiliaQ can process multi-channel, multi-z-plane (multi-slice), and/or multi-frame (time point) stacks and analyze cilium intensity across multiple channels in the image. It is optimal to run CiliaQ right on those raw files.
+
 ## Q&As for installations and troubleshooting technical errors
 ### How to install a specific version of a CiliaQ plugin?
 Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-install-a-specific-version-of-a-CiliaQ-plugin%3F)
@@ -54,9 +57,6 @@ Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-t
 Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-solve-java.lang.NullPointerException-in-CiliaQ-Preparator%3F)
 
 ## Q&As for improving and understanding analyses with CiliaQ
-### Do I need to preprocess my data for CiliaQ analysis (export as .tif, split channels)?
-No, thanks to FIJI's inbuilt bioformats tool, CiliaQ can directly process raw microscopy files (e.g., .lif, .nd2, .czi) or .tif files. CiliaQ can process multi-channel, multi-z-plane (multi-slice), and/or multi-frame (time point) stacks and analyze cilium intensity across multiple channels in the image. It is optimal to run CiliaQ right on those raw files.
-
 ### Most of my analyzed cilia show more than one branch - does this mean tracking of the cilia is incorrect?
 Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Most-of-my-analyzed-cilia-show-more-than-one-branch---what-does-it-mean%3F).
 
