@@ -102,7 +102,8 @@ Also, if your image background values are actually "0" (e.g., when using microsc
 
 ### How can I clean CiliaQ output data (e.g., delete false-positives such as mitotic spindles or cytokinetic bridges)?
 Since Summer 2025, there is an additional plugin available that assists you in "cleaning" CiliaQ output files, i.e., removing false positives such as mitotic spindles or cytokinetic bridges in images resulting from stainings for acetylated tubulin as a cilia marker. The plugin was developed by the Pazour lab. Check out their publication for more details: 
-> Jeffrey J Anuszczyk, Michael W Stuck, Thibaut Eguether, Gregory J Pazour. DeleteROI for Cleaning CiliaQ Output of Non-ciliary Contamination. *MicroPubl Biol*. **2025**. Aug 14:2025. DOI: [10.17912/micropub.biology.001670](doi.org/10.17912/micropub.biology.001670)
+
+> Jeffrey J Anuszczyk, Michael W Stuck, Thibaut Eguether, Gregory J Pazour. DeleteROI for Cleaning CiliaQ Output of Non-ciliary Contamination. *MicroPubl Biol*. **2025**. Aug 14:2025. DOI: [10.17912/micropub.biology.001670](https://dx.doi.org/10.17912/micropub.biology.001670)
 
 
 
