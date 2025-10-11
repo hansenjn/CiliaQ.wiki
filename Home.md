@@ -106,5 +106,7 @@ Since Summer 2025, there is an additional plugin available that assists you in "
 
 > Jeffrey J Anuszczyk, Michael W Stuck, Thibaut Eguether, Gregory J Pazour. DeleteROI for Cleaning CiliaQ Output of Non-ciliary Contamination. *MicroPubl Biol*. **2025**. Aug 14:2025. DOI: [10.17912/micropub.biology.001670](https://dx.doi.org/10.17912/micropub.biology.001670)
 
-
+### How can I simply explore CiliaQ output files and summarize results?
+In 2025, we additionally introduced CiliaQ Explorer, a python based software to load CiliaQ output files, run automatic quality control, and create first overview plots and statistics. For more details see the STAR Protocols publication introducing CiliaQ Explorer:
+> Burgdorf D, Yüksel S, Sieckmann K, Hansen JN, Wachten D, Jurisch-Yaksi N. Protocol for measuring cilium length using 3D confocal fluorescence microscopy, CiliaQ software, and a quality control pipeline. *STAR Protoc*. **2025** Oct 8;6(4):104128. doi: [10.1016/j.xpro.2025.104128](https://doi.org/10.1016/j.xpro.2025.104128).
 
