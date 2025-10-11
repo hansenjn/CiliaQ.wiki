@@ -27,6 +27,7 @@ We provide video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.c
     - Watch [video tutorial on YouTube](https://www.youtube.com/watch?v=5xMBitze0wA)
 5. Understand the parameters and interpret the results
     - [Here](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters) we provide a written tutorial on the output parameters that you generate with CiliaQ, how to retrieve them from the output file, how they are calculated, and how they can be interpreted.
+    - Additionally, in 2025, we introduced CiliaQ Explorer, which can help you simply explore your results and perform quality control as well as statistics on them. For more details read [Burgdorf et al., 2025](https://doi.org/10.1016/j.xpro.2025.104128) and see the [CiliaQ Explorer github repository](https://github.com/burgdorfd/CiliaQ-Explorer).
 
 ## Learning CiliaQ analysis - run an example data set
 Try analyzing images with CiliaQ with our [example data sets](https://github.com/hansenjn/CiliaQ/tree/master/Examples/), providing images with instructions on how to analyze them.
