@@ -18,8 +18,8 @@ On Mac OS, do not place the ImageJ / FIJI application into the "Applications" fo
 
 ## Installing CiliaQ
 Once you have an instance of FIJI or ImageJ running on your computer, you can install CiliaQ. There are two ways for installing CiliaQ:
-1. Via the update manager of FIJI / ImageJ2. To do this scroll down to heading 1. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#1-installing-ciliaq-to-fiji--imagej2)
-2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](https://github.com/hansenjn/CiliaQ/wiki/_new#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually).
+1. Via the update manager of FIJI / ImageJ2. To do this scroll down to heading 1. or click [here](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ/#1-installing-ciliaq-to-fiji--imagej2)
+2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ/#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually).
 
 ### 1. Installing CiliaQ to FIJI / ImageJ2
 Since December 2022, CiliaQ can be simply installed through FIJIs update manager. This also ensures that you always get the latest CiliaQ release when you update your FIJI / ImageJ2. Pursue the installation as follows:
