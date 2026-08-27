@@ -45,7 +45,22 @@ In the Results part, columns show different parameters, rows show different cili
 
 You may then want to copy the values for a column of your parameter of interest into a program like GraphPad Prism or visualize them directly using Excel.
 
-B) If copy-pasting each individual file seems like a bit of a hassle you can also feed the .txt file into an R script instead (-> see [R Scripts](https://github.com/hansenjn/CiliaQ/tree/master/R%20Scripts)`) to help better organize, adjust and visualize the data.
+**B)** A more convenient option is to load your .txt files into **CiliaQ Explorer**, a Python-based extension developed by Daniel Burgdorf. It reads the CiliaQ output files directly, groups your data by condition, runs a quality control pipeline that flags outliers and warns you when results obtained with different CiliaQ versions are about to be pooled, and generates plots and statistics. CiliaQ Explorer is available at [CiliaQ Explorer](https://github.com/burgdorfd/CiliaQ-Explorer) and is described in [Burgdorf et al., STAR Protocols, 2025](https://doi.org/10.1016/j.xpro.2025.104128). Please cite this protocol if you use it.
+
+C) If you prefer to work in R, you can also feed the .txt files into an R script (-> see [R Scripts](https://github.com/hansenjn/CiliaQ/tree/master/R%20Scripts)) to help better organize, adjust and visualize the data. Note that these scripts stem from the early years of CiliaQ.
+
+#### Counting cilia and cells (from CiliaQ v0.2.0 on, soon available on FIJI update)
+
+(if basal body channel and segmentation was available)
+
+If basal body detection was used, the header of the CQ.txt file reports the number of detected cilia (`of total #:`) and the number of detected basal body objects (`of total #BB:`). If you used this channel for a nuclear stain, the latter corresponds to the number of cells in the image.
+
+Do not count the rows of the results table to obtain the number of cilia. Depending on your selection for the exclusion based on basal-body-to-cilium linking, basal bodies to which no cilium could be assigned are added to the table as additional rows. Such a row contains the basal body coordinates and intensities, but all ciliary parameters remain empty, and the ID of this object is labelled in white at the position of the basal body in the output images.
+
+ - If you selected *nothing based on BB-cilia-linking* or *cilia without BBs*, basal bodies without a cilium are added as such rows.
+ - If you selected *BBs without cilia* or *cilia without BBs and BBs without cilia*, they are not added and are counted in `#BBs excluded:` instead.
+
+To obtain the fraction of ciliated cells, you therefore either subtract `#BBs excluded:` from `of total #BB:`, or count the rows that contain both ciliary and basal body values (depending on your settings).
 
 ## Explanation of the different parameters
 
