@@ -4,7 +4,9 @@ Welcome to the CiliaQ wiki! You are encountering problem with your own CiliaQ an
 _Please note that the CiliaQ wiki is a lively platform and more content and functions of the wiki will be realized._
 
 # Tutorials
-We provide video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.com/channel/UCnox6ECmgSnw4HeT7Ig3s7A) and written tutorials here in the Wiki. More tutorials will be developed soon - stay tuned!
+Since 2026, you can get help from an AI assistant with the [CiliaQ LLM Kit](https://github.com/hansenjn/CiliaQ-LLM-Kit).
+
+We have created video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.com/channel/UCnox6ECmgSnw4HeT7Ig3s7A) and written tutorials here in the Wiki. Most of these are by now a bit out-dated but still provide the core CiliaQ concepts. We will rework the wiki during 2026-2027 to provide guidance with the most recent tools.
 
 ## The CiliaQ workflow in steps
 1. Installing the software and getting an overview about the CiliaQ workflow
