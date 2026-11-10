@@ -25,7 +25,7 @@ We have created video tutorials on our [CiliaQ YouTube Channel](https://www.yout
     - See the written tutorial (soon available)
     - Watch [video tutorial on YouTube](https://youtu.be/MJYeIk_jsCw)
 4. CiliaQ - detecting and quantifying cilia from the segmented image and visualizing results
-    - See the [written tutorial](https://github.com/hansenjn/CiliaQ/wiki/Step-3---CiliaQ---Detecting-and-quantifying-cilia-from-the-segmented-image)
+    - See the [written tutorial](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ)
     - Watch [video tutorial on YouTube](https://www.youtube.com/watch?v=5xMBitze0wA)
 5. Understand the parameters and interpret the results with your own custom workflow or using CiliaQ Explorer
     - [Here](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters) we provide a written tutorial on the output parameters that you generate with CiliaQ, how to retrieve them from the output file, how they are calculated, and how they can be interpreted.
