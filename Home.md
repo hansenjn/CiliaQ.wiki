@@ -14,13 +14,16 @@ We have created video tutorials on our [CiliaQ YouTube Channel](https://www.yout
     - Watch [this video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w)
         - Note: Since we generated the video, a new / better way to install the ImageJ 3D Suite has been become available. Please follow the [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ) for installing CiliaQ. The video tutorial, however, also introduces CiliaQ and thus, may still be helpful.
 2. CiliaQ Preparator - automatically segmenting cilia from background
-    - See the written tutorial (soon available)[
-    - Watch [video tutorial on YouTube](https://youtu.be/2H-jR04kPqY)
+    - Written tutorial (soon available)
+    - [Video tutorial on YouTube](https://youtu.be/2H-jR04kPqY)
+    - Settings-specific guides (soon we will offer more of those guides):
+        - Why and how to use [hysteresis threshold in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Hysteresis-threshold-in-CiliaQ-Preparator).
     - Extended tutorials:
         - How to find good CiliaQ Preparator settings for your data set? Learn how you **optimize CiliaQ Preparator settings** to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
              - [Example 1: A 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
              - [Example 2: A 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
              - [Example 3: A 3D image acquired from cilia in cell culture whose intensity largely varied (high background signals, low signal to noise ratio)](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Finding-better-segmentation-settings-(Example-3))
+
 3. CiliaQ Editor - editing segmentations
     - See the written tutorial (soon available)
     - Watch [video tutorial on YouTube](https://youtu.be/MJYeIk_jsCw)
