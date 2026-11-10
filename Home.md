@@ -112,3 +112,9 @@ Since Summer 2025, there is an additional plugin available that assists you in "
 In 2025, we additionally introduced CiliaQ Explorer, a python based software to load CiliaQ output files, run automatic quality control, and create first overview plots and statistics. For more details see the STAR Protocols publication introducing CiliaQ Explorer:
 > Burgdorf D, Yüksel S, Sieckmann K, Hansen JN, Wachten D, Jurisch-Yaksi N. Protocol for measuring cilium length using 3D confocal fluorescence microscopy, CiliaQ software, and a quality control pipeline. *STAR Protoc*. **2025** Oct 8;6(4):104128. doi: [10.1016/j.xpro.2025.104128](https://doi.org/10.1016/j.xpro.2025.104128).
 
+### My image has a low resolution an thus, my cilia are only 1–3 pixels wide and often break into pieces in CiliaQ. How can we improve this?
+At low resolution (e.g. tissue scans at about 1 µm per pixel) a cilium is only 1–3 pixels wide and 2-15 pixels long. **Upscaling the images 2–3× before the Preparator can help** (*Image › Scale…*, bilinear or bicubic interpolation, all planes). Upscaling adds no information, but it gives the detectors more pixels across each cilium to "better connect" cilia. Consider to adjust all scale dependent parameters (e.g., radii, diameters) in CiliaQ Preparator and CiliaQ accordingly for the upscaled image, and
+check under *Image › Properties* that the pixel size was scaled too, so CiliaQ's µm values stay right. Memory and run
+time grow with the pixel count (9× in 2D at 3×).
+
+
