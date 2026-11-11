@@ -17,7 +17,8 @@ We have created video tutorials on our [CiliaQ YouTube Channel](https://www.yout
     - Written tutorial (soon available)
     - [Video tutorial on YouTube](https://youtu.be/2H-jR04kPqY)
     - Settings-specific guides (soon we will offer more of those guides):
-        - Why and how to use [hysteresis threshold in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Hysteresis-threshold-in-CiliaQ-Preparator).
+        - Why, when, and how to use [hysteresis threshold in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Hysteresis-threshold-in-CiliaQ-Preparator).
+        - Why, when, and how to use [Canny 3D in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Canny-3D-in-CiliaQ-Preparator).
     - Extended tutorials:
         - How to find good CiliaQ Preparator settings for your data set? Learn how you **optimize CiliaQ Preparator settings** to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
              - [Example 1: A 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
