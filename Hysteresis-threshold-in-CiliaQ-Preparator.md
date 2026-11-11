@@ -9,15 +9,18 @@ one drops the specks but makes the cilia thin or breaks dim ones into pieces.
 
 **Metaphorical explanation**: Think of the image as a landscape where brightness is height. The low threshold is a water level: everything sticking out of the water is an island, and that sets each island's outline. The high threshold is a mountain height: only islands with at least one peak above it are kept. Small, flat islands (specks) are removed; the kept islands keep their full coastline.
 
+The idea of hysteresis thresholding comes from the Canny edge detector (Canny, 1986), which CiliaQ also offers as
+[Canny 3D](Canny-3D-in-CiliaQ-Preparator).
+
 **Requirements:** the 3D ImageJ Suite must be installed in Fiji (*Help › Update…*, update site "3D ImageJ Suite"). If you followed our guide [Installing CiliaQ](Installing-CiliaQ), it is already installed. The Preparator checks for it before it starts.
 
 ## How it works in CiliaQ Preparator
 
 1. Both thresholds are determined on the **preprocessed** image (e.g., after the blur and background subtraction as set up in the
    main dialog), with the main dialog's stack handling (see below) and, if set, for every time step.
-2. The *3D Hysteresis Thresholding* of the 3D ImageJ Suite keeps every region above the low threshold that contains
-   a voxel above the high one. Voxels above the low threshold that touch each other, also across planes, form one region:
-   regions are connected **in 3D**.
+2. The *3D Hysteresis Thresholding* of the 3D ImageJ Suite (Ollion et al., 2013, [doi](https://doi.org/10.1093/bioinformatics/btt276))
+   keeps every region above the low threshold that contains a voxel above the high one. Voxels above the low threshold that touch each
+   other, also across planes, form one region: regions are connected **in 3D**.
 
 **The figures** show one stack twice: the whole field on top (maximum projection), an inset with side views below.
 Each colour marks one separate object, as CiliaQ counts them; the colours carry no other meaning.
