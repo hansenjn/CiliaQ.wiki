@@ -51,8 +51,8 @@ high threshold, each with three different preprocessing settings and two stack h
 masks with 12 cilia that we traced by hand. Triangle / Otsu gave good masks in 4 of these 6 combinations, more than
 any other pair. With Yen, MaxEntropy or RenyiEntropy as the high threshold, dim cilia or dim pieces of cilia were
 missing from the masks, because no part of them reached the high threshold. The preprocessing that gave good masks
-with the most pairs (10 of 48) was a median filter of 1, a pre-blur of 3 and *Subtract Background* with a radius of
-25. So, start with Triangle / Otsu and preprocessing involving median, pre-blut, and Subtract Background. The exact radii used in preprocessing may need tailoring to your data, especially if the pixel size in your images is different from the stack shown here; for comparions, in the stack of the figures the pixel size was 0.07 µm.
+with the most pairs (10 of 48) was a median filter of 1, a pre-blur of 3 and *Subtract Background* with a radius
+of 25. So, start with Triangle / Otsu and preprocessing involving median, pre-blur, and *Subtract Background*. The exact radii used in preprocessing may need tailoring to your data, especially if the pixel size in your images is different from the stack shown here; for comparisons, in the stack of the figures the pixel size was 0.07 µm.
 
 If you want to compare numerically, the values the methods determined are in the `_CQP.txt` file ("Hysteresis threshold(s) for channel …").
 
