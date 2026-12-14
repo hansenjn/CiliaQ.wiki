@@ -128,7 +128,7 @@ becomes part of it (14 objects).
 Image: © Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
-**Which settings worked in our tests.** On the stack of the figures (preprocessing: median 1, pre-blur 2, background 15), sigma 2 or 3
+**The settings that worked in our tests:** On the stack of the figures (preprocessing: median 1, pre-blur 2, background 15), sigma 2 or 3
 with any alpha yielded the fewest extra objects (14-15, against 17 at the defaults sigma 1 and alpha 5); sigma 2 with alpha 10 results in lengths measures by
 CiliaQ being closest to hand-tracing. Wider masks (lower alpha, higher sigma) make CiliaQ's lengths and volumes larger.
 
