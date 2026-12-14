@@ -129,7 +129,7 @@ Image: © Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 **The settings that worked in our tests:** On the stack of the figures (preprocessing: median 1, pre-blur 2, background 15), sigma 2 or 3
-with any alpha yielded the fewest extra objects (14-15, against 17 at the defaults sigma 1 and alpha 5); sigma 2 with alpha 10 results in lengths measures by
+with any alpha yielded the fewest extra objects (14-15, against 17 at the defaults sigma 1 and alpha 5); sigma 2 with alpha 10 results in lengths measured by
 CiliaQ being closest to hand-tracing. Wider masks (lower alpha, higher sigma) make CiliaQ's lengths and volumes larger.
 
 **Fields without cilia:** With automatic thresholds, Canny 3D may outline background structures. Check images with few or no cilia before running a whole data set. E.g., in a test on a stack with very few cilia, 2.6 % of the stack became detected objects and CiliaQ needed more than half an hour to process the image. 
