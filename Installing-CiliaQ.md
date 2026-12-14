@@ -41,7 +41,7 @@ Since December 2022, CiliaQ can be simply installed through FIJIs update manager
 </p>
 
 - Press OK in the "Your ImageJ is up to date"-message (if the message is displayed)
-- Click "Manage Update Sites". This will open another dialog, in which you need to check two boxes: First, the "3D ImageJ Suite" update site (to use Hysteresis thresholding in CiliaQ Preparator) and second, the "CiliaQ" update site (you find it by scrolling down). Afterwards, press "Close".
+- Click "Manage Update Sites". This will open another dialog, in which you need to check two boxes: First, the "3D ImageJ Suite" update site (to use Hysteresis thresholding and Canny 3D in CiliaQ Preparator) and second, the "CiliaQ" update site (you find it by scrolling down). Afterwards, press "Close".
 
 <p align="center">
    <img src="https://user-images.githubusercontent.com/27991883/205484009-451dd77a-9230-43a8-b2c7-65b366d3f71a.png" width=600>
