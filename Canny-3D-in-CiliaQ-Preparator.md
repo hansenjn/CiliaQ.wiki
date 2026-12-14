@@ -36,13 +36,13 @@ The steps are:
 Each colour marks one separate object, as CiliaQ counts them; the colours carry no other meaning.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/canny_vs_threshold.png?raw=true"
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_vs_threshold.png"
        alt="Otsu breaks the dim cilia, hysteresis and Canny 3D keep them whole, Canny 3D with wider masks">
 </p>
 
 <p align="center"><em>
 The same image segmented three ways.
-<b>Otsu threshold:</b> the dim cilia break into pieces (21 objects).
+<b>Otsu threshold:</b> the dim cilia break into pieces (22 objects).
 <b>Hysteresis (Triangle / Otsu):</b> the cilia are whole and tightly outlined (15 objects).
 <b>Canny 3D (defaults):</b> the cilia are whole too, plus a few specks (18 objects), but the masks are wider:
 1.7 times the volume of the hysteresis masks, most of it in z (see the side views).
@@ -66,7 +66,7 @@ on the intensity do not necessarily work here. For example, Li / Otsu works for 
 - Thresholds too strict: dim cilia are lost or break into pieces.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/canny_thresholds.png?raw=true"
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_thresholds.png"
        alt="Li / Otsu: one object fills most of the stack; Triangle / Otsu: the cilia; Otsu / MaxEntropy: dim cilia lost">
 </p>
 
@@ -94,7 +94,7 @@ of 5, little changes. The filter works in steps of one voxel, so in z, where the
 the pixels, its reach in µm is larger. This is likely why the masks widen mostly in z.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/canny_alpha.png?raw=true"
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_alpha.png"
        alt="Alpha 1, 2, 5 and 10 with sigma 1: the lower the alpha, the wider the masks; 10 is like 5">
 </p>
 
@@ -114,7 +114,7 @@ Sigma is the strength of the 2D blur applied to each plane before the edges are 
 sigma** makes the masks wider, and close objects join.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/canny_sigma.png?raw=true"
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_sigma.png"
        alt="Sigma 0.5, 1, 2 and 4 with alpha 5: the higher the sigma, the wider the masks and the fewer the objects">
 </p>
 
@@ -127,6 +127,12 @@ dialog had already smoothed the image.
 becomes part of it (14 objects).
 Image: © Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
+
+**Which settings worked in our tests.** On the stack of the figures (preprocessing: median 1, pre-blur 2, background 15), sigma 2 or 3
+with any alpha yielded the fewest extra objects (14-15, against 17 at the defaults sigma 1 and alpha 5); sigma 2 with alpha 10 results in lengths measures by
+CiliaQ being closest to hand-tracing. Wider masks (lower alpha, higher sigma) make CiliaQ's lengths and volumes larger.
+
+**Fields without cilia:** With automatic thresholds, Canny 3D may outline background structures. Check images with few or no cilia before running a whole data set. E.g., in a test on a stack with very few cilia, 2.6 % of the stack became detected objects and CiliaQ needed more than half an hour to process the image. 
 
 ## Settings
 
@@ -149,11 +155,22 @@ separate dialog:
 
 
 **Differences from the other threshold methods:**
-- The thresholds are calculated from the edge strength of the **whole stack**, separately for each time point. The
-  stack handling and "threshold every time step independently" settings of the main dialog do **not** apply.
-- Canny 3D blurs the image itself (sigma), so an extra blur in the main dialog is usually not needed.
-- The method lists differ from those for hysteresis thresholding: there is no *Default*, and the custom option is called
-  *Custom Value*.
+- The stack handling of the main dialog does **not** apply.
+- The thresholds are calculated from the edge strength of the **whole stack**.
+- Since v0.2.1, to match behavior of other methods in CiliaQ Preparator, all
+  time steps of a time-lapse share one pair of thresholds, computed from the edges of all of them together,
+  unless *Threshold every time step independently* is ticked in the main dialog; then each time step gets its own,
+  as in v0.2.0 and earlier (whose settings files load with the box ticked). If you observe varying intensity levels
+  across time (e.g., due to photobleaching), tick the box. Determining shared thresholds over all time steps can
+  generate more similar masks if intensities do not strongly vary over time, but this keeps the edges of every time
+  step in memory. If the image would not fit the memory, CiliaQ Preparator skips it with an error message.
+- Canny 3D blurs the image itself (sigma), but at the default sigma of 1 this is not enough for noisy images:
+  in our test on the stack of the figures on this page, Canny 3D without any preprocessing found about 63,000 objects
+  at sigma 1 (noise), and 15-20 at sigma 2 or 3. With the preprocessing of the figures (pre-blur 2, Subtract
+  Background 15) and a median filter of 1, every sigma from 0.5 to 3 kept each cilium as one object. So: at sigma 1,
+  preprocess the image in the main dialog, or raise sigma to 2.
+- The method lists differ from those for hysteresis thresholding: there is no *Default*,
+  and the custom option is called *Custom Value*.
 
 ## Things to watch
 
@@ -164,6 +181,11 @@ separate dialog:
   ij.process.AutoThresholder.Method.Custom" appears, and the whole image becomes one object. On large stacks, Fiji can
   even run out of memory and stop with "Applying Canny 3D failed". This is fixed in v0.2.1. With v0.2.0 or older, use one of
   the automatic methods.
+- **Large stacks need a lot of memory.** Canny 3D on one large 3D stack can run out of memory,
+  e.g., a stack of 2048 × 2048 pixels, 42 planes, 4 channels can exceed 6 GB. In a macro, ImageJ then stops without
+  an error of the Preparator; in the dialog, the error asks whether the 3D ImageJ Suite is installed, although the
+  cause is memory. Provide Fiji with more memory if you can (*Edit › Options › Memory & Threads*) or process only
+  crops of the image.
 
 ## Macro
 
@@ -190,6 +212,8 @@ channels=1 c1-nr=2 c1-method=[CANNY 3D] c1-canny-sigma=1.0 c1-canny-alpha=5.0 c1
 
 Unlike hysteresis thresholding, the command contains no stack handling key (`c1-stack=`) for Canny 3D, because the
 thresholds are always calculated from the whole stack.
+
+More on macros, e.g. reusing the settings of an earlier run or processing a folder: [Macros in CiliaQ Preparator](Macros-in-CiliaQ-Preparator).
 
 ## If the result is not right
 
