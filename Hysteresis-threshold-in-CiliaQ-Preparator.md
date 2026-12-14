@@ -26,14 +26,14 @@ The idea of hysteresis thresholding comes from the Canny edge detector (Canny, 1
 Each colour marks one separate object, as CiliaQ counts them; the colours carry no other meaning.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/hysteresis_low_high.png?raw=true"
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_high.png"
        alt="The low threshold alone keeps hundreds of specks, the high one alone breaks the dim cilia, hysteresis keeps the full width and drops the specks">
 </p>
 
 <p align="center"><em>
-Low threshold alone (Triangle, intensity threshold 862): the cilia at full width, plus almost 300 specks across the field (304 objects).
-High threshold alone (Otsu, intensity threshold 4680): no specks, but the cilia are thin, and the cilium with the dim middle (upper left
-in the inset) falls into two pieces (21 objects). Hysteresis with both: the width of the low threshold, without the
+Low threshold alone (Triangle, intensity threshold 985): the cilia at full width, plus over 150 specks across the field (172 objects).
+High threshold alone (Otsu, intensity threshold 4803): no specks, but the cilia are thin, and the cilium with the dim middle (upper left
+in the inset) falls into two pieces (22 objects). Hysteresis with both: the width of the low threshold, without the
 specks (15 objects). Cilia in ASC52telo cells, immunofluorescence, 2048 × 2048 px, 14 planes, 0.07 µm per pixel,
 0.70 µm between planes; CiliaQ Preparator preprocessing settings: pre-blur 2, subtract background 15. Image: © Human Protein Atlas,
 <a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
@@ -42,9 +42,17 @@ specks (15 objects). Cilia in ASC52telo cells, immunofluorescence, 2048 × 2048 
 
 ## Choosing the two thresholds
 
-Start with two methods: an **inclusive one for the low threshold** (it outlines even the dim cilia completely; specks
+Start with two methods rather than custom values: an **inclusive one for the low threshold** (it outlines even the dim cilia completely; specks
 do not matter) and a **strict one for the high threshold** (it finds a bright part of every real cilium but nothing in
 the background). Triangle / Otsu (the default) and Li / Otsu are common pairs.
+
+**The settings that worked in our tests:** On the stack of the figures, we tested 24 pairs of methods for the low and the
+high threshold, each with three different preprocessing settings and two stack handling options, and compared the
+masks with 12 cilia that we traced by hand. Triangle / Otsu gave good masks in 4 of these 6 combinations, more than
+any other pair. With Yen, MaxEntropy or RenyiEntropy as the high threshold, dim cilia or dim pieces of cilia were
+missing from the masks, because no part of them reached the high threshold. The preprocessing that gave good masks
+with the most pairs (10 of 48) was a median filter of 1, a pre-blur of 3 and *Subtract Background* with a radius of
+25. So, start with Triangle / Otsu and preprocessing involving median, pre-blut, and Subtract Background. The exact radii used in preprocessing may need tailoring to your data, especially if the pixel size in your images is different from the stack shown here; for comparions, in the stack of the figures the pixel size was 0.07 µm.
 
 If you want to compare numerically, the values the methods determined are in the `_CQP.txt` file ("Hysteresis threshold(s) for channel …").
 
@@ -54,15 +62,15 @@ If you want to compare numerically, the values the methods determined are in the
 - Set too high: cilia thin, broken into pieces.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/hysteresis_low_sweep.png?raw=true"
-       alt="Low threshold 400, 862 and 2000 with the high threshold fixed: too wide, right, broken">
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_sweep.png"
+       alt="Low threshold 400, 985 and 2000 with the high threshold fixed: too wide, right, broken">
 </p>
 
 <p align="center"><em>
-Changing only the low intensity threshold while keeping the high treshold fixed (at 4680).
+Changing only the low intensity threshold while keeping the high threshold fixed (at 4803).
 <b>Low 400 (too low):</b> the masks are much wider than the cilia, most visibly in the side views, and the small speck
 below the bright cilium (bottom of the inset) merges with it.
-<b>Low 862 (Triangle, the default):</b> the masks follow the cilia.
+<b>Low 985 (Triangle, the default):</b> the masks follow the cilia.
 <b>Low 2000 (too high):</b> the masks shrink to the brightest parts, and the cilium with the dim middle (upper left in
 the inset) breaks into two objects.
 Image: © Human Protein Atlas, CC BY 4.0, as above.
@@ -74,15 +82,15 @@ Image: © Human Protein Atlas, CC BY 4.0, as above.
 - Set too high: whole dim cilia disappear. Nothing is thinned: an object is kept whole or dropped.
 
 <p align="center">
-  <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/Preparator/hysteresis_high_sweep.png?raw=true"
+  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_high_sweep.png"
        alt="High threshold 1500, 10000 and 20000 with the low threshold fixed: specks stay, dim cilia go, only the brightest stay">
 </p>
 
 <p align="center"><em>
-Changing only the high intensity threshold while keeping the low threshold at 862.
+Changing only the high intensity threshold while keeping the low threshold at 985.
 <b>High 1500 (too low):</b> many small background specks are kept as extra objects (52 objects), for example the small
 dots in the inset.
-<b>High 4680 (Otsu, the default; see the first figure):</b> the specks are gone, all cilia are kept (15 objects).
+<b>High 4803 (Otsu, the default; see the first figure):</b> the specks are gone, all cilia are kept (15 objects).
 <b>High 10000 (too high):</b> dim cilia disappear completely, such as the faint cilium in the centre of the inset
 (8 objects).
 <b>High 20000:</b> only the 3 brightest objects are left.
@@ -97,7 +105,7 @@ The two thresholds are calculated according to the stack handling set for that c
 
 | Stack handling | Thresholds from | For the image in the figures |
 |---|---|---|
-| *apply threshold determined in a maximum-intensity-projection* (default) | the maximum projection | 862 / 4680: 15 objects |
+| *apply threshold determined in a maximum-intensity-projection* (default) | the maximum projection | 985 / 4803: 15 objects |
 | *stack histogram* | all voxels of the stack | 739 / 3571: lower, because most voxels are background; 19 objects |
 | *input image is no stack* | the single image | – |
 
@@ -149,13 +157,15 @@ channels=1 c1-nr=1 c1-method=[HYSTERESIS threshold] c1-hyst-low=[Triangle] c1-hy
 
 Custom thresholds, one segmented channel (image channel 1):
 ```
-channels=1 c1-nr=1 c1-method=[HYSTERESIS threshold] c1-hyst-low=[CUSTOM threshold] c1-hyst-low-thr=862 c1-hyst-high=[CUSTOM threshold] c1-hyst-high-thr=4680
+channels=1 c1-nr=1 c1-method=[HYSTERESIS threshold] c1-hyst-low=[CUSTOM threshold] c1-hyst-low-thr=985 c1-hyst-high=[CUSTOM threshold] c1-hyst-high-thr=4803
 ```
 
 Two segmented channels (image channels 2 and 4), hysteresis for both:
 ```
 channels=2 c1-nr=2 c1-method=[HYSTERESIS threshold] c1-hyst-low=[Triangle] c1-hyst-high=[Otsu] c2-nr=4 c2-method=[HYSTERESIS threshold] c2-hyst-low=[Li] c2-hyst-high=[Otsu]
 ```
+
+The page [Macros in CiliaQ Preparator](Macros-in-CiliaQ-Preparator) explains more about macros, e.g., how to reuse the settings of an earlier run or how to process all images in a folder.
 
 ## If the result is not right
 
