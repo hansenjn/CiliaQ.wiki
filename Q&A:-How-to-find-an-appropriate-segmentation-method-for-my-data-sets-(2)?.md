@@ -21,7 +21,7 @@ In the following, I document how I searched for and optimized the settings for a
 First, take a look at your image, in particular to the channel that you want to segment (you can do this in the maximum projection of the image): Extract the channel that you use for cilia reconstruction (= that you want to segment) by the command Image > Duplicate, and enter the channel number of the respective channel. Via Image > Adjust > Brightness/Contrast you can drag down the maximum displayed value to better see cilia with weak intensity levels.
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2001.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2001.png" width=600>
    <br>
    <i>Maximum-intensity-projection image of the image.</i>
 </p>
@@ -32,7 +32,7 @@ The ciliary intensity level largely varies, which makes it difficult to apply an
 One can try this out: Go to Image > Adjust > Threshold and test different automated threshold methods (which you can also select in CiliaQ Preparator in the settings dialog). Such methods use one intensity threshold for the entire image. It becomes apparent that an intensity threshold that can well detect dimmer cilia will at the same time also detect a lot of the background staining. To conclude, you cannot directly apply such a threshold because intensity levels are too heterogeneous among cilia and among different image regions.
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2002.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2002.png" width=600>
    <br>
    <i>Thresholded image. By selecting "Otsu" in the dialog called by Image > Adjust > Threshold, the threshold algorithm "Otsu" was used to automatically determine an intensity threshold value that may well separate foreground (which in this case represents cilia) and background. The threshold value can be read from the dialog ("32"). The consequence of applying this threshold is automatically visualized in the image. Red indicates pixels whose intensity level lies at or above the threshold of 32 and which, thus, are considered "ciliary" pixels. Black indicates pixels whose intensity level lies below the threshold of 32 and which, thus, are considered "non-ciliary" or "background" pixels. Because the intensity level of cilia and some background structures is similar, the threshold could not separate cilia from background and thus yielded also many "ciliary" pixels that represent background structures. At the same time, some cilia were incompletely detected.</i>
 </p>
@@ -42,34 +42,34 @@ This problem can be solved by using additional image processing steps before seg
 To search for a good radius for background subtraction, you can visualize the effect of different subtract background radiuses manually as follows: 
 1. Go to the Brightness and Contrast Window and press "Reset" to remove the labeling from the intensity threshold.
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2003.png" width=120>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2003.png" width=120>
    <br>
    <i>Brightness & Contrast window in ImageJ. Click the "Reset" button to remove a labeling by intensity threshold. You may then need to adapt the maximum again to make dim cilia structures visible.</i>
 </p>
 2. Go to Process > Subtract background.... A dialog will show up. When enabling the "preview" checkbox in the dialog, you may see live how the intensities in your image would change according to the radius entered in the "Rolling ball radius" field
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2004.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2004.png" width=600>
    <br>
    <i>Check the "Preview" checkbox to live update the effect of Background Subtraction in the image while modifying the "Rolling ball radius".</i>
 </p>
 
 When decreasing the radius to 5 pixels you can see that the cellular labeling vanishes while cilia that are narrower than 5 pixels hardly vanish:
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2005.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2005.png" width=600>
    <br>
    <i>Adjusting the "Rolling ball radius" to 5 pixels.</i>
 </p>
 
 However, there will be still large intensity differences among cilia, which can make analysis difficult. By further decreasing the radius you may even be able to decrease intensity differences between cilia:
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2006.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2006.png" width=600>
    <br>
    <i>Adjusting the "Rolling ball radius" to 1 pixel.</i>
 </p>
 
 To better see this, one can apply the "Subtract Background" method with a radius of 1 pixel and then adjust the displayed maximum in the B&C window: you can see that bascially only cilia are left now:
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2007.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2007.png" width=600>
    <br>
    <i>Adjusting the maximum in the B&C window allows to better appreciate the effect of a Background Subtraction with a "Rolling ball radius" of 1 pixel.</i>
 </p>
@@ -77,7 +77,7 @@ To better see this, one can apply the "Subtract Background" method with a radius
 Now we have removed the background, but some cilia look "gappy". Bridging such gaps is possible by employing a Gaussian Blur - which is also available as a setting in CiliaQ Preparator. To manually perform this go to Process > Filters > Gaussian Blur. You can also use a "Preview" checkbox in the Gaussian Blur dialog to live update the image based on the radius you set. This allows you to adjust and select an optimal radius.
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2008.png" width=350>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2008.png" width=350>
    <br>
    <i>Applying a Gaussian Blur.</i>
 </p>
@@ -85,8 +85,8 @@ Now we have removed the background, but some cilia look "gappy". Bridging such g
 Now, after finding two methods to improve the image before segmentation, we still need to find a good threshold method. You can play around with threshold methods again using the function Image > Adjust > Threshold, and see how different methods perform. You will find methods that pick up too much background still and others that pick up to few of the cilium. For example, the "Triangle" method reveals almost all cilia but detects also background structures while the "Otsu" method reveals almost exclusively pixels coming from cilia but also misses parts of some cilia. 
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2009.png" width=600>
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2010.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2009.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2010.png" width=600>
    <br>
    <i>Testing different intensity-threshold methods for the background-subtracted and blurred image. The Triangle method reveals almost all cilia but detects also background structures. The Otsu method reveals almost exclusively pixels coming from cilia but also misses parts of some cilia. </i>
 </p>
@@ -96,8 +96,8 @@ In such cases a hysteresis threshold can be helpful (see CiliaQ publication (htt
 Unfortunately, it is not trivial to visualize the hysteresis method manually. But you can simply test it by running it accordingly in CiliaQ Preparator. We open again the original image stack for which we explored settings and run it in CiliaQ Preparator:
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2011.png" width=400>
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2012.png" width=800>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2011.png" width=400>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2012.png" width=800>
    <br>
    <i>Setting up CiliaQ Preparator to perform the Subtract Background method and the Gaussian Blur to improve the image before segmentation. We enter the radiuses for the two methods according to what we found best during the manual testing procedure described above.</i>
 </p>
@@ -105,7 +105,7 @@ Unfortunately, it is not trivial to visualize the hysteresis method manually. Bu
 In the hysteresis threshold method we then select the threshold methods that we found good to detect all cilia pixels while also background structures (low threshold) and to purely detect cilia pixels exclusively / with high fidelity (high threshold):
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2013.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2013.png" width=600>
    <br>
    <i>Setting up the Hysteresis threshold method in CiliaQ Preparator.</i>
 </p>
@@ -113,7 +113,7 @@ In the hysteresis threshold method we then select the threshold methods that we 
 In the CQP.tif file produced by CiliaQ Preparator, you can assess cilia deteciton as explained in the user guide under CiliaQ Editor.
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2014.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2014.png" width=600>
    <br>
    <i>Output file of CiliaQ Preparator employing a hysteresis threshold - To obtain the shown image, a maximum projection of the output stack was created, only the segmented and the raw channel were selected in the channels tool (Image > Color > Channels tool, set to "Composite" mode, check only the segmented and the raw channel), the segmented channel was colored in Cyan (select with the bar below the image the segmented Channel and in the channels tool, go to More > Cyan) to better see the detected cilia, and Brightness&Contrast were slightly adjusted for both channels.</i>
 </p>
@@ -122,8 +122,8 @@ It becomes apparent that with this methodology we are able to detect most of the
 
 Lastly, we can try the Canny3D method employing Edge detection. Unfortunately, this method cannot directly be tested manually, but one can test this by running the image in CiliaQ Preparator. So we open the 3D image for which we explored settings now and run it in CiliaQ Preparator. This time we do enter only the subtract background method because the Blur is also applied in Canny3D anyways (and can be set in the Canny3D dialog):
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2015.png" width=500>
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2016.png" width=500>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2015.png" width=500>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2016.png" width=500>
    <br>
    <i>Setting up CiliaQ Preparator to employ "Canny3D" for edge detection.</i>
 </p>
@@ -131,7 +131,7 @@ Lastly, we can try the Canny3D method employing Edge detection. Unfortunately, t
 When assessing the output image by Canny3D we see that you were able to detect all cilia with that method. However, a little bit of background structures were detected as well (orange circle). These, however, can be easily removed using CiliaQ Editor later.
 
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2017.png" width=600>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2017.png" width=600>
    <br>
    <i>Output file of CiliaQ Preparator employing Canny3D - To obtain the shown image, a maximum projection of the output stack was created, only the segmented and the raw channel were selected in the channels tool (Image > Color > Channels tool, set to "Composite" mode, check only the segmented and the raw channel), the segmented channel was colored in Cyan (select with the bar below the image the segmented Channel and in the channels tool, go to More > Cyan) to better see the detected cilia, and Brightness&Contrast were slightly adjusted for both channels.</i>
 </p>
@@ -143,8 +143,8 @@ What one also needs to consider in this image is that in cases where a lot of ci
 
 More specifically, for a structure like this (left picture below), CiliaQ will fuse all pixels into one "ciliary object" because they are adjacent. If you do not wish that this is happening, you will have to remove pixels in CiliaQ Editor to make it look like this (right picture below) so that it will be detected as three individual cilia:
 <p align="center">
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2018.png" width=200>
-   <img src="https://raw.githubusercontent.com/hansenjn/CiliaQ/master/Webfiles/Wikifiles/QA%202021-04-07%2019.png" width=200>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2018.png" width=200>
+   <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2019.png" width=200>
    <br>
    <i>Left: before editing. Right: after editing.</i>
 </p>
