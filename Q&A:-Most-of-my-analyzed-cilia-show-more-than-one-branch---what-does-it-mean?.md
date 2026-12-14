@@ -12,7 +12,7 @@ Generally, when for many cilia much more than one branch is indicated this does 
 It can also happen that multiple branches are detected for a cilium when you have noisy images and thus noisy ciliary reconstructions. For example, I recently analyzed some images where the signal to noise ratio of cilia was not good - in turn, I got cilia reconstructions that did not show a very smooth surface. Such detected cilia from noisy images may be indicated with more than one branch in the results file, because, in addition to the ciliary centerline, such side arms from the small inhomogeneities (looks like "pocks" in the image below) on the ciliary surfaces are appearing in the ciliary skeleton.
 
 <p align="center">
-   <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/QA%202021-04-01%2001.png" height = 140>
+   <img src="	https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-01%2001.png" height = 140>
    <br>
    <i>Noisy images (left) may result in a noisy cilium detection (right, 3D rendering obtained with FIJI's VolumeViewer implemented in CiliaQ) - original image provided by (c) J.N.Hansen</i>
 </p>
@@ -20,7 +20,7 @@ It can also happen that multiple branches are detected for a cilium when you hav
 You will of course have much less of these inhomogeneities if you use the Canny3D technique because it includes a blur. So one option could be that you add a small Gaussian Blur to the image (you can select this in CiliaQ Preparator, also when not using Canny3D) to reduce side branches. See also Fig. 1G in the [CiliaQ Publication](https://link.springer.com/article/10.1140/epje/s10189-021-00031-y), showing for an exemplary image how the occurence of side branches is depending on the applied Gaussian Blur. Still as long as you can see that the skeleton correctly picks up the cilium (stretches across the center of the cilium) the side branches do not matter.  E.g. for the cilium shown above, CiliaQ revealed this skeleton, which nicely maps the center line only:
 
 <p align="center">
-   <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/QA%202021-04-01%2002.png" height = 140>
+   <img src="	https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-01%2002.png" height = 140>
    <br>
    <i>Detected centerline of the skeleton (3D rendering obtained with FIJI's VolumeViewer implemented in CiliaQ) - original image provided by (c) J.N.Hansen</i>
 </p>
@@ -30,7 +30,7 @@ As it is implemented in CiliaQ that the only the "largest shortest path" in the 
 However in cases like the following, you must definitely improve the analysis, because the skeleton does not pick up the correct cilia shape, but follows side branches originating from the noise. 
 
 <p align="center">
-   <img src="https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/Wikifiles/QA%202021-04-01%2003.png" height = 140>
+   <img src="	https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-01%2003.png" height = 140>
    <br>
    <i>Noisy images (left) may result in a noisy cilium detection (center), which in turn may also result in incorrect detection of the cilia centerline (right) (3D renderings obtained with FIJI's VolumeViewer implemented in CiliaQ) - original image provided by (c) J.N.Hansen</i>
 </p>
