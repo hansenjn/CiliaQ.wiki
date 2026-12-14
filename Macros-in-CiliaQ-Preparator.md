@@ -14,6 +14,14 @@ run("CiliaQ Preparator v0.2.1", "process=[active image in FIJI] output=[save as 
 **The command name contains the version** (`CiliaQ Preparator v0.2.1`). After an update of the Preparator, change
 it in your macros, and check the settings against the new version.
 
+**Results can differ from earlier versions:** The same macro can give slightly different masks in v0.2.1 than in
+earlier versions. Automatic thresholds that are determined in each slice, in the maximum-intensity projection, or in
+2D images are now the same as those shown in ImageJ's Threshold dialog. With ImageJ 1.54g or later, earlier
+versions of CiliaQ Preparator determined these thresholds one histogram bin lower
+(see the [release notes of v0.2.1](https://github.com/hansenjn/CiliaQ_Preparator/releases/tag/v0.2.1)
+for this and other changes). When you load a settings file of an earlier version in the dialog, CiliaQ Preparator
+shows a note about this; when you run a macro, it does not. Therefore, do not pool results obtained using v0.2.1 with results obtained using earlier versions in one analysis.
+
 ## How the command is built
 
 - **General keys:** `process=`, `output=`, `number-format=`, `segmentation-style=`, `channels=` (the number of
