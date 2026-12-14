@@ -36,8 +36,8 @@ The steps are:
 Each colour marks one separate object, as CiliaQ counts them; the colours carry no other meaning.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_vs_threshold.png"
-       alt="Otsu breaks the dim cilia, hysteresis and Canny 3D keep them whole, Canny 3D with wider masks">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_vs_threshold.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_vs_threshold.png"
+       alt="Otsu breaks the dim cilia, hysteresis and Canny 3D keep them whole, Canny 3D with wider masks"></a>
 </p>
 
 <p align="center"><em>
@@ -66,8 +66,8 @@ on the intensity do not necessarily work here. For example, Li / Otsu works for 
 - Thresholds too strict: dim cilia are lost or break into pieces.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_thresholds.png"
-       alt="Li / Otsu: one object fills most of the stack; Triangle / Otsu: the cilia; Otsu / MaxEntropy: dim cilia lost">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_thresholds.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_thresholds.png"
+       alt="Li / Otsu: one object fills most of the stack; Triangle / Otsu: the cilia; Otsu / MaxEntropy: dim cilia lost"></a>
 </p>
 
 <p align="center"><em>
@@ -94,8 +94,8 @@ of 5, little changes. The filter works in steps of one voxel, so in z, where the
 the pixels, its reach in µm is larger. This is likely why the masks widen mostly in z.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_alpha.png"
-       alt="Alpha 1, 2, 5 and 10 with sigma 1: the lower the alpha, the wider the masks; 10 is like 5">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_alpha.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_alpha.png"
+       alt="Alpha 1, 2, 5 and 10 with sigma 1: the lower the alpha, the wider the masks; 10 is like 5"></a>
 </p>
 
 <p align="center"><em>
@@ -114,8 +114,8 @@ Sigma is the strength of the 2D blur applied to each plane before the edges are 
 sigma** makes the masks wider, and close objects join.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_sigma.png"
-       alt="Sigma 0.5, 1, 2 and 4 with alpha 5: the higher the sigma, the wider the masks and the fewer the objects">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_sigma.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/canny_sigma.png"
+       alt="Sigma 0.5, 1, 2 and 4 with alpha 5: the higher the sigma, the wider the masks and the fewer the objects"></a>
 </p>
 
 <p align="center"><em>

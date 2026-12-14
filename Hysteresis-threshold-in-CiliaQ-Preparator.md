@@ -26,8 +26,8 @@ The idea of hysteresis thresholding comes from the Canny edge detector (Canny, 1
 Each colour marks one separate object, as CiliaQ counts them; the colours carry no other meaning.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_high.png"
-       alt="The low threshold alone keeps hundreds of specks, the high one alone breaks the dim cilia, hysteresis keeps the full width and drops the specks">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_high.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_high.png"
+       alt="The low threshold alone keeps hundreds of specks, the high one alone breaks the dim cilia, hysteresis keeps the full width and drops the specks"></a>
 </p>
 
 <p align="center"><em>
@@ -62,8 +62,8 @@ If you want to compare numerically, the values the methods determined are in the
 - Set too high: cilia thin, broken into pieces.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_sweep.png"
-       alt="Low threshold 400, 985 and 2000 with the high threshold fixed: too wide, right, broken">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_sweep.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_low_sweep.png"
+       alt="Low threshold 400, 985 and 2000 with the high threshold fixed: too wide, right, broken"></a>
 </p>
 
 <p align="center"><em>
@@ -82,8 +82,8 @@ Image: © Human Protein Atlas, CC BY 4.0, as above.
 - Set too high: whole dim cilia disappear. Nothing is thinned: an object is kept whole or dropped.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_high_sweep.png"
-       alt="High threshold 1500, 10000 and 20000 with the low threshold fixed: specks stay, dim cilia go, only the brightest stay">
+  <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_high_sweep.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/hysteresis_high_sweep.png"
+       alt="High threshold 1500, 10000 and 20000 with the low threshold fixed: specks stay, dim cilia go, only the brightest stay"></a>
 </p>
 
 <p align="center"><em>
