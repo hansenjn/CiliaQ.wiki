@@ -116,11 +116,12 @@ additional spots it found were not basal bodies:** noise, small side spots next 
 an artefact. These false spots mostly lie away from the cilia, so they appear as basal bodies without a cilium. So
 choose the contrast by what you want to count:
 
-- **You count basal bodies without a cilium** (e.g. to get the share of cells with a cilium): keep the default contrast
-  or a stricter one, and check the unpaired basal bodies in a few images. At lower contrasts, false spots inflate this
-  count.
+- **You count basal bodies without a cilium** (e.g. to get the share of cells with a cilium = the ciliation rate): 
+  keep the default contrast and potentially raise it to a stricter contrast. Check the unpaired basal bodies in a few images.
+  At a too-low contrast, false spots inflate this count.
 - **You only need a basal body for each cilium** (e.g. to keep only cilia that sit on a basal body, or to orient them):
-  a lower contrast pairs more cilia. Check a few pairs, since a false spot near a cilium can be paired too.
+  a slightly-too-permissive, lower contrast may pair all cilia most reliably.
+  Check a few pairs, since a false spot near a cilium can be paired too.
 
 The same holds for basal bodies from *expansion from spot seeds*. Measure the right contrast on your own images (see
 the spot detection page).
