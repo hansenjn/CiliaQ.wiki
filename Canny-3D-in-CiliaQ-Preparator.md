@@ -140,8 +140,8 @@ When you choose *CANNY 3D* as the segmentation method for a channel, the Prepara
 separate dialog:
 
 <p align="center">
-  <img width="572" src="https://github.com/user-attachments/assets/19c12c50-b8e9-4d30-9b11-394439e979c1"
-       alt="Canny 3D settings dialog: sigma for Gaussian blur (1.0), alpha (5.0), method for low threshold (Triangle), custom low threshold value (0), method for high threshold (Otsu), custom high threshold value (0), and a Help button">
+  <a href="https://github.com/user-attachments/assets/19c12c50-b8e9-4d30-9b11-394439e979c1"><img width="572" src="https://github.com/user-attachments/assets/19c12c50-b8e9-4d30-9b11-394439e979c1"
+       alt="Canny 3D settings dialog: sigma for Gaussian blur (1.0), alpha (5.0), method for low threshold (Triangle), custom low threshold value (0), method for high threshold (Otsu), custom high threshold value (0), and a Help button"></a>
 </p>
 
 | Setting | What to enter | Default |

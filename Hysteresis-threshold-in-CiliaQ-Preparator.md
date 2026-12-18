@@ -117,8 +117,8 @@ When you choose *HYSTERESIS threshold* as the segmentation method for a channel,
 in a separate dialog:
 
 <p align="center">
-  <img width="469" src="https://github.com/user-attachments/assets/e1362574-1b6b-4071-8d22-c43125adec79"
-       alt="Dialog rows for the hysteresis threshold: method for low threshold (Triangle), custom low threshold (0), method for high threshold (Otsu), custom high threshold (0)">
+  <a href="https://github.com/user-attachments/assets/e1362574-1b6b-4071-8d22-c43125adec79"><img width="469" src="https://github.com/user-attachments/assets/e1362574-1b6b-4071-8d22-c43125adec79"
+       alt="Dialog rows for the hysteresis threshold: method for low threshold (Triangle), custom low threshold (0), method for high threshold (Otsu), custom high threshold (0)"></a>
 </p>
 
 | Setting | What to enter | Default |
@@ -138,6 +138,12 @@ in a separate dialog:
 - **The same method for both** works like a plain, NON-hysteresis threshold; the Preparator warns before it starts.
 - **Images whose background is mostly exactly 0:** the method for the high threshold can return 0, so the pair is
   inverted and everything above the low threshold is kept. The same note appears. Use other methods or a *CUSTOM threshold*.
+- **Voxels that are not a number or infinite**, e.g. after *Divide by Background* where the image or its background is
+  0: the automatic thresholds leave them out, as ImageJ's Threshold dialog does with *Stack histogram*. A voxel that is
+  not a number never passes a threshold; an infinite voxel passes both, and the Preparator notes how many voxels of the
+  mask are infinite. On images with a background of 0, prefer *Subtract Background* to *Divide by Background*.
+- **A time step without signal** (all voxels have the same value) stays empty, and the Preparator shows a note,
+  in case the Preparator was set up to threshold timesteps independently, or when both thresholds are custom values.
 
 ## Macro
 

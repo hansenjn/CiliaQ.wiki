@@ -46,7 +46,7 @@ shows a note about this; when you run a macro, it does not. Therefore, do not po
   and `[custom threshold]` work.
 - **A value that matches nothing,** or a part that matches several values, is replaced by the default, and a
   **warning names the key**. Warnings appear in the progress window (in the console when headless) and in the section
-  "Notes and errors" of the `_CQP.txt` report. Check them after a run: a typo such as `c1-method=[Otzu]` otherwise
+  "Warnings, notes and errors" of the `_CQP.txt` report. Check them after a run: a typo such as `c1-method=[Otzu]` otherwise
   only shows as an unexpected image.
 - **Numbers:** a decimal comma is read as a dot (`0,5` = 0.5); text that is no number is replaced by the default,
   with a warning. **Values that cannot work** (e.g. a ridge width of 0) are refused before the run, with the reason,
