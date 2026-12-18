@@ -122,5 +122,3 @@ Perform the installation as follows (we also show this type of installing CiliaQ
 <p align="center">
    <a href="https://user-images.githubusercontent.com/27991883/205485101-cb3d75d2-3111-416a-b1f6-5bef27e13840.png"><img src="https://user-images.githubusercontent.com/27991883/205485101-cb3d75d2-3111-416a-b1f6-5bef27e13840.png" width=450></a>
 </p>
-
-- The update site always installs the newest, tested versions. After an update, CiliaQ and CiliaQ Preparator show a *What's new* dialog once. Results of a new version can differ from those of earlier versions (e.g. CiliaQ v0.2.2 and v0.2.1): do not pool them. To finish a project with the version you started it with, see [How to install a specific version of a CiliaQ plugin](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-install-a-specific-version-of-a-CiliaQ-plugin%3F). Also, when updating your FIJI, you have the option to specifically not install a new CiliaQ version in the update dialog by unselecting it.
