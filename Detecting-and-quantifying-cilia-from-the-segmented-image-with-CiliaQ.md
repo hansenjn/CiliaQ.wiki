@@ -1,4 +1,3 @@
-# Step 3 - CiliaQ - Detecting and quantifying cilia from the segmented image
 Here we provide an overview about the third step in the CiliaQ workflow: using the "CiliaQ" plugin to quantify the segmented image and retrieve results for all cilia in the image.
 
 CiliaQ reconstructs the ciliary objects based on the image prepared by CiliaQ Preparator and CiliaQ Editor, quantifies them, and visualizes the results.
