@@ -375,9 +375,7 @@ the dot on the right is bright. <b>2. Keep intensities:</b> the mask has holes w
 the whole stack, 35 % of the segmented voxels were written as 0, and the Preparator noted this. CiliaQ would see a
 thin, porous object. <b>3. Binary:</b> the same voxels, all kept: one solid object. Scale bar 2 µm. Cilia in
 ASC52telo cells, immunofluorescence, 0.07 µm per pixel, 0.70 µm between planes; preprocessing: pre-blur 2, subtract
-background 15. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, crop, zoom and colors added.
+background 15. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, crop, zoom and colors added.
 </em></p>
 
 ### Before the run: the settings check
@@ -530,9 +528,7 @@ and the cilium at the upper left breaks into two pieces. In the whole field: 22 
 Scale bar 5 µm. Preprocessing in all panels: pre-blur 2, subtract background 15; binary style, because this image has
 a background of exactly 0 (see Segmentation style). Object counts as CiliaQ counts them (voxels that touch, also
 diagonally, form one object). Cilia in ASC52telo cells, immunofluorescence, 0.07 µm per pixel, 0.70 µm between
-planes. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, crop, projections and
+planes. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, crop, projections and
 colors added.
 </em></p>
 
@@ -683,3 +679,17 @@ command contains the version (`CiliaQ Preparator v0.2.1`): after an update, chan
 
 Something else? Ask on the [CiliaQ discussions forum](https://github.com/hansenjn/CiliaQ/discussions) or report it on
 the [CiliaQ Preparator issue tracker](https://github.com/hansenjn/CiliaQ_Preparator/issues).
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

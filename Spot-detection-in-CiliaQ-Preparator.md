@@ -48,9 +48,7 @@ on top of each other. Only the side views (yz on the right, xz below; z stretche
 <b>Right, spot detection:</b> all four are found (rings). In the side views each copy has its own ring, because each
 has its own peak of brightness through z.
 Median 1, pre-blur 5, background 15; diameter 8, minimum spot contrast 300. Basal bodies in ASC52telo cells,
-immunofluorescence, 0.07 µm per pixel, 0.70 µm between planes. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; basal body channel only, cropped, the planes
+immunofluorescence, 0.07 µm per pixel, 0.70 µm between planes. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; basal body channel only, cropped, the planes
 repeated, projections and rings added.
 </em></p>
 
@@ -125,9 +123,7 @@ body, some right next to a basal body (inset, upper left).
 next to the bright pair at the upper left of the inset.
 <b>Contrast 1200:</b> 11 spots, only the brightest basal bodies.
 Basal bodies in ASC52telo cells, immunofluorescence, 2048 × 2048 px, 14 planes, 0.07 µm per pixel, 0.70 µm between
-planes. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; basal body channel only, projections and
+planes. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; basal body channel only, projections and
 crosshairs added.
 </em></p>
 
@@ -153,7 +149,7 @@ all panels. Each result is drawn over its own preprocessed image.
 background get spots too.
 <b>Pre-blur 5:</b> 34 spots, one per basal body.
 <b>Pre-blur 8 (too much):</b> 28 spots: the dimmest basal bodies are lost (in the inset, 4 instead of 5).
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ### The expected diameter: about right is enough
@@ -280,3 +276,17 @@ settings of an earlier run or how to process all images in a folder.
 
 **Reference:** Lindeberg T (1998). Feature detection with automatic scale selection. *International Journal of
 Computer Vision* 30, 79–116. [doi:10.1023/A:1008045108935](https://doi.org/10.1023/A:1008045108935)
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

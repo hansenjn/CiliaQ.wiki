@@ -47,9 +47,7 @@ The same image segmented three ways.
 <b>Canny 3D (defaults):</b> the cilia are whole too, plus a few specks (18 objects), but the masks are wider:
 1.7 times the volume of the hysteresis masks, most of it in z (see the side views).
 Image shows cilia in ASC52telo cells, immunofluorescence, 2048 × 2048 px, 14 planes, 0.07 µm per pixel, 0.70 µm between planes;
-CiliaQ Preparator preprocessing settings in all panels: pre-blur 2, subtract background 15. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
+CiliaQ Preparator preprocessing settings in all panels: pre-blur 2, subtract background 15. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
 </em></p>
 
 ## Choosing the two thresholds
@@ -77,7 +75,7 @@ one single object.
 <b>Triangle / Otsu (the default):</b> the cilia (18 objects).
 <b>Otsu / MaxEntropy (too strict):</b> the dim cilium in the inset is lost, and the cilium with the dim middle breaks
 into two objects (13 objects).
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ## Alpha and sigma: how wide the masks are
@@ -105,7 +103,7 @@ Changing only alpha; sigma stays at 1.
 <b>Alpha 5 (the default):</b> the narrowest masks in this series.
 <b>Alpha 10:</b> the same as alpha 5.
 The cilia stay the same objects in all panels (17–18 objects in the field).
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ### Sigma
@@ -125,7 +123,7 @@ dialog had already smoothed the image.
 <b>Sigma 2:</b> wider masks (17 objects).
 <b>Sigma 4 (too high):</b> much wider masks, and close objects join: in the inset, the speck below the bright cilium
 becomes part of it (14 objects).
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 **The settings that worked in our tests:** On the stack of the figures (preprocessing: median 1, pre-blur 2, background 15), sigma 2 or 3
@@ -237,3 +235,17 @@ More on macros, e.g. reusing the settings of an earlier run or processing a fold
   analysis for studying nuclear organization. *Bioinformatics* 29(14): 1840–1841.
   [doi:10.1093/bioinformatics/btt276](https://doi.org/10.1093/bioinformatics/btt276)
 - Rassmann S. Canny 3D Thresholder. [github.com/sRassmann/canny3d-thresholder](https://github.com/sRassmann/canny3d-thresholder)
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

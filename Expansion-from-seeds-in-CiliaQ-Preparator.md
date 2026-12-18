@@ -67,9 +67,7 @@ they are no ridge, or their trace is shorter than the minimum length.
 are gone. The 4 dots with a seed stay as small objects, among them the small spot below the bright cilium in the
 inset (bottom).
 Median 1, pre-blur 3, background 15; ridge width 12, sensitivity 36, minimum length 10. Cilia in ASC52telo cells, immunofluorescence,
-2048 × 2048 px, 14 planes, 0.07 µm per pixel, 0.70 µm between planes. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
+2048 × 2048 px, 14 planes, 0.07 µm per pixel, 0.70 µm between planes. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
 </em></p>
 
 <p align="center">
@@ -88,9 +86,7 @@ objects of the threshold had no seed and are dropped (9 objects).
 Whether you want this split depends on the question: to measure the two centrioles separately, yes; to count basal
 bodies, only the mother centriole is one, so the daughter is an extra spot.
 Median 1, pre-blur 5, background 15; spot diameter 8. Basal bodies in hTERT-RPE1 cells (serum starved),
-immunofluorescence, 2048 × 2048 px, 12 planes, 0.07 µm per pixel, 0.70 µm between planes. Image: © Human Protein
-Atlas, <a href="https://www.proteinatlas.org/ENSG00000166938/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; basal body channel only, projections,
+immunofluorescence, 2048 × 2048 px, 12 planes, 0.07 µm per pixel, 0.70 µm between planes. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000166938-DIS3L/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/41805/2232_B10_36_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; basal body channel only, projections,
 crosshairs and object colours added.
 </em></p>
 
@@ -149,7 +145,7 @@ bright basal bodies of the field get several seeds too.
 <b>Seeds, contrast 600 (the default):</b> one seed per basal body (9).
 <b>Expansion, contrast 600:</b> the basal body is one object; the touching pair of the figure above is still split
 (also at contrast 1200).
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ## Settings
@@ -298,3 +294,18 @@ settings of an earlier run or how to process all images in a folder.
 | Objects are too wide or too thin | Change the threshold for the object extent. |
 | Crossing objects stay one object | This is intended: expansion from seeds leaves crossings whole. To separate filaments at crossings, use ridge detection directly, with the crossing rule on. |
 | Touching objects are one object in CiliaQ | In case you used a CiliaQ version v0.2.1 or earlier, which reads labels as a mask, use CiliaQ v0.2.2 instead. Otherwise, check whether you checked `contains labels` in the CiliaQ settings for the reconstruction channel. |
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+- hTERT-RPE1 cells (serum starved), from the DIS3L page (antibody HPA041805): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000166938-DIS3L/subcellular) ([direct link to the image](https://images.proteinatlas.org/41805/2232_B10_36_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

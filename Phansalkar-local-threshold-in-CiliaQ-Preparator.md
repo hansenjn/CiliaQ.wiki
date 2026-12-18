@@ -73,9 +73,7 @@ small pieces, because parts of it are dimmer than the one threshold (25 objects)
 minimum size of 10 voxels (229 objects); a minimum size of 500 voxels leaves 15 objects, nearly only the cilia (see
 <i>Getting started</i>, step 5).
 Cilia in ASC52telo cells, immunofluorescence, 2048 × 2048 px, 14 planes, 0.07 µm per pixel, 0.70 µm between
-planes. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
+planes. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
 </em></p>
 
 On this example image, [hysteresis thresholding](Hysteresis-threshold-in-CiliaQ-Preparator) also keeps the dim
@@ -151,7 +149,7 @@ image, so you can see what the threshold worked on.
 (5,057 objects in the field).
 <b>Median 2:</b> the cilia, plus small specks (234 objects).
 <b>Median 3:</b> almost only the cilia (56 objects); the masks are a little tighter.
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ### The radius: larger than the cilia
@@ -180,7 +178,7 @@ of the recommended range (3–5 times the cilium width of about 5 px).
 <b>Radius 50:</b> the masks are clearly wider, especially in the side views (226 objects; about ten times the volume
 at radius 5). Most of the objects counted are background specks, so judge by the shapes of the cilia, not by the
 counts.
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ### k, p and q: fine-tuning
@@ -207,7 +205,7 @@ radius 25, k 0.25, p 2, q 10). The number in brackets is the count of objects in
 <b>Median 1:</b> every window fills with noise specks.
 <b>Median 3:</b> the cleanest result; in the first window the cilium joins a small spot at its end.
 <b>k, q and background subtraction:</b> almost no change.
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ## Settings
@@ -306,3 +304,17 @@ settings of an earlier run or how to process all images in a folder.
 - Phansalkar N, More S, Sabale A, Joshi M (2011). Adaptive local thresholding for detection of nuclei in diversity
   stained cytology images. *International Conference on Communications and Signal Processing (ICCSP)*, 218–220.
   [doi:10.1109/ICCSP.2011.5739305](https://doi.org/10.1109/ICCSP.2011.5739305)
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

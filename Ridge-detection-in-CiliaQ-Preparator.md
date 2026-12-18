@@ -63,9 +63,7 @@ stretched so that the background is visible.
 projection): many small specks of background become objects, and the cilia are thick blobs. **Ridge detection**
 (settings found for this image as described below; they are listed on the figure): each cilium is one thin line
 through z, including the short ones, and the background specks are gone. A few short traces of round dots remain; see *Minimum filament length* for how to remove them. Cilia
-in ASC52telo cells, immunofluorescence, 14 planes, 0.07 µm per pixel, 0.70 µm between planes. Image: © Human Protein
-Atlas, [image source](https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines),
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); one channel, projections and object colours added.*
+in ASC52telo cells, immunofluorescence, 14 planes, 0.07 µm per pixel, 0.70 µm between planes. Image credit: Human Protein Atlas; image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); one channel, projections and object colours added.*
 
 ## Finding settings for your images
 
@@ -95,11 +93,17 @@ figures serves as an example for each step; its values belong to that image and 
    widths. The figures on this page use these defaults too. Set the voxel size of z-stacks (*Image › Properties…*).
 7. **Run two or three typical images** and look at the result in Fiji (*Image › Stacks › Orthogonal Views* for the
    side views). Check: is every cilium one line? Are dim cilia found? Is background traced?
+   Decide first what counts for your measurement: every cilium as one whole object, only separate filaments of the
+   expected length, or every piece. More objects is not always better: often the extra objects are fragments of
+   filaments. For a problem region, tune on a crop of the image, which runs much faster, and then confirm on whole
+   images: with derived thresholds, a crop gets other thresholds than the whole image (fix them first, step 9).
 8. **Change one setting at a time** if needed (see also *If the result is not right*, at the end).
-9. **Fix the thresholds for the whole data set.** Open the report of a typical image (`<name>_CQP.txt`), read its
-   *Sigma*, *Upper threshold* and *Lower threshold*, and enter all three under *Show advanced settings*. Without this,
-   the thresholds are derived anew for every image, and on images with many or very bright cilia they come out so
-   strict that most cilia are missed (see *Many or bright cilia*). Check the dimmest and the brightest image of the
+9. **Fix the thresholds for the whole data set.** Run several typical, well-stained images and open their reports
+   (`<name>_CQP.txt`). Read *Sigma*, *Upper threshold* and *Lower threshold*. Sigma is the same for all images, since
+   it follows from the width. For each threshold, take the median of the values, and leave out images whose values lie
+   far below the others (images with few or no filaments). Enter all three under *Show advanced settings*. Without
+   this, the thresholds are derived anew for every image, and on images with many or very bright cilia they come out
+   so strict that most cilia are missed (see *Many or bright cilia*). Check the dimmest and the brightest image of the
    data set with these values, then run all images with the same settings, e.g. with a
    [macro](Macros-in-CiliaQ-Preparator).
 
@@ -129,7 +133,7 @@ when you blur. From the width the detector sets its smoothing (sigma).
 *Only the width changes; the other settings of the example are listed on the figure. **Width 4 (too small):** two dim cilia are
 missed and two cilia break in two, among them the one made of two bright spots (inset, upper left). **Widths 8, 12
 and 16:** the same cilia, every cilium one object. **Width 24 (too large):** a round dot breaks into many pieces, part
-of the small spot below the bright cilium is fused into it, and spurs grow at the ends of the cilia. Image: © Human
+of the small spot below the bright cilium is fused into it, and spurs grow at the ends of the cilia. Image credit: Human
 Protein Atlas, CC BY 4.0, as above.*
 
 **Sigma: leave it derived.** You can override the sigma under *Show advanced settings*, but the thresholds then stay at
@@ -141,7 +145,7 @@ one loses dim cilia. Set the width and the contrast sensitivity first.
 *Only sigma changes; the other settings of the example are listed on the figure. **Below the default:** the same cilia, but their
 outlines are ragged and wander through the planes, and short pieces of round dots and of the image border are added.
 **The default (derived from the width):** every cilium one thin object. **Above the default:** dim cilia are lost,
-more the larger the sigma. Image: © Human Protein Atlas, CC BY 4.0, as above.*
+more the larger the sigma. Image credit: Human Protein Atlas, CC BY 4.0, as above.*
 
 ### The contrast sensitivity
 
@@ -156,7 +160,7 @@ The sensitivity sets how much a ridge must stand out from the background to be t
 
 *Only the contrast sensitivity changes; the other settings of the example are listed on the figure. **Low:** many
 short pieces of background and round dots all over the field, and spurs on the cilia. **Medium:** every cilium one
-object. **Strict:** dim cilia are missed. Image: © Human Protein Atlas, CC BY 4.0, as above.*
+object. **Strict:** dim cilia are missed. Image credit: Human Protein Atlas, CC BY 4.0, as above.*
 
 **Good values depend on the data,** because the sensitivity is applied to the signal range of each channel. In our
 tests, good values ranged from below 1 to about 40, depending on the type of image, its bit depth, the width and the
@@ -202,11 +206,12 @@ its whole length, and a cilium standing upright counts its height.
 
 **Images with few or no filaments.** The thresholds are derived from each image. On an image with no or very few
 filaments, the bright end of the channel is background, so the derived thresholds are low and the detector traces
-background speckles. When the images of one data set differ in how many filaments they hold, run a few typical images
-with filaments, read the derived sigma and thresholds from their reports (`_CQP.txt`), and enter fixed values for the
-data set under *Show advanced settings*. The progress window shows a warning when the signal range of the raw channel
-is less than 15 times its noise: then enter the thresholds yourself, or do not segment this channel with ridge
-detection.
+background speckles. Tracing all these speckles also takes time: such an image can take many times longer than a
+typical one, which matters in a large data set. Fixed thresholds avoid both. When the images of one data set differ in
+how many filaments they hold, run a few typical images with filaments, read the derived sigma and thresholds from
+their reports (`_CQP.txt`), and enter fixed values for the data set under *Show advanced settings*. The progress
+window shows a note when the signal range of the raw channel is less than 15 times its noise: then enter the
+thresholds yourself, or do not segment this channel with ridge detection.
 
 ### Preprocessing
 
@@ -222,7 +227,7 @@ beyond the blur.
 Top two rows: ridge detection over each preprocessed image, in the whole field and in the inset; bottom row: the same
 inset of the preprocessed image alone. **Less pre-blur:** the same cilia, with a few more pieces at round dots; the
 cilia look less smooth. **More pre-blur:** the same cilia, which look wider. **No median:** a dim cilium is missed.
-**A stronger median:** the ends of the cilia become ragged, with short spurs. Image: © Human Protein Atlas, CC BY 4.0,
+**A stronger median:** the ends of the cilia become ragged, with short spurs. Image credit: Human Protein Atlas, CC BY 4.0,
 as above.*
 
 - **Divide by Background** changes the intensity scale: the image then holds ratios instead of intensities, so the
@@ -258,9 +263,7 @@ warning when *Classic 2D* is combined with short pieces set to *join* or *drop*.
 above, on the right and below the side views, at true scale. **Classic 2D:** each cilium is painted in every plane its
 out-of-focus light reaches, so the objects are thick blocks in the side views, and a small spot below the lower cilium
 is joined to it. **2D in-focus plane** and **3D:** each point of a cilium sits in its own in-focus plane, so the objects
-follow the cilia through z as thin lines, and the spot stays an object of its own. Image: © Human Protein Atlas,
-[image source](https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines),
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); one channel, cropped, projections and object colours added.*
+follow the cilia through z as thin lines, and the spot stays an object of its own. Image credit: Human Protein Atlas; image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); one channel, cropped, projections and object colours added.*
 
 ## Clean-up rules
 
@@ -297,6 +300,25 @@ dimmer line there, running beside the filament, and lengths and counts come out 
 - **Switch on the copy rule.** If thin side lines remain, raise its reach; if a copy is almost as bright as the
   filament, lower its ratio. Check that no dimmer filament close beside a bright one disappears.
 - **Analyse the sharpest plane alone** as a 2D image, if your question allows it.
+
+**When the copy rule does not remove a copy.** Next to a very bright filament, an out-of-focus copy can remain,
+no matter how you set the reach and the ratio. The reason lies in how the copy rule decides. It looks at how the brightness
+of each point changes from plane to plane. A typical copy is brightest in one plane, and the rule finds the brighter
+filament beside it in another plane. Next to a very bright filament, however, the light of that filament reaches into
+many planes. At the place of the copy, the brightness then stays high over many planes instead of peaking in one. The
+copy rule leaves such points alone on purpose: a filament that runs steeply up through the stack, or a cilium that
+stands upright, looks just like this, and the rule must not delete it.
+
+What you can do:
+
+- **Use a smaller *Subtract Background* radius,** just a little larger than the width of the filaments. It removes
+  much of the out-of-focus light, and with it many of these copies. But a small radius can also make crossing
+  filaments merge into one object, and dim parts of filaments can get lost. So try it first on a crop of your image
+  that contains crossings, and compare with your usual radius.
+- **Check whether the copy matters for your measurement.** If the copy hangs on its filament as a short side branch,
+  the length that CiliaQ measures does not change, because CiliaQ measures the length along the longest path through
+  the filament. If the copy is an object of its own, the minimum filament length removes it, as long as it is shorter
+  than this minimum.
 
 **When to switch on the parallel rule:** filaments that often run side by side and are traced as one object. Check
 first that sigma is not set below the derived value: with the derived sigma, filaments a few pixels apart are usually
@@ -454,10 +476,26 @@ Labels of different filaments are never joined.*
 | A curled filament is cut into pieces | Switch the parallel rule off. |
 | A filament appears twice, shifted, in neighbouring planes | Switch on the copy rule, or analyse the sharpest plane alone as a 2D image. |
 | Thin lines remain beside the filaments with the copy rule on | Raise the copy rule's reach; if they stay, lower its ratio. Check that no dimmer filament beside a bright one disappears. |
+| Thin lines beside very bright filaments stay at any reach and ratio | A *Subtract Background* radius just above the filament width; check that crossings stay apart (see *Clean-up rules*). |
 | Filaments in a z-stack are several planes thick | Use 2D in-focus plane. |
 | A standing cilium disappears or joins its neighbour (classic) | Use 2D in-focus plane or 3D, or short pieces *keep apart*. |
+| A few images of a data set take very long | Fix the thresholds for the data set (step 9 of *Finding settings for your images*): with derived thresholds, images with few or no filaments trace noise. |
 | "No threshold can be derived" (the channel is refused) | Add a pre-blur before *Subtract Background*, or set the thresholds under *Show advanced settings*. |
 | Nothing is traced, without any preprocessing | Use a median filter and a pre-blur: without them, single bright pixels set the signal range and the thresholds come out too high. |
 
 **Reference:** Steger C (1998). An unbiased detector of curvilinear structures. *IEEE Transactions on Pattern Analysis
 and Machine Intelligence* 20(2), 113–125. [doi:10.1109/34.659930](https://doi.org/10.1109/34.659930)
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

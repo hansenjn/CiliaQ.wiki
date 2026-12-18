@@ -113,9 +113,7 @@ left and centre) are still one object each.
 <b>f = 0.45 (too high):</b> the masks are tight, but both dim cilia of the inset have broken into two pieces (two
 colours each); 25 objects.
 Cilia in ASC52telo cells, immunofluorescence, 2048 × 2048 px, 14 planes, 0.07 µm per pixel, 0.70 µm between planes.
-Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
+Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
 </em></p>
 
 For a closer look, we traced 12 cilia of this field by hand and measured, for each f, how wide the masks are across
@@ -167,7 +165,7 @@ preprocessed image.
 <b>Median 1:</b> far fewer specks (1,404 objects).
 <b>Median 2:</b> the cilia and a few specks (123 objects).
 <b>Median 3:</b> almost only the cilia (42 objects). From median 1 on, every traced cilium is one object.
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 The median also changes the threshold: without it, noise pixels are among the brightest 0.1 % and raise the signal
@@ -292,3 +290,17 @@ settings of an earlier run or how to process all images in a folder.
 | Thresholds differ a lot between similar images | Look for very bright structures or hot pixels in the image with the high threshold; a median filter removes hot pixels. |
 | Brightness varies across the field | Use LOCAL FRACTION. |
 | The image is not processed after Divide by Background | The division created voxels that are not a number or infinite. Use *Subtract Background* instead. |
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)

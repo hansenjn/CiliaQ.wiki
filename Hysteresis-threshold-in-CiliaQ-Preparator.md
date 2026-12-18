@@ -35,9 +35,7 @@ Low threshold alone (Triangle, intensity threshold 985): the cilia at full width
 High threshold alone (Otsu, intensity threshold 4803): no specks, but the cilia are thin, and the cilium with the dim middle (upper left
 in the inset) falls into two pieces (22 objects). Hysteresis with both: the width of the low threshold, without the
 specks (15 objects). Cilia in ASC52telo cells, immunofluorescence, 2048 × 2048 px, 14 planes, 0.07 µm per pixel,
-0.70 µm between planes; CiliaQ Preparator preprocessing settings: pre-blur 2, subtract background 15. Image: © Human Protein Atlas,
-<a href="https://www.proteinatlas.org/ENSG00000083312/subcellular#ciliated_cell_lines">image source</a>,
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
+0.70 µm between planes; CiliaQ Preparator preprocessing settings: pre-blur 2, subtract background 15. Image credit: Human Protein Atlas; image available from <a href="https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular">v25.proteinatlas.org</a> (<a href="https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg">direct link</a>), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; cilia channel only, projections and object colours added.
 </em></p>
 
 ## Choosing the two thresholds
@@ -73,7 +71,7 @@ below the bright cilium (bottom of the inset) merges with it.
 <b>Low 985 (Triangle, the default):</b> the masks follow the cilia.
 <b>Low 2000 (too high):</b> the masks shrink to the brightest parts, and the cilium with the dim middle (upper left in
 the inset) breaks into two objects.
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 ### The high threshold: which objects
@@ -95,7 +93,7 @@ dots in the inset.
 (8 objects).
 <b>High 20000:</b> only the 3 brightest objects are left.
 The objects that are kept do not change in size: the high threshold only decides whether an object stays or goes.
-Image: © Human Protein Atlas, CC BY 4.0, as above.
+Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
 
@@ -183,3 +181,17 @@ The page [Macros in CiliaQ Preparator](Macros-in-CiliaQ-Preparator) explains mor
 | Dim cilia missing | A more inclusive method or a lower value for the **high** threshold. |
 | Everything above the low threshold is kept | Check the notes in the progress window and the thresholds in the `_CQP.txt`: the pair is inverted (see above). |
 | Error: the 3D ImageJ Suite is missing | Install it (see Requirements) and restart Fiji. |
+
+## Image credits
+
+Image credit: Human Protein Atlas ([proteinatlas.org](https://www.proteinatlas.org)). The example images on this page
+come from the ciliated cell lines section of the Human Protein Atlas and are licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+
+- ASC52telo cells, from the TNPO1 page (antibody HPA073832): image available from [v25.proteinatlas.org](https://v25.proteinatlas.org/ENSG00000083312-TNPO1/subcellular) ([direct link to the image](https://images.proteinatlas.org/73832/2177_D12_84_blue_red_green.jpg)).
+
+For the figures, single channels were taken from the original z-stacks and processed: cropped, projected, and
+overlaid with the results and object colours.
+
+**Reference:** Hansen et al. (2025). Intrinsic heterogeneity of primary cilia revealed through spatial proteomics.
+*Cell*. [doi:10.1016/j.cell.2025.08.039](https://doi.org/10.1016/j.cell.2025.08.039)
