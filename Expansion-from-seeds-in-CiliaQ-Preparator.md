@@ -112,7 +112,9 @@ Three decisions: **the seed source**, **the seed settings** and **the threshold 
    objects; Otsu was too strict and left out parts of the dim cilia.
 4. **Leave the minimum object size after splitting at 200 voxels** to start. The objects separated in the figures had
    710 to 11,000 voxels; a split that would leave a smaller piece is undone. In the figure above, 50, 200 and 800 voxels
-   gave the same cilia; only 800 undid the split of the small spot below the bright cilium.
+   gave the same cilia; only 800 undid the split of the small spot below the bright cilium. How many voxels an object
+   has depends strongly on the voxel size (in the figures: 0.07 µm per pixel, 0.70 µm between planes), so check the
+   sizes of your objects and adjust the value if your voxels are much smaller or larger.
 5. **Run two or three typical images** and look at the result in Fiji (*Image › Stacks › Orthogonal Views* for the
    side views). Check: are touching objects two colours? Is no single object cut into pieces? Look at the brightest
    objects in particular (see the figure below).
@@ -209,6 +211,11 @@ number, it does not start and tells you which setting is wrong and why.
 - **A custom value of 0** for the object extent (or for the high intensity cores) lets every voxel pass, and the
   progress window shows a warning. A plane or time step without any signal (the same value everywhere) stays empty,
   and a note says so.
+- **For large objects, choose the *Subtract Background* radius larger than the objects.** Spot seeds can also mark
+  larger round objects, such as nuclei. If the radius is smaller than such an object, the background subtraction
+  carves into it: the object takes odd shapes, and it can get two seeds and be split in two. In a test with nuclei, a
+  radius below the nucleus size gave cross-shaped objects and split some nuclei; a radius above it, with a lighter
+  pre-blur, gave one oval object per nucleus.
 - **Use CiliaQ v0.2.2 to analyse the output.** CiliaQ v0.2.1 cannot read label images: it reads the channel as a mask,
   so touching objects are joined again.
 
