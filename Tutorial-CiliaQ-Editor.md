@@ -9,8 +9,10 @@ such mistakes by hand, before CiliaQ measures the cilia. It records every change
 ***
 
 <p align="center">
-   <i>Prefer a video? <a href="https://youtu.be/MJYeIk_jsCw">Watch the video tutorial on YouTube</a>.
-   It was made with an earlier version: the colors and buttons differ and more functions have been added, but the ideas are the same.</i>
+   <i>Prefer a video? <a href="https://youtu.be/MJYeIk_jsCw">Watch the video tutorial on YouTube</a>.   
+   Note though that it was made with an earlier version. Colors, layouts,  and buttons may differ and more functions have been added, but the ideas are the same. After watching the video, also read this page.</i>
+   <br><br>
+   <a href="https://youtu.be/MJYeIk_jsCw"><img src="https://img.youtube.com/vi/MJYeIk_jsCw/hqdefault.jpg" width=200px></a>
 </p>
 
 ***

@@ -10,7 +10,9 @@ cilia that the Preparator found.
 
 <p align="center">
    <i>Prefer a video? <a href="https://youtu.be/2H-jR04kPqY">Watch the video tutorial on YouTube</a>.
-   It was made with an earlier version: the dialogs look different and some functions that have become available later are not explained or shown, but the broader concepts are similar.</i>
+   Note though that it was made with an earlier version. Colors, layouts,  and buttons may differ and more functions have been added, but the ideas are the same. After watching the video, also read this page.</i>
+   <br><br>
+   <a href="https://youtu.be/2H-jR04kPqY"><img src="https://img.youtube.com/vi/2H-jR04kPqY/hqdefault.jpg" width=200px></a>
 </p>
 
 ***

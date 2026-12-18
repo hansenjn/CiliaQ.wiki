@@ -9,10 +9,8 @@ CiliaQ reconstructs the ciliary objects based on the image prepared by CiliaQ Pr
 ***
 
 <p align="center">
-   <i>Do you want to take this tutorial as a video? 
-   <br><b>No</b>: Just scroll down to read the written tutorial.
-   <br><b>Yes</b>: <a href="https://youtu.be/5xMBitze0wA">Watch it on YouTube</a>
-   </i>
+<i>Prefer a video? <a href="https://youtu.be/5xMBitze0wA">Watch the video tutorial on YouTube</a>.
+   Note though that it was made with an earlier version. Colors, layouts,  and buttons may differ and more functions have been added, but the ideas are the same. After watching the video, also read this page.</i>
    <br><br>
    <a href="https://youtu.be/5xMBitze0wA"><img src="https://img.youtube.com/vi/5xMBitze0wA/hqdefault.jpg" width=200px></a>
 </p>
