@@ -10,12 +10,11 @@ We have created video tutorials on our [CiliaQ YouTube Channel](https://www.yout
 
 ## The CiliaQ workflow in steps
 1. Installing the software and getting an overview about the CiliaQ workflow
-    - To install CiliaQ follow this [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ)
-    - Watch [this video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w)
+    - To install CiliaQ follow [this guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ)
+    - You can also watch [this partially outdated video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w)
         - Note: Since we generated the video, a new / better way to install the ImageJ 3D Suite has been become available. Please follow the [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ) for installing CiliaQ. The video tutorial, however, also introduces CiliaQ and thus, may still be helpful.
 2. CiliaQ Preparator - automatically segmenting cilia from background
-    - [Written tutorial](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator): from your own image to a segmentation, with a guide to choosing a method
-    - [Video tutorial on YouTube](https://youtu.be/2H-jR04kPqY) (made with an earlier, outdated version: the dialogs look different, less functions are included, the overall concept is similar)
+    - [Tutorial](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator): from your own image to a segmentation, with a guide to choosing a method
     - Settings-specific guides:
         - Why, when, and how to use [hysteresis threshold in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Hysteresis-threshold-in-CiliaQ-Preparator).
         - Why, when, and how to use [Canny 3D in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Canny-3D-in-CiliaQ-Preparator).
@@ -32,17 +31,15 @@ We have created video tutorials on our [CiliaQ YouTube Channel](https://www.yout
              - [Example 3: A 3D image acquired from cilia in cell culture whose intensity largely varied (high background signals, low signal to noise ratio)](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Finding-better-segmentation-settings-(Example-3))
 
 3. CiliaQ Editor - editing segmentations
-    - See the [written tutorial](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Editor)
-    - Watch [video tutorial on YouTube](https://youtu.be/MJYeIk_jsCw)
+    - [Tutorial](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Editor)
 4. CiliaQ - detecting and quantifying cilia from the segmented image and visualizing results
-    - See the [written tutorial](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ)
-    - Watch [video tutorial on YouTube](https://www.youtube.com/watch?v=5xMBitze0wA) (made with an earlier version)
-    - New in CiliaQ v0.2.2:
+    - [Tutorial](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ)
+    - New functions from CiliaQ v0.2.2 on:
         - [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ): keep touching cilia apart, join the pieces of a broken cilium, and link cilia across time.
         - [Basal body detection in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Basal-body-detection-in-CiliaQ): detect basal bodies, pair them with cilia, and track them in time-lapse images.
         - [Running CiliaQ from a macro](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ#running-ciliaq-from-a-macro), e.g. for a folder of images or on a server without a screen.
 5. Understand the parameters and interpret the results with your own custom workflow or using CiliaQ Explorer
-    - [Here](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters) we provide a written tutorial on the output parameters that you generate with CiliaQ, how to retrieve them from the output file, how they are calculated, and how they can be interpreted.
+    - Read the [tutorial on CiliaQ output parameters](https://github.com/hansenjn/CiliaQ/wiki/CiliaQ-Output-Parameters), which describes where to find them in the output file, how they are calculated, and how they can be interpreted.
     - Additionally, in 2025, we introduced CiliaQ Explorer, which can help you simply explore your results and perform quality control as well as statistics on them. For more details read [Burgdorf et al., 2025](https://doi.org/10.1016/j.xpro.2025.104128) and see the [CiliaQ Explorer github repository](https://github.com/burgdorfd/CiliaQ-Explorer).
 
 ## Learning CiliaQ analysis - run an example data set
@@ -50,7 +47,6 @@ Try analyzing images with CiliaQ with our [example data sets](https://github.com
 
 # Q&A: Question And Answer
 We provide Questions & Answers for commonly asked questions to help you perform and optimize your CiliaQ analysis. If you want to submit additional questions of common interest, please let us know (e.g. by e-mail to: jan.hansen (at) uni-bonn.de).
-
 
 ## Q&As for image generation
 ### How should I set up my microscope for creating images for CiliaQ analysis?
