@@ -1,12 +1,12 @@
 # ![CiliaQ](https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/20200618%20CiliaQ%20Logo%20Small.png?raw=true) Wiki
 Welcome to the CiliaQ wiki! Do you want to learn how to apply CiliaQ, how it works, or troubleshoot? Follow one of our [tutorials](https://github.com/hansenjn/CiliaQ/wiki#tutorials) and see our [Q&A section](https://github.com/hansenjn/CiliaQ/wiki#qa-question-and-answer) below.
 
-_Please note that the CiliaQ wiki is a lively platform and more content and functions of the wiki will be realized._
+_Please note that the CiliaQ wiki is continously revised and extended._
 
 # Tutorials
 Since 2026, you can get help from an AI assistant with the [CiliaQ LLM Kit](https://github.com/hansenjn/CiliaQ-LLM-Kit).
 
-We have created written up-to-date tutorials here in the wiki and had created video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.com/channel/UCnox6ECmgSnw4HeT7Ig3s7A) a few years ago. The written tutorials and the method guides below describe the current versions (CiliaQ Preparator v0.2.1, CiliaQ Editor v0.0.4, CiliaQ v0.2.2). The videos were made with earlier versions: the dialogs look different and some functions were not yet implemented, but the core concepts similar.
+We have created written up-to-date tutorials here in the wiki and had created video tutorials a few years ago, hosted on our [CiliaQ YouTube Channel](https://www.youtube.com/channel/UCnox6ECmgSnw4HeT7Ig3s7A). The written tutorials and the method guides below describe the current versions (CiliaQ Preparator v0.2.1, CiliaQ Editor v0.0.4, CiliaQ v0.2.2). The videos were made with earlier versions: the dialogs look different and some functions were not yet implemented, but the core concepts similar.
 
 ## The CiliaQ workflow in steps
 1. Installing the software and getting an overview about the CiliaQ workflow
@@ -26,7 +26,7 @@ We have created written up-to-date tutorials here in the wiki and had created vi
         - Why, when, and how to use [fraction thresholds in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Fraction-thresholds-in-CiliaQ-Preparator) (from v0.2.1 on).
         - How to run CiliaQ Preparator [from macros](https://github.com/hansenjn/CiliaQ/wiki/Macros-in-CiliaQ-Preparator).
     - Extended tutorials:
-        - How to find good CiliaQ Preparator settings for your data set? Learn how you **optimize CiliaQ Preparator settings** to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background:
+        - How to find good CiliaQ Preparator settings for your data set? Learn how you **optimize CiliaQ Preparator settings** to your image by following us while we search for good CiliaQ Preparator settings to obtain a good segmentation of cilia and background (Note that these were developed with an older version of CiliaQ Preparator that did not include newer methods like Ridge detection or local threshold methods):
              - [Example 1: A 2D image acquired from cilia on cultured cells](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets%3F)
              - [Example 2: A 3D image acquired from cilia on cells in a tissue](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-to-find-an-appropriate-segmentation-method-for-my-data-sets-(2)%3F#how-to-find-an-appropriate-segmentation-method-for-my-data-sets-example-2)
              - [Example 3: A 3D image acquired from cilia in cell culture whose intensity largely varied (high background signals, low signal to noise ratio)](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-Finding-better-segmentation-settings-(Example-3))
