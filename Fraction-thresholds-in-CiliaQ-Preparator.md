@@ -10,7 +10,7 @@ Both levels are measured anew in every image. So the same f adapts to each image
 twice as bright, its threshold is twice as high.
 
 **Use it when you want a threshold that you can understand and control with one number**, and that still adapts to
-the brightness of each image. Automatic methods such as Otsu or Triangle decide from the shape of the histogram, which
+the brightness of each image. [Automatic methods](Intensity-thresholds-in-CiliaQ-Preparator) such as Otsu or Triangle decide from the shape of the histogram, which
 also changes with how many cilia a field contains; a custom threshold does not adapt at all.
 
 ***LOCAL FRACTION of intensity range*** does the same in small tiles of the image, for fields whose brightness

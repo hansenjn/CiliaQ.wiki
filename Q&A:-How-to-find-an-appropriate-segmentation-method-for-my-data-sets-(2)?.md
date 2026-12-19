@@ -8,7 +8,7 @@ See also a similar Q&A for a different image here:
 </p>
 
 CiliaQ Preparator offers multiple methods to perform image segmentation:
-1. Segmentation based on a standard intensity threshold (e.g. determined by an automatic algorithm)
+1. Segmentation based on a standard intensity threshold (e.g. determined by an automatic algorithm) ([guide](https://github.com/hansenjn/CiliaQ/wiki/Intensity-thresholds-in-CiliaQ-Preparator))
 2. Using a hysteresis threshold ([guide](https://github.com/hansenjn/CiliaQ/wiki/Hysteresis-threshold-in-CiliaQ-Preparator))
 3. Using a custom developed method that we coined “Canny3D” and that employs edge detection ([guide](https://github.com/hansenjn/CiliaQ/wiki/Canny-3D-in-CiliaQ-Preparator))
 

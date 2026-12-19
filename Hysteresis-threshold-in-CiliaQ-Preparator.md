@@ -99,7 +99,7 @@ Image credit: Human Protein Atlas, CC BY 4.0, as above.
 
 ## Stack handling
 
-The two thresholds are calculated according to the stack handling set for that channel in the main dialog. Using a maximum projection is often beneficial for cilia images since it increases the percentage of foreground pixels in the histogram calculation that auto-threshold algorithms perform.
+The two thresholds are calculated according to the stack handling set for that channel in the main dialog. Using a maximum projection is often beneficial for cilia images since it increases the percentage of foreground pixels in the histogram calculation that auto-threshold algorithms perform. See also [Intensity thresholds](Intensity-thresholds-in-CiliaQ-Preparator#z-stacks-and-time-lapse-images-stack-handling).
 
 | Stack handling | Thresholds from | For the image in the figures |
 |---|---|---|
@@ -121,7 +121,7 @@ in a separate dialog:
 
 | Setting | What to enter | Default |
 |---|---|---|
-| Select method for low threshold | An *inclusive* automatic method (gives a lower value, so the masks include more), or *CUSTOM threshold* to enter a value yourself. | Triangle |
+| Select method for low threshold | An *inclusive* [automatic method](Intensity-thresholds-in-CiliaQ-Preparator) (gives a lower value, so the masks include more), or *CUSTOM threshold* to enter a value yourself. | Triangle |
 | Low threshold (if 'CUSTOM threshold' is chosen) | An intensity value of the preprocessed image. Only used with *CUSTOM threshold*. | 0 |
 | Select method for high threshold | A *strict* automatic method (gives a higher value, so fewer objects are kept), or *CUSTOM threshold* to enter a value yourself. | Otsu |
 | High threshold (if 'CUSTOM threshold' is chosen) | An intensity value of the preprocessed image, **higher than the low threshold**. Only used with *CUSTOM threshold*. | 0 |

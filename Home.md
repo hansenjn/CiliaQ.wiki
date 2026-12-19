@@ -1,21 +1,22 @@
 # ![CiliaQ](https://github.com/hansenjn/CiliaQ/blob/master/Webfiles/20200618%20CiliaQ%20Logo%20Small.png?raw=true) Wiki
-Welcome to the CiliaQ wiki! You are encountering problem with your own CiliaQ analysis or want to learn more about how to apply CiliaQ? See our [Q&A section](https://github.com/hansenjn/CiliaQ/wiki#qa-question-and-answer) or follow one of our [tutorials](https://github.com/hansenjn/CiliaQ/wiki#tutorials).
+Welcome to the CiliaQ wiki! Do you want to learn how to apply CiliaQ, how it works, or troubleshoot? Follow one of our [tutorials](https://github.com/hansenjn/CiliaQ/wiki#tutorials) and see our [Q&A section](https://github.com/hansenjn/CiliaQ/wiki#qa-question-and-answer) below.
 
 _Please note that the CiliaQ wiki is a lively platform and more content and functions of the wiki will be realized._
 
 # Tutorials
 Since 2026, you can get help from an AI assistant with the [CiliaQ LLM Kit](https://github.com/hansenjn/CiliaQ-LLM-Kit).
 
-We have created video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.com/channel/UCnox6ECmgSnw4HeT7Ig3s7A) and written tutorials here in the Wiki. Most of these are by now a bit out-dated but still provide the core CiliaQ concepts. We will rework the wiki during 2026-2027 to provide guidance with the most recent tools.
+We have created written up-to-date tutorials here in the wiki and had created video tutorials on our [CiliaQ YouTube Channel](https://www.youtube.com/channel/UCnox6ECmgSnw4HeT7Ig3s7A) a few years ago. The written tutorials and the method guides below describe the current versions (CiliaQ Preparator v0.2.1, CiliaQ Editor v0.0.4, CiliaQ v0.2.2). The videos were made with earlier versions: the dialogs look different and some functions were not yet implemented, but the core concepts similar.
 
 ## The CiliaQ workflow in steps
 1. Installing the software and getting an overview about the CiliaQ workflow
     - To install CiliaQ follow [this guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ)
     - You can also watch [this partially outdated video tutorial on YouTube](https://youtu.be/Dd2OI5pnf5w)
-        - Note: Since we generated the video, a new / better way to install the ImageJ 3D Suite has been become available. Please follow the [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ) for installing CiliaQ. The video tutorial, however, also introduces CiliaQ and thus, may still be helpful.
+        - Note: Since we generated the video, a new and better way to install the ImageJ 3D Suite has become available. Please follow the [guide](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ) for installing CiliaQ. The video tutorial, however, also introduces CiliaQ and thus, may still be helpful.
 2. CiliaQ Preparator - automatically segmenting cilia from background
     - [Tutorial](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator): from your own image to a segmentation, with a guide to choosing a method
     - Settings-specific guides:
+        - How [intensity thresholds](https://github.com/hansenjn/CiliaQ/wiki/Intensity-thresholds-in-CiliaQ-Preparator) work: the automatic methods (Triangle, Otsu, ...), how to choose one, stack handling, and the full 16-bit histogram.
         - Why, when, and how to use [hysteresis threshold in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Hysteresis-threshold-in-CiliaQ-Preparator).
         - Why, when, and how to use [Canny 3D in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Canny-3D-in-CiliaQ-Preparator).
         - Why, when, and how to use [ridge detection in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Ridge-detection-in-CiliaQ-Preparator) (filaments such as cilia, from v0.2.1 on).
@@ -80,13 +81,20 @@ Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-After-CiliaQ,-
 Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-are-the-cilia-numbered-in-the-output-txt-files%3F).
 
 ### Touching cilia are fused / detected as one object. How can I keep them apart?
-From CiliaQ Preparator v0.2.1 and CiliaQ v0.2.2 on: segment the cilia with ridge detection or expansion from seeds in CiliaQ Preparator. These methods give every cilium its own value (a label image). In CiliaQ, make sure to activated the checkbox *Contains labels* for that channel since otherwise labels will not be kept apart if they touch. Read [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ).
+From CiliaQ Preparator v0.2.1 and CiliaQ v0.2.2 on: segment the cilia with ridge detection or expansion from seeds in CiliaQ Preparator. These methods give every cilium its own value (a label image). In CiliaQ, make sure to activate the checkbox *Contains labels* for that channel since otherwise labels will not be kept apart if they touch. Read [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ).
 
 ### One cilium comes out as several pieces. How can I join them?
 From CiliaQ v0.2.2 on, *Join pieces closer than* joins the pieces of a cilium across a small gap, and its length runs across the gap. Note though that increasing the radius for joining can also fuse adjacent neighboring cilia and requires fine-tuning and careful validation of settings. Read [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ#joining-pieces-of-a-cilium).
 
 ### How can I run CiliaQ from a macro, e.g. for a folder of images or on a server?
 From CiliaQ v0.2.2 on, every setting can be given in a macro, and CiliaQ also runs headless (without a screen). Read [Running CiliaQ from a macro](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ#running-ciliaq-from-a-macro). For CiliaQ Preparator, read [Macros in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Macros-in-CiliaQ-Preparator).
+
+### Which automatic threshold method should I choose?
+There is no method that works best for every image. Read [Intensity thresholds in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Intensity-thresholds-in-CiliaQ-Preparator): it explains how the methods find their threshold, shows all 17 on one image of cilia, and describes how to choose one for your images. Note that the default method, *RenyiEntropy*, is often rather strict on images of cilia.
+
+### Some images of my data set have very few or no cilia. What should I watch out for?
+If you use an automatic threshold method, note that an automatic threshold method calculates a threshold for every image, even for an image without cilia, and then segments background as "cilia". Read [Across multiple images](https://github.com/hansenjn/CiliaQ/wiki/Intensity-thresholds-in-CiliaQ-Preparator#across-multiple-images) and [If an image contains no cilia](https://github.com/hansenjn/CiliaQ/wiki/Intensity-thresholds-in-CiliaQ-Preparator#if-an-image-contains-no-cilia).
+For other methods, like Ridge detection or spot detection, also consider that empty images can be wrongly segmented if automatic determination of parameters is applied (see the corresponding method pages).
 
 ### How and when could I use a manual threshold in CiliaQ Preparator?
 Read [this wikipost](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-and-when-could-I-use-a-manual-threshold-in-CiliaQ-Preparator%3F).
@@ -120,7 +128,7 @@ The advantage of using the option "Keep intensities above threshold" is useful t
 
 #### Use the option creating a "binary image" if you don't need marker intensity measures, your background intensity level in the image is actually "0", or you use Leica microscopes with HyD detectors
 If you don't need to read intensity information from the "reconstruction" / "marker" channel, you could use the "binary image" option, which makes it easier for you to scrutinize the mask generated by CiliaQ Preparator.
-Also, if your image background values are actually "0" (e.g., when using microscope's with noise-free detectors (e.g., Leica HyD detectors)), you should use a "binary image" option, since otherwise gaps in the marker staining may not be included in the mask if they have a zero intensity value.
+Also, if your image background values are actually "0" (e.g., when using microscopes with noise-free detectors, such as Leica HyD detectors), you should use a "binary image" option, since otherwise gaps in the marker staining may not be included in the mask if they have a zero intensity value. What a zero background does to automatic thresholds is explained in [If your background is zero](https://github.com/hansenjn/CiliaQ/wiki/Intensity-thresholds-in-CiliaQ-Preparator#if-your-background-is-zero).
 
 #### Use "Set intensities above thresholds to max unless 0 after preprocessing" when large parts of your image are "0" and the threshold can be 0 or lower (from v0.2.1 on)
 This option also creates a binary image. The difference to the other binary option is that voxels with an intensity of 0 after preprocessing always remain background, even if the threshold is 0 or lower. With the other binary option, such a threshold would turn the entire zero background into foreground, i.e., into one large object. Use this option when large areas of your image are exactly 0, e.g., the black borders of a stitched, cropped or masked image, or the background after *Subtract Background*.
@@ -136,7 +144,7 @@ Since Summer 2025, there is an additional plugin available that assists you in "
 In 2025, we additionally introduced CiliaQ Explorer, a python based software to load CiliaQ output files, run automatic quality control, and create first overview plots and statistics. For more details see the STAR Protocols publication introducing CiliaQ Explorer:
 > Burgdorf D, Yüksel S, Sieckmann K, Hansen JN, Wachten D, Jurisch-Yaksi N. Protocol for measuring cilium length using 3D confocal fluorescence microscopy, CiliaQ software, and a quality control pipeline. *STAR Protoc*. **2025** Oct 8;6(4):104128. doi: [10.1016/j.xpro.2025.104128](https://doi.org/10.1016/j.xpro.2025.104128).
 
-### My image has a low resolution an thus, my cilia are only 1–3 pixels wide and often break into pieces in CiliaQ. How can we improve this?
+### My image has a low resolution and thus, my cilia are only 1–3 pixels wide and often break into pieces in CiliaQ. How can we improve this?
 At low resolution (e.g. tissue scans at about 1 µm per pixel) a cilium is only 1–3 pixels wide and 2-15 pixels long. **Upscaling the images 2–3× before the Preparator can help** (*Image › Scale…*, bilinear or bicubic interpolation, all planes). Upscaling adds no information, but it gives the detectors more pixels across each cilium to "better connect" cilia. Consider to adjust all scale dependent parameters (e.g., radii, diameters) in CiliaQ Preparator and CiliaQ accordingly for the upscaled image, and
 check under *Image › Properties* that the pixel size was scaled too, so CiliaQ's µm values stay right. Memory and run
 time grow with the pixel count (9× in 2D at 3×).

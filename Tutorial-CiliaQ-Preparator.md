@@ -257,7 +257,7 @@ press OK. That dialog has a *Help* button that opens the method's page here in t
 
 | Method | In one line | Output | Details |
 |---|---|---|---|
-| Automatic thresholds (*Default*, *Huang*, *Li*, *Otsu*, *RenyiEntropy*, *Triangle*, ...) | ImageJ's automatic methods: one threshold for the whole channel, calculated from the image's intensities | mask | quick first look; works when cilia are clearly brighter than everything else |
+| Automatic thresholds (*Default*, *Huang*, *Li*, *Otsu*, *RenyiEntropy*, *Triangle*, ...) | ImageJ's automatic methods: one threshold for the whole channel, calculated from the image's intensities | mask | quick first look; works when cilia are clearly brighter than everything else; [Intensity thresholds guide](Intensity-thresholds-in-CiliaQ-Preparator) |
 | *CUSTOM threshold* | one threshold that you type in (field below the method) | mask | [Q&A: manual threshold](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-How-and-when-could-I-use-a-manual-threshold-in-CiliaQ-Preparator%3F) |
 | *HYSTERESIS threshold* | two thresholds: the low one sets how wide the objects are, the high one which objects are kept | mask | [Hysteresis threshold](Hysteresis-threshold-in-CiliaQ-Preparator) |
 | *CANNY 3D* | finds cilia by their edges (where brightness changes steeply), then fills them | mask | [Canny 3D](Canny-3D-in-CiliaQ-Preparator) |
@@ -299,7 +299,8 @@ removed (the Preparator warns).
 
 For a z-stack, this sets **from which voxels the automatic threshold is calculated**. The segmentation itself is
 then applied to the whole stack. It matters because automatic methods look at the histogram (how many voxels have
-which intensity), and in a z-stack almost all voxels are background.
+which intensity), and in a z-stack almost all voxels are background. See also the
+[Intensity thresholds guide](Intensity-thresholds-in-CiliaQ-Preparator#z-stacks-and-time-lapse-images-stack-handling).
 
 | Choice | Threshold calculated from | Use it when |
 |---|---|---|
@@ -326,7 +327,8 @@ Only for time-lapse images (several time points, also called frames).
 Automatic methods normally sort the intensities into 256 bins. In 16-bit images with very few bright voxels, 256 bins
 can be too coarse, and the threshold jumps. Tick this to use all 65,536 intensity values instead. It works only on
 16-bit images with automatic methods, and some methods become slow (Huang: about a minute per plane). Leave it off
-unless the thresholds look wrong or "jumpy" across images.
+unless the thresholds look wrong or "jumpy" across images. What the option changes, with a good and a bad
+example is shown in the [Intensity thresholds guide](Intensity-thresholds-in-CiliaQ-Preparator#the-option-automatic-threshold-from-the-full-16-bit-histogram).
 
 ### Segment more channels (e.g., basal body channel)
 

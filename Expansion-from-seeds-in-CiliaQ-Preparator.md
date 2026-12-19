@@ -31,7 +31,7 @@ segmented channel whose intensities match those of the unsegmented copy, and it 
 ## How it works in CiliaQ Preparator
 
 1. **Object extent.** All voxels of the preprocessed image at or above the *threshold for the object extent* can
-   belong to an object. The threshold is determined by an automatic method or given as a custom value. The stack
+   belong to an object. The threshold is determined by an [automatic method](Intensity-thresholds-in-CiliaQ-Preparator) or given as a custom value. The stack
    handling and *Threshold every time step independently* of the main dialog apply to it as for any other threshold.
    Voxels above the threshold that touch each other, also across planes, form the islands.
 2. **Seeds,** from one of three sources:

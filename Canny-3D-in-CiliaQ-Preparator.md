@@ -146,7 +146,7 @@ separate dialog:
 |---|---|---|
 | Sigma for Gaussian blur (pixels) | Strength of the 2D blur of each plane before edge detection. Higher: wider masks; close objects join. Usually keep it at 1 or below. | 1.0 |
 | Alpha (sensitivity for edge detection) | Sharpness of the edge detection. Lower: wider masks. Usually keep it at 5 or above. | 5.0 |
-| Select method for low threshold | An *inclusive* automatic method, applied to the **edge strength**, or *Custom Value* to enter a value yourself. | Triangle |
+| Select method for low threshold | An *inclusive* [automatic method](Intensity-thresholds-in-CiliaQ-Preparator), applied to the **edge strength**, or *Custom Value* to enter a value yourself. | Triangle |
 | Low threshold value (if custom value is chosen) | An edge-strength value. Only used with *Custom Value*. Works from v0.2.1 on (see Things to watch). | 0 |
 | Select method for high threshold | A *strict* automatic method, applied to the **edge strength**, or *Custom Value*. Must give a higher value than the low method. | Otsu |
 | High threshold value (if custom value is chosen) | An edge-strength value, **higher than the low threshold value**. Only used with *Custom Value*. Works from v0.2.1 on. | 0 |
