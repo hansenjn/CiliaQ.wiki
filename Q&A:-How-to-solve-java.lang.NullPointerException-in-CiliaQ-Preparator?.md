@@ -19,6 +19,8 @@ java.lang.NullPointerException
 
 ## The solution
 
+**From CiliaQ Preparator v0.2.1 on,** this error no longer appears: the Preparator stops with the message "the active image is not saved as a file" instead. The cause and the solution are the same.
+
 CiliaQ Preparator can only process an image which, in its state loaded into the plugin, is saved on the hard drive. Since CiliaQ Preparator will save output files automatically at the location where the input image is stored it cannot handle an image that is not stored on the hard drive since it does not have a "file location" property. To avoid this error make sure that the file you are running in CiliaQ Preparator is saved on the hard drive or only use the multi-task manager for selecting input files:
 
-![image](https://user-images.githubusercontent.com/27991883/209211775-e064ab48-37fc-4c83-a7c3-00dfbc48fca2.png).
+[![image](https://user-images.githubusercontent.com/27991883/209211775-e064ab48-37fc-4c83-a7c3-00dfbc48fca2.png)](https://user-images.githubusercontent.com/27991883/209211775-e064ab48-37fc-4c83-a7c3-00dfbc48fca2.png).
