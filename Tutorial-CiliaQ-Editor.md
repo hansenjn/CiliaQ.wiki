@@ -58,7 +58,7 @@ that the computer applies to all images alike. Too many edits can bias your data
     DeleteROI by the Pazour lab (see the Q&A *How can I clean CiliaQ output data* on the
     [Wiki home](https://github.com/hansenjn/CiliaQ/wiki#qa-question-and-answer));
   - a cilium broken into pieces: CiliaQ v0.2.2 can join pieces across a small gap
-    ([Joining in CiliaQ](Label-images-and-joining-in-CiliaQ#joining-pieces-of-a-cilium));
+    ([Joining in CiliaQ](Label-images-and-joining-in-CiliaQ#joining-the-pieces-of-a-cilium));
   - touching cilia: segment them as a label image with ridge detection or expansion from seeds
     ([Label images in CiliaQ](Label-images-and-joining-in-CiliaQ)).
 - **Be consistent.** Decide beforehand what you correct and how, and do the same for every image of the data set.
@@ -199,7 +199,7 @@ under the selection in another plane.
 | **A false object** (debris, a stained cell body, a mitotic spindle) | draw around it, **F4** | other cilia under the selection in other planes are removed too |
 | **A cilium broken into pieces** | a tight selection over the gap, **F1**, in every plane where the gap is | if the gap voxels are 0 in the copy, nothing is added (see the zero option) |
 | **A dim part missing** | a tight selection over the missing part, **F1**, plane by plane | do not add the background around it |
-| **Two cilia joined into one** | remove a line of voxels where they touch, **F2**, in **every plane** where they touch | the cut must be at least 2 voxels wide: CiliaQ also connects voxels that touch only at a corner, also across planes |
+| **Two cilia joined into one** | remove a line of voxels where they touch, **F2**, in **every plane** where they touch | the cut must be at least 2 voxels wide: with *Increase range for connecting* (on by default), CiliaQ also connects voxels that touch only diagonally, also across planes |
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2018.png"><img width="300" src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2018.png"

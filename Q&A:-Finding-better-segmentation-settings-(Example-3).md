@@ -29,7 +29,7 @@ Hi, thank you very much! I am happy to help you find better settings.
 
 I have looked at your images and tried a few things. I am not sure whether I have found the best possible settings but I will shortly explain what I selected and why. 
 
-First of all, I focused at distinguishing the cilia from background. To explore how we can optimize the Subtract Background function to the image I opened it in FIJI, split the channel (Image > Color > Split Channels), zoomed into a challenging region and then went to Image > Subtract Background, checked the preview option and looked at the image region depending on which radius in px I select.
+First of all, I focused at distinguishing the cilia from background. To explore how we can optimize the Subtract Background function to the image I opened it in FIJI, split the channel (Image > Color > Split Channels), zoomed into a challenging region and then went to Process > Subtract Background..., checked the preview option and looked at the image region depending on which radius in px I select.
 
 I noticed that when I decrease the radius from 10 to 5 pixels I still get all the cilia, since they are smaller than 10 px in width, but get rid of more background (focus on region down in image).
 
@@ -41,6 +41,8 @@ I noticed that when I decrease the radius from 10 to 5 pixels I still get all th
 </p>
 
 You may further optimize the radius but I then went for 5 px since I found it to be good. I next pressed OK to apply it and then looked at the image and the Gaussian Blur option. If you look at the very weakly labeled cilia, you can see that a challenge is that their signal is very noisy:
+
+**More general note (December 2026):** the radius of 5 px worked for this image. The right radius depends on the pixel size of your images and on the width of your cilia. We now provide more guidance under section [Choosing the radii for your pixel size](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator#choosing-the-radii-for-your-pixel-size) in the CiliaQ Preparator tutorial for how to choose it for your images.
 
 <p align="center">
    <a href="https://user-images.githubusercontent.com/27991883/197264794-40b15b7f-3f8e-44f4-a203-b69e25869a8a.png"><img src="https://user-images.githubusercontent.com/27991883/197264794-40b15b7f-3f8e-44f4-a203-b69e25869a8a.png" width=380></a>
@@ -71,7 +73,7 @@ Now let's launch a manual blur option and see what radius is good as a blur: Pro
    <a href="https://user-images.githubusercontent.com/27991883/197264894-5ab24a3b-4181-493b-8355-44f45175c2a3.png"><img src="https://user-images.githubusercontent.com/27991883/197264894-5ab24a3b-4181-493b-8355-44f45175c2a3.png" width=400></a>
 </p>
 
-Based on these observations I think that a blur value between 1 and 2 might perform relatively good. Note that the blur also widens the cilium a bit compared to the original image, which is however no problem if you only want to extract ciliary length or use intensity parameters for the centreline or the 10% highest pixels in the cilium. However, this may dilute a bit the overall intensity signals you may measure in cilia with CiliaQ later, if you go higher with the blur. But since that applies to all cilia moreover equally I usually do not consider this enlargement of the ciliary mask a problem.
+Based on these observations I think that a blur value between 1 and 2 might perform relatively good. Note that the blur also widens the cilium a bit compared to the original image, which is however no problem if you only want to extract ciliary length or use intensity parameters for the centreline or the 10% highest pixels in the cilium. However, this may dilute a bit the overall intensity signals you may measure in cilia with CiliaQ later, if you go higher with the blur. But since that applies to all cilia more or less equally I usually do not consider this enlargement of the ciliary mask a problem.
 
 For this example I set it to 1 and pressed OK.
 
@@ -111,4 +113,4 @@ This looks pretty good to me for detecting low-signal and high-signal cilia. Unf
 
 When comparing the image for a 1 px to a 2 px blur, you can see that the 2 px blur smooths a bit too much and thus we miss one cilium in this image with the 2 px blur (compare upper left in images). Thus, 1 px seems to be even better than 2 px. One may be able to optimize this even more and could also try 1.5 px or testing whether a different threshold than Otsu picks up more cilia while not picking up the image background.
 
-**Update for CiliaQ v0.2.2 and CiliaQ Preparator v0.2.1:** for dim, gappy cilia that break into fragments, CiliaQ v0.2.2 can join the pieces of a cilium across a small gap (*Join pieces closer than*, see [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ#joining-pieces-of-a-cilium)), and CiliaQ Preparator v0.2.1 offers [ridge detection](https://github.com/hansenjn/CiliaQ/wiki/Ridge-detection-in-CiliaQ-Preparator), which traces thin, dim filaments along their center line.
+**Update for CiliaQ v0.2.2 and CiliaQ Preparator v0.2.1:** for dim, gappy cilia that break into fragments, CiliaQ v0.2.2 can join the pieces of a cilium across a small gap (*Join pieces closer than*, see [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ#joining-the-pieces-of-a-cilium)), and CiliaQ Preparator v0.2.1 offers [ridge detection](https://github.com/hansenjn/CiliaQ/wiki/Ridge-detection-in-CiliaQ-Preparator), which traces thin, dim filaments along their center line. Note though that both methods require individual optimization or apply only to certain conditions (e.g., joining pieces only works if the gaps in the cilium segmentation are smaller than the distance between neighboring cilia).

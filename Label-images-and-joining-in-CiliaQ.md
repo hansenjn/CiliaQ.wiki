@@ -73,8 +73,8 @@ in all). Pieces of different labels are never joined.
    labels** in the basal-body dialog. In a macro, write `label-mode-basal-body`.
 4. Leave the other settings as for masks. One thing to keep in mind is the **minimum cilium size** (in voxels): a
    label image from ridge detection holds thin lines, one to a few voxels wide, so its cilia have far fewer voxels than
-   in a full-width mask. In our test on ICC IF z-stacks, most cilia of 4-8 µm had about 140-290 voxels
-(110-460 in all). Keep the default of
+   in a full-width mask. In our test on ICC IF z-stacks (0.07 µm / px, 0.7 µm / z-slice), most cilia of 4-8 µm had about 140-290 voxels
+   (110-460 in all), indicating that a minimum cilium size of 100 voxels would be a good minimum size. Keep the default of
    10 voxels, or set the minimum size from the smallest real cilia in your own images.
 
 ### Notes that CiliaQ gives

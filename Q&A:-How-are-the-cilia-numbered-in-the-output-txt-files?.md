@@ -8,7 +8,7 @@ You may find the labelling of detected cilia in the output images confusing at f
 <p align="center">
    <a href="https://user-images.githubusercontent.com/27991883/162587562-126f131b-44d6-4581-bed0-1eaf4911cc54.png"><img src="https://user-images.githubusercontent.com/27991883/162587562-126f131b-44d6-4581-bed0-1eaf4911cc54.png"></a>
    <br>
-   <i>Extracted image from an examplary ..._CQ_RP.tif file.</i>
+   <i>Extracted image from an exemplary ..._CQ_RP.tif file.</i>
 </p>
 
 **Update for CiliaQ v0.2.0 and later:**

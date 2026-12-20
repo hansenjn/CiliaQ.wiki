@@ -55,7 +55,8 @@ shows a note about this; when you run a macro, it does not. Therefore, do not po
   image: the log gives an ERROR and "This image was not processed - no output was written.", and the macro goes on with
   the next image. After a folder run, check that every image has its `_CQP.tif`.
 - `process=[active image in FIJI]` processes the front image, `process=[all images open in FIJI]` every open image.
-  The multi-task manager needs its dialog: a macro that asks for it processes the front image, with a warning.
+  *multiple images (open multi-task manager)* needs the dialog of the multi-file manager: a macro that asks for it
+  processes the front image, with a warning.
 
 ## Reusing the settings of an earlier run
 

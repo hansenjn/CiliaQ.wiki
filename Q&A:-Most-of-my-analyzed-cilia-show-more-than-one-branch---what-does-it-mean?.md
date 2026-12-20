@@ -17,7 +17,7 @@ It can also happen that multiple branches are detected for a cilium when you hav
    <i>Noisy images (left) may result in a noisy cilium detection (right, 3D rendering obtained with FIJI's VolumeViewer implemented in CiliaQ) - original image provided by (c) J.N.Hansen</i>
 </p>
 
-You will of course have much less of these inhomogeneities if you use the Canny3D technique because it includes a blur. So one option could be that you add a small Gaussian Blur to the image (you can select this in CiliaQ Preparator, also when not using Canny3D) to reduce side branches. See also Fig. 1G in the [CiliaQ Publication](https://link.springer.com/article/10.1140/epje/s10189-021-00031-y), showing for an exemplary image how the occurence of side branches is depending on the applied Gaussian Blur. Still as long as you can see that the skeleton correctly picks up the cilium (stretches across the center of the cilium) the side branches do not matter.  E.g. for the cilium shown above, CiliaQ revealed this skeleton, which nicely maps the center line only:
+You will of course have much less of these inhomogeneities if you use the Canny3D technique because it includes a blur. So one option could be that you add a small Gaussian Blur to the image (you can select this in CiliaQ Preparator, also when not using Canny3D) to reduce side branches. See also Fig. 1G in the [CiliaQ Publication](https://link.springer.com/article/10.1140/epje/s10189-021-00031-y), showing for an exemplary image how the occurrence of side branches is depending on the applied Gaussian Blur. Still as long as you can see that the skeleton correctly picks up the cilium (stretches across the center of the cilium) the side branches do not matter.  E.g. for the cilium shown above, CiliaQ revealed this skeleton, which nicely maps the center line only:
 
 <p align="center">
    <a href="	https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-01%2002.png"><img src="	https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-01%2002.png" height = 140></a>
@@ -25,7 +25,7 @@ You will of course have much less of these inhomogeneities if you use the Canny3
    <i>Detected centerline of the skeleton (3D rendering obtained with FIJI's VolumeViewer implemented in CiliaQ) - original image provided by (c) J.N.Hansen</i>
 </p>
 
-As it is implemented in CiliaQ that the only the "largest shortest path" in the skeletal tree is considered, all other branches are and, in this case, were neglected. So if the detected centerline for the cilium matches its shape the detection is fine, even if a high number of branches is reported.
+As it is implemented in CiliaQ that only the "largest shortest path" in the skeletal tree (i.e., the longest of the most direct paths between two points of the skeleton) is considered for the cilium length, all other branches are and, in this case, were neglected. So if the detected centerline for the cilium matches its shape the detection is fine, even if a high number of branches is reported.
 
 However in cases like the following, you must definitely improve the analysis, because the skeleton does not pick up the correct cilia shape, but follows side branches originating from the noise. 
 

@@ -27,7 +27,7 @@ Side note: CiliaQ considers cilia as touching the z borders of the images if par
    <p align="center">
       <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-08-06%20CiliaQ%20ed.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-08-06%20CiliaQ%20ed.png" width = 400></a>
       <br>
-      <i>Examplary ...CQP_ed.tif image created in the CiliaQ workflow. Only the channel revealing the ciliary segmentations (cyan) is displayed. The first slice image is displayed, showing that some ciliary masks are touching the z border (arrows). Original image provided by (c) J.N.Hansen.</i>
+      <i>Exemplary ...CQP_ed.tif image created in the CiliaQ workflow. Only the channel revealing the ciliary segmentations (cyan) is displayed. The first slice image is displayed, showing that some ciliary masks are touching the z border (arrows). Original image provided by (c) J.N.Hansen.</i>
 </p>
 
 If you want to retrieve results also for cilia that touch the z borders, you can select "additionally exclude... cilia touching x or y borders". Then also cilia touching z borders will be reported in the output files.
@@ -35,4 +35,4 @@ If you want to retrieve results also for cilia that touch the z borders, you can
 **Update for CiliaQ v0.2.0 and later:**
 - With a segmented basal body channel, the setting *Remove* in the basal-body dialog can exclude cilia without a basal body (the default removes cilia without basal bodies and basal bodies without cilia). These cilia also get white / grey IDs in the 3D images. From v0.2.2 on, the header of the `_CQ.txt` file counts them separately (`# cilia excluded by the BB filter:`). See [Basal body detection in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Basal-body-detection-in-CiliaQ).
 - In a 2D image, CiliaQ ignores the z border by itself (see [this Q&A](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-When-I-run-CiliaQ-on-a-2D-image,-the-results-files-are-missing-results.-Why%3F)).
-- In the `_CQ_RP.tif` file, the IDs of excluded cilia are yellow and those of reported cilia white.
+- In the `_CQ_RP.tif` file, the colours differ from the 3D images: there, the IDs of excluded cilia are yellow and those of reported cilia white. So a white / grey ID means "excluded" in the 3D images, but "reported" in the `_CQ_RP.tif` file.

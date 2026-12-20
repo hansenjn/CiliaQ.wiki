@@ -37,7 +37,7 @@ One can try this out: Go to Image > Adjust > Threshold and test different automa
    <i>Thresholded image. By selecting "Otsu" in the dialog called by Image > Adjust > Threshold, the threshold algorithm "Otsu" was used to automatically determine an intensity threshold value that may well separate foreground (which in this case represents cilia) and background. The threshold value can be read from the dialog ("32"). The consequence of applying this threshold is automatically visualized in the image. Red indicates pixels whose intensity level lies at or above the threshold of 32 and which, thus, are considered "ciliary" pixels. Black indicates pixels whose intensity level lies below the threshold of 32 and which, thus, are considered "non-ciliary" or "background" pixels. Because the intensity level of cilia and some background structures is similar, the threshold could not separate cilia from background and thus yielded also many "ciliary" pixels that represent background structures. At the same time, some cilia were incompletely detected.</i>
 </p>
 
-This problem can be solved by using additional image processing steps before segmentation. Such steps (i.e. Subtract Background, Divide by Background, Gaussian Blur) are also offered in CiliaQ Preparaptor and thus can be automatically performed before segmentation in CiliaQ Preparator. In the imagehere a Subtract Background step makes sense as it may equalize the intensity differences between regions and may remove background staining and/or labeling of the cell soma. Because structures other than cilia are generally wider than the filamentous cilia, applying a background subtraction with a small radius can remove the wider structures while keeping small ones like the cilia. 
+This problem can be solved by using additional image processing steps before segmentation. Such steps (i.e. Subtract Background, Divide by Background, Gaussian Blur) are also offered in CiliaQ Preparator and thus can be automatically performed before segmentation in CiliaQ Preparator. In the image here a Subtract Background step makes sense as it may equalize the intensity differences between regions and may remove background staining and/or labeling of the cell soma. Because structures other than cilia are generally wider than the filamentous cilia, applying a background subtraction with a small radius can remove the wider structures while keeping small ones like the cilia. 
 
 To search for a good radius for background subtraction, you can visualize the effect of different subtract background radiuses manually as follows: 
 1. Go to the Brightness and Contrast Window and press "Reset" to remove the labeling from the intensity threshold.
@@ -67,12 +67,14 @@ However, there will be still large intensity differences among cilia, which can 
    <i>Adjusting the "Rolling ball radius" to 1 pixel.</i>
 </p>
 
-To better see this, one can apply the "Subtract Background" method with a radius of 1 pixel and then adjust the displayed maximum in the B&C window: you can see that bascially only cilia are left now:
+To better see this, one can apply the "Subtract Background" method with a radius of 1 pixel and then adjust the displayed maximum in the B&C window: you can see that basically only cilia are left now:
 <p align="center">
    <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2007.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2007.png" width=600></a>
    <br>
    <i>Adjusting the maximum in the B&C window allows to better appreciate the effect of a Background Subtraction with a "Rolling ball radius" of 1 pixel.</i>
 </p>
+
+> **Note (December 2026):** the radii in this answer worked for this image. The right radius depends on the pixel size of your images and on the width of your cilia, and a very small radius, such as 1 pixel, can also remove dim parts of the cilia. Further information on how to choose the radius for your image can be found in section [Choosing the radii for your pixel size](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator#choosing-the-radii-for-your-pixel-size) of the CiliaQ Preparator tutorial.
 
 Now we have removed the background, but some cilia look "gappy". Bridging such gaps is possible by employing a Gaussian Blur - which is also available as a setting in CiliaQ Preparator. To manually perform this go to Process > Filters > Gaussian Blur. You can also use a "Preview" checkbox in the Gaussian Blur dialog to live update the image based on the radius you set. This allows you to adjust and select an optimal radius.
 
@@ -110,7 +112,7 @@ In the hysteresis threshold method we then select the threshold methods that we 
    <i>Setting up the Hysteresis threshold method in CiliaQ Preparator.</i>
 </p>
 
-In the CQP.tif file produced by CiliaQ Preparator, you can assess cilia deteciton as explained in the user guide under CiliaQ Editor.
+In the CQP.tif file produced by CiliaQ Preparator, you can assess cilia detection as explained in the user guide under CiliaQ Editor.
 
 <p align="center">
    <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2014.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202021-04-07%2014.png" width=600></a>
@@ -136,7 +138,7 @@ When assessing the output image by Canny3D we see that you were able to detect a
    <i>Output file of CiliaQ Preparator employing Canny3D - To obtain the shown image, a maximum projection of the output stack was created, only the segmented and the raw channel were selected in the channels tool (Image > Color > Channels tool, set to "Composite" mode, check only the segmented and the raw channel), the segmented channel was colored in Cyan (select with the bar below the image the segmented Channel and in the channels tool, go to More > Cyan) to better see the detected cilia, and Brightness&Contrast were slightly adjusted for both channels.</i>
 </p>
 
-## Conlusions from this search for good CiliaQ Preparator settings for the image stack: 
+## Conclusions from this search for good CiliaQ Preparator settings for the image stack: 
 For the present image it is really hard to find a good segmentation method for all cilia because cilia and background are so heterogeneous and intensity levels of cilia and background structures largely overlap. In the end one needs to decide which bias is better to take - in any case, to be precise, one will have to perform a little bit of editing with CiliaQ Editor. One can either use the hysteresis based threshold method and manually add cilia pixels that are not detected by using CiliaQ Editor or one can use the Canny 3D method and remove incorrectly as-cilia-detected structures (orange circle in image above).
 
 What one also needs to consider in this image is that in cases where a lot of cilia are closeby (green circle), one may not be able to automatically separate adjacent cilia. This is the case with either of the two methods and requires editing. If you can distinguish the cilia by eye, you may separate them by correcting the mask in CiliaQ Editor. But with Canny 3D you will run much more into these issues because it segments the cilia as broader structures than most intensity-threshold bases methods due to detecting and including the edges of the cilia. Thus, using Canny3D, one more likely fuses adjacent cilia.

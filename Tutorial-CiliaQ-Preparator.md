@@ -135,7 +135,7 @@ show this again until the next update* to silence it.
 | Choice | What happens |
 |---|---|
 | *active image in FIJI* | the image in front (the one you clicked last) |
-| *multiple images (open multi-task manager)* | a list of files that you make after the settings (see [Choosing the files](#choosing-the-files-and-running)); the files do not need to be open |
+| *multiple images (open multi-task manager)* | a list of files that you make after the settings in the multi-file manager (see [Choosing the files](#choosing-the-files-and-running)); the files do not need to be open |
 | *all images open in FIJI* | every open image, one after the other |
 
 All images of one run get the **same settings**. The Preparator processes them one after the other, without asking
@@ -159,7 +159,7 @@ anything in between ("batch processing"). So you can start 100 images and do som
 number format saved in that file.
 
 **Keep computer awake during processing:** moves the mouse pointer now and then, so that the computer does not go to
-sleep during a long run (the only way to avoid Mac Books fall asleep unintentionally).
+sleep during a long run (the only way to keep MacBooks from falling asleep unintentionally).
 
 **Help** opens the CiliaQ repository on GitHub.
 
@@ -358,7 +358,8 @@ This sets which values the kept voxels get in the output. It applies to all segm
 | *Set intensities above thresholds to max unless 0 after preprocessing (creates a binary image)* | as the binary style, but voxels that are 0 after preprocessing stay background | images with large areas of exactly 0 (e.g. black borders of stitched images) where a threshold of 0 would otherwise fill them. |
 
 Ridge detection and expansion from seeds always write labels, and spot detection writes single voxels, whatever the
-style. The progress window notes this; other channels are not affected.
+style. The progress window notes this. Other channels are not affected. With the third style, voxels that are 0 after
+preprocessing are also kept out of the object extent of expansion from seeds.
 
 **Images with a background of exactly 0.** Some detectors (e.g. some photon-counting detectors) or a detector offset
 give a background of exactly 0, also between the bright pixels of a dim cilium. The preprocessing blur extends the

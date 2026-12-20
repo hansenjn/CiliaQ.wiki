@@ -115,7 +115,7 @@ and the threshold segments much of the background.
 </p>
 
 <p align="center"><em>
-<b>Left:</b> A histogram region of the darkest 24 of the 256 bins (linear scale) is shown with the fitted bell curves of the dark group (blue) and overlaid, and the threshold (red, 246) marked where they cross. <b>Right:</b> pixels with intensities above the threshold are marked in magenta.
+<b>Left:</b> A histogram region of the darkest 24 of the 256 bins (linear scale) is shown with the fitted bell curves of the dark group (blue) and the bright group (magenta) overlaid, and the threshold (red, 246) marked where they cross. <b>Right:</b> pixels with intensities above the threshold are marked in magenta.
 Image credit: Human Protein Atlas, CC BY 4.0, as above.
 </em></p>
 
@@ -272,7 +272,7 @@ is then applied to every plane.
 
 | Stack handling | The threshold is calculated from | Use it when |
 |---|---|---|
-| *apply threshold determined in a maximum-intensity-projection* (the default) | the maximum projection of the stack | most z-stacks: every cilium is represented with its brightest values, and the background peak becomes smaller since all the background planes contribute less pixels to the histogram  |
+| *apply threshold determined in a maximum-intensity-projection* (the default) | the maximum projection of the stack | most z-stacks: every cilium is represented with its brightest values, and the background peak becomes smaller since all the background planes contribute fewer pixels to the histogram  |
 | *apply threshold determined in the stack histogram* | all voxels of all planes together | rarely useful unless you have a densely ciliated tissue: the many planes with only background pull most methods towards low thresholds |
 | *apply a separate threshold for each slice* (new in v0.2.1) | each plane on its own | the brightness changes strongly with depth, e.g. in thick tissue. Not possible with hysteresis and expansion from seeds, which connect objects through the planes: they use the stack histogram instead, with a note. |
 | *input image is no stack* | the first plane only | single 2D images |

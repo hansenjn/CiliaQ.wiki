@@ -24,7 +24,7 @@ The choice of imaging method and settings is largely dependent on the research q
 Below you will find a few examples / recommendations / considerations.
 
 ### Tips from my experience:
-We typically image cilia with a 63x water- or oil-immersion objective, z-step sizes of 0.5 to 1 micron, and pixel sizes of 0.07 to 0.4 micron / px. Also 40x objectives can provide a sufficient resolution. CiliaQ analysis was easiest and most accurate at pixel sizes of 0.07 to 0.15 micron / px, and z step sizes of 0.5-0.7 micron / px.
+We typically image cilia with a 63x water- or oil-immersion objective, z-step sizes of 0.5 to 1 micron, and pixel sizes of 0.07 to 0.4 micron / px. Also 40x objectives can provide a sufficient resolution. CiliaQ analysis was easiest and most accurate at pixel sizes of 0.07 to 0.15 micron / px, and z step sizes of 0.5-0.7 micron.
 
 ### Considerations for imaging settings:
 - the finer the pixel size, the more accurate length measurements and intensity profiles along cilia will be, since fine changes in ciliary length may be detectable.
@@ -33,7 +33,9 @@ We typically image cilia with a 63x water- or oil-immersion objective, z-step si
 
 ### Considerations for epifluorescence microscopy:
 - For strong length changes a 20x or 40x imaging epifluorescence microscopy may be sufficient.
-- Epifluorescence microscopy often creates off-focus blurring or artefacts in the image, which makes 3D analysis harder or may deform ciliary masks / detection. Thus, try to suppress such artefacts by using the Subtract Background Method in CiliaQ Prepararator with a relatively small radius that is corresponding to a little bit wider than the width of a sharp cilium in the image (e.g., 10 px in a high res, 4 px in a low res image). Please see this [wiki post](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F) for details.
+- Epifluorescence microscopy often creates off-focus blurring or artefacts in the image, which makes 3D analysis harder or may deform ciliary masks / detection. Thus, try to suppress such artefacts by using the Subtract Background Method in CiliaQ Preparator with a relatively small radius that is corresponding to a little bit wider than the width of a sharp cilium in the image (e.g., 10 px in a high res, 4 px in a low res image). Please also read this [wiki post](https://github.com/hansenjn/CiliaQ/wiki/Q&A:-The-detected-ciliary-objects-(_RP_3D.tif-file)-are-much-wider-and-deformed-compared-to-how-I-see-the-cilia-in-the-image%3F-Why%3F) for more details. For how to choose the subtract background radius for the pixel size of your images, see also [Choosing the radii for your pixel size](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator#choosing-the-radii-for-your-pixel-size) in the CiliaQ Preparator tutorial. 
+
+The new ridge detection method introduced in CiliaQ Preparator v0.2.1 includes a ["Copy rule"](https://github.com/hansenjn/CiliaQ/wiki/Ridge-detection-in-CiliaQ-Preparator#clean-up-rules) that can also help with removing out-of-focus copies that are displaced compared to the in-focus cilium.
 
 
 ### Considerations 3D vs 2D and for processing of 3D stacks:

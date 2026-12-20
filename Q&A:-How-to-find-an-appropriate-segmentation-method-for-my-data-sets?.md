@@ -33,7 +33,9 @@ This means we need to cope with the following challenges:
 1. The range of intensities that differentiates the background structures from cilia is low and not homogeneous in all image regions. How to find a good threshold that separates cilia from background in all regions?
 2. How to normalize the intensities of cilia so that we can get continuous cilia while applying the same threshold everywhere?
 
-We **first** try to solve these issue by normalizing intensities in the image. We can e.g. normalize intensities in the image based on the size of an object. If we subtract the local background with a small radius (e.g. 10 px) we will remove larger blurred areas, while cilia that are fine structures will stay. If we further decrease the radius we might be possible to even normalize intensities within cilia (e.g. 5px). To test this approach, duplicate the maximum projection image (Image > Duplicate) and then subtract the background (Image > Subtract Background > select 5 px and press OK). In the resulting image (see below), we see that the image is reduced to the cilia structures, background / defocused background is mostly gone, intensities of cilia are a little bit more similar. This makes segmentation easier. However there are still intensity differences between cilia.
+We **first** try to solve these issue by normalizing intensities in the image. We can e.g. normalize intensities in the image based on the size of an object. If we subtract the local background with a small radius (e.g. 10 px) we will remove larger blurred areas, while cilia that are fine structures will stay. If we further decrease the radius we might be possible to even normalize intensities within cilia (e.g. 5px). To test this approach, duplicate the maximum projection image (Image > Duplicate) and then subtract the background (Process > Subtract Background... > select 5 px and press OK). In the resulting image (see below), we see that the image is reduced to the cilia structures, background / defocused background is mostly gone, intensities of cilia are a little bit more similar. This makes segmentation easier. However there are still intensity differences between cilia.
+
+> **Update (December 2026):** the radius of 5 px worked for this image. The right radius depends on the pixel size of your images and on the width of your cilia. Further information on how to choose the radius for your image is provided in the section [Choosing the radii for your pixel size](https://github.com/hansenjn/CiliaQ/wiki/Tutorial-CiliaQ-Preparator#choosing-the-radii-for-your-pixel-size) of the CiliaQ Preparator tutorial.
 
 <p align="center">
    <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2002.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2002.png" width=680></a>
@@ -53,7 +55,7 @@ We see that, when using the method *Huang*, many cilia are not continuously dete
    <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
-With the method *Triangle* it looks much better but we face the problem that some cilia are so bright, that the detection gets them as big blobs. While others are fine and well detected. If we used that threshold algorithm fro segmentation, we will face a lot of bias in the morphological output parameters from CiliaQ.
+With the method *Triangle* it looks much better but we face the problem that some cilia are so bright, that the detection gets them as big blobs. While others are fine and well detected. If we used that threshold algorithm for segmentation, we will face a lot of bias in the morphological output parameters from CiliaQ.
 
 <p align="center">
    <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2004.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2004.png" width=680></a>
@@ -69,8 +71,8 @@ The method *Li* seems to work best among all thresholding methods. However, stil
    <i>Thresholding of the background-subtracted maximum-intensity-projection image - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
-Nonetheles, we can still try a **second**, alternative way to cope with the intensity differences in the image. 
-Let’s try other alternatives offered by CiliaQ Preparator, i.e. the Canny3D method that relies on edge detection and hysteresis thresholding. Edge detection is more robust to detect cilia even when the intensity levels are inhomogeneous. This however we may not manually try (because performing all the steps manually would take quite some steps) but using *CiliaQ Preparator*. To this end, we feed the original image into *CiliaQ Preparator*, select the Subtract Background 5 px option (as we found taht this helps - see above), and select the Canny 3D method.
+Nonetheless, we can still try a **second**, alternative way to cope with the intensity differences in the image. 
+Let’s try other alternatives offered by CiliaQ Preparator, i.e. the Canny3D method that relies on edge detection and hysteresis thresholding. Edge detection is more robust to detect cilia even when the intensity levels are inhomogeneous. This however we may not manually try (because performing all the steps manually would take quite some steps) but using *CiliaQ Preparator*. To this end, we feed the original image into *CiliaQ Preparator*, select the Subtract Background 5 px option (as we found that this helps - see above), and select the Canny 3D method.
 
 <p align="center">
    <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2006.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2006.png"></a>
@@ -78,7 +80,7 @@ Let’s try other alternatives offered by CiliaQ Preparator, i.e. the Canny3D me
    <i>Setting up CiliaQ Preparator to employ background subtraction and Canny 3D</i>
 </p>
 
-In the next step, CiliaQ Preparator allows several options for Canny3D. To understand what the individual options mean in more detail, you may read the paragraph in the CiliaQ preprint. Usually, I recommend to first go with the standard settings and see how they perform.
+In the next step, CiliaQ Preparator allows several options for Canny3D. To understand what the individual options mean in more detail, you may read the paragraph in the CiliaQ paper (Hansen et al. 2021, <i>Eur. Phys. J. E</i> 44, 18, [doi:10.1140/epje/s10189-021-00031-y](https://doi.org/10.1140/epje/s10189-021-00031-y)). Usually, I recommend to first go with the standard settings and see how they perform.
 
 <p align="center">
    <a href="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2007.png"><img src="https://raw.githubusercontent.com/wiki/hansenjn/CiliaQ/figures/QA%202020-10-08%2007.png"></a>
@@ -110,7 +112,7 @@ Still there are some cilia that lie so close that they are detected as a merged 
    <i>Multiple connected cilia objects in an individual slice of the 3D image segmented using Canny 3D - original image provided by (c) Eirini Tsekitsidou</i>
 </p>
 
-Lastly, you can always optimize it further. What you can still try is to play a bit with the Canny settings. E.g. one could try to get finer cilia by reducing the blur in the canny settings but this could also make the cilia objects less connected. One could also play with the alpha from the sobel filter and see whether it gets still better.
+Lastly, you can always optimize it further. What you can still try is to play a bit with the Canny settings. E.g. one could try to get finer cilia by reducing the blur in the canny settings but this could also make the cilia objects less connected. One could also play with the alpha of the edge filter (Canny-Deriche filter; see [Canny 3D in CiliaQ Preparator](https://github.com/hansenjn/CiliaQ/wiki/Canny-3D-in-CiliaQ-Preparator#alpha)) and see whether it gets still better.
 
 There will probably still be possibilities to optimize this even further also in CiliaQ. E.g. you can compare to switch on or switch off the „Increase range“ option in CiliaQ to better detect the in homogeneously stained cilia if they have gaps. Or you may further play with the Subtract Background radius that we selected in CiliaQ Preparator. 
 

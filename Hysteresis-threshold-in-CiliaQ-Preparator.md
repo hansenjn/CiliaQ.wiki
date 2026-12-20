@@ -131,8 +131,8 @@ in a separate dialog:
 ## Things to watch
 
 - **The low threshold must be below the high one.** If it is not, the Preparator shows a note for each image in its
-  progress window. The result is then no hysteresis: with Otsu low and Triangle high, the result may be the same
-  as Triangle alone.
+  progress window, but it still segments the image. The result is then no hysteresis: everything above the low
+  threshold is kept. Then, the result is the same as if only the low threshold was applied. E.g., for a typical cilia image, with Otsu low and Triangle high, the result is most likely the same as Otsu alone.
 - **The same method for both** works like a plain, NON-hysteresis threshold; the Preparator warns before it starts.
 - **Images whose background is mostly exactly 0:** the method for the high threshold can return 0, so the pair is
   inverted and everything above the low threshold is kept. The same note appears. Use other methods or a *CUSTOM threshold*.

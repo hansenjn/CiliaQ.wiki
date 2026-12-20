@@ -1,7 +1,7 @@
 ## System requirements
 CiliaQ is a plugin for ImageJ and thus, it requires the installation of ImageJ or the ImageJ distribution Fiji on your computer (see below).
 
-Versions: Early CiliaQ versions were tested on versions 1.51n, 1.51r, 1.51u, 1.52i. CiliaQ v0.2.2 and CiliaQ Preparator v0.2.1 were tested in Fiji with ImageJ 1.54p. However, it should not be required that you install a specific ImageJ version for your CiliaQ analysis. Nonetheless, it is better not mix ImageJ versions within a data set as different versions of ImageJ may handle some things (e.g., auto-thresholds) slightly differently.
+Versions: Early CiliaQ versions were tested on versions 1.51n, 1.51r, 1.51u, 1.52i. CiliaQ v0.2.2 and CiliaQ Preparator v0.2.1 were tested in Fiji with ImageJ 1.54p. However, it should not be required that you install a specific ImageJ version for your CiliaQ analysis. Nonetheless, it is better not to mix ImageJ versions within a data set as different versions of ImageJ may handle some things (e.g., auto-thresholds) slightly differently.
 
 ### Hardware requirements
 ImageJ/FIJI does not require any specific hardware and can also run on low-performing computers. However, a RAM is required that allows to load one image sequence that you aim to analyze into your RAM at least twice. ImageJ does not require any specific graphics card. The speed of the analysis depends mainly on the processor speed. Only the generation of 3D visualizations, an optional function of CiliaQ, will use the graphics card of the computer.
@@ -20,8 +20,8 @@ On Mac OS, do not place the ImageJ / FIJI application into the "Applications" fo
 
 ## Installing CiliaQ
 Once you have an instance of FIJI or ImageJ running on your computer, you can install CiliaQ. There are two ways for installing CiliaQ:
-1. Via the update manager of FIJI / ImageJ2. To do this scroll down to heading 1. or click [here](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ/#1-installing-ciliaq-to-fiji--imagej2)
-2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](https://github.com/hansenjn/CiliaQ/wiki/Installing-CiliaQ/#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually).
+1. Via the update manager of FIJI / ImageJ2. To do this scroll down to heading 1. or click [here](#1-installing-ciliaq-to-fiji--imagej2)
+2. Manual installation in a pure ImageJ or if your FIJI / ImageJ2 cannot access the internet. To do this scroll down to heading 2. or click [here](#2-installing-ciliaq-to-a-pure-imagej--installing-ciliaq-manually).
 
 ### 1. Installing CiliaQ to FIJI / ImageJ2
 Since December 2022, CiliaQ can be simply installed through FIJIs update manager. This also ensures that you always get the latest CiliaQ release when you update your FIJI / ImageJ2. Pursue the installation as follows:

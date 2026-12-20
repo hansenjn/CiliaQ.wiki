@@ -1,7 +1,7 @@
 *RIDGE DETECTION (filaments)* traces each filament, such as a cilium or a flagellum, **along its centre line**, and
 writes a **label image**: every filament gets its own value. So:
 
-- each filament becomes one thin line, one pixel wide, in the plane where it is in focus;
+- each filament becomes one thin line, one to a few voxels wide, in the plane where it is in focus;
 - two filaments that touch stay two objects; two that cross stay two as well, if the *crossing rule* is on;
 - the shape decides, not only the brightness: long, narrow structures are traced; a dot or a round blob gives no
   line, or only a short one that the minimum length removes.
@@ -268,8 +268,8 @@ follow the cilia through z as thin lines, and the spot stays an object of its ow
 ## Clean-up rules
 
 Most cilia and flagella do not have branches. Where lines meet, these rules decide which lines belong to different
-filaments and keep them apart. The rules themselves never delete anything; only the short-piece step (if set to *drop*)
-and the fork trim remove points. The rules run in the order of the table.
+filaments and keep them apart. Apart from the copy rule, which drops out-of-focus copies, the rules never delete
+anything; only the copy rule, the short-piece step (if set to *drop*) and the fork trim remove points. The rules run in the order of the table.
 
 **The branch, crossing and parallel rules only matter in z-stacks.** In a stack, the lines found in neighbouring planes
 are joined into 3D objects, and these rules say which lines may not be joined. On a single plane, every traced line is
@@ -317,8 +317,7 @@ What you can do:
   that contains crossings, and compare with your usual radius.
 - **Check whether the copy matters for your measurement.** If the copy hangs on its filament as a short side branch,
   the length that CiliaQ measures does not change, because CiliaQ measures the length along the longest path through
-  the filament. If the copy is an object of its own, the minimum filament length removes it, as long as it is shorter
-  than this minimum.
+  the filament's skeleton (the longest of the most direct paths between two end points of the skeleton). If the copy is an object of its own and it is hort (does not follow the whole in-focus image), the minimum filament length could be fine-tuned to remove it.
 
 **When to switch on the parallel rule:** filaments that often run side by side and are traced as one object. Check
 first that sigma is not set below the derived value: with the derived sigma, filaments a few pixels apart are usually
