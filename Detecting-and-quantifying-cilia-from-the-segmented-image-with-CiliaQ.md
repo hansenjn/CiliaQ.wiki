@@ -58,7 +58,7 @@ By start processing the analysis will start.
 
 **C)** All images open in FIJI: Here all the images that are open in FIJI will be processed, one after the other.
 
-Note: Generally, when subjecting multiple images to CiliaQ, the plugin will process the images one after the other. This “batch-processing” is particularly helpful for large data sets, as it allows you to run, e.g., 100 images just by one click and then, as no further user interaction is required, you can spend the time while the images are processed with something else. If you want to automate large CiliaQ runs and run multiple files in parallel on a server, you can use CiliaQ headless and call it via macros - further guidance is available on the wiki page explaining how to [run CiliaQ from a macro](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ#running-ciliaq-from-a-macroon).
+Note: Generally, when subjecting multiple images to CiliaQ, the plugin will process the images one after the other. This “batch-processing” is particularly helpful for large data sets, as it allows you to run, e.g., 100 images just by one click and then, as no further user interaction is required, you can spend the time while the images are processed with something else. If you want to automate large CiliaQ runs and run multiple files in parallel on a server, you can use CiliaQ headless and call it via macros - further guidance is available on the wiki page explaining how to [run CiliaQ from a macro](https://github.com/hansenjn/CiliaQ/wiki/Detecting-and-quantifying-cilia-from-the-segmented-image-with-CiliaQ#running-ciliaq-from-a-macro).
 
 ---
 
@@ -129,12 +129,12 @@ Both ways are explained below:
    <br>
    <a href="https://user-images.githubusercontent.com/27991883/171737532-094b3470-fbfb-4423-a9d5-2b0875acd956.png"><img src="https://user-images.githubusercontent.com/27991883/171737532-094b3470-fbfb-4423-a9d5-2b0875acd956.png"></a>
    <br>
-   Image sources: Hansen, et al. CiliaQ: a simple, open-source software for automated quantification<br>of ciliary morphology and fluorescence in 2D, 3D, and 4D images. <i>Eur. Phys. J. E_ 44, 18</i> (2021).<br><a href="https://doi.org/10.1140/epje/s10189-021-00031-y">doi: 10.1140/epje/s10189-021-00031-y</a>. Licensed under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>.
+   Image sources: Hansen, et al. CiliaQ: a simple, open-source software for automated quantification<br>of ciliary morphology and fluorescence in 2D, 3D, and 4D images. <i>Eur. Phys. J. E</i> 44, 18 (2021).<br><a href="https://doi.org/10.1140/epje/s10189-021-00031-y">doi: 10.1140/epje/s10189-021-00031-y</a>. Licensed under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>.
 </p>
 
-* **Minimum cilium size [voxel]:** Estimate the minimum size of a cilium: All cilium objects containing less voxels than the minimum specified here will be considered as noise and removed from the image. Note that a cilium traced by ridge detection (a thin line) has far fewer voxels than a full-width mask: check this value when you change the segmentation method.
+* **Minimum cilium size [voxel]:** Estimate the minimum size of a cilium: All cilium objects containing fewer voxels than the minimum specified here will be considered as noise and removed from the image. Note that a cilium traced by ridge detection (a thin line) has far fewer voxels than a full-width mask: check this value when you change the segmentation method.
 
-* **Join pieces closer than [calibrated unit] (0 = off)**, new in v0.2.2: a gap in the staining or in the segmentation can split one cilium into pieces. Pieces whose closest voxels lie within this distance (in the image's unit, e.g. µm) become one cilium, and its skeleton is bridged across the gap, so the length runs through it. In a label image, only pieces with the same label join. A piece smaller than the minimum cilium size joins only a piece of at least that size, so specks cannot chain into long objects. Start with about the largest gap you see inside a cilium (often 0.3-1 µm), and check that no two neighboring cilia are joined. A value below 0 switches joining off (a line in the Log window says so; the run goes on). Read more: [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ#joining-pieces-of-a-cilium).
+* **Join pieces closer than [calibrated unit] (0 = off)**, new in v0.2.2: a gap in the staining or in the segmentation can split one cilium into pieces. Pieces whose closest voxels lie within this distance (in the image's unit, e.g. µm) become one cilium, and its skeleton is bridged across the gap, so the length runs through it. In a label image, only pieces with the same label join. A piece smaller than the minimum cilium size joins only a piece of at least that size, so specks cannot chain into long objects. Start with about the largest gap you see inside a cilium (often 0.3-1 µm), and check that no two neighboring cilia are joined. A value below 0 switches joining off (a line in the Log window says so; the run goes on). Read more: [Label images and joining in CiliaQ](https://github.com/hansenjn/CiliaQ/wiki/Label-images-and-joining-in-CiliaQ#joining-the-pieces-of-a-cilium).
 
 * **Removing incomplete objects at the image borders:** CiliaQ allows to exclude objects that do not lie completely within the imaged field of view. Objects contacting the image borders in x, y, and z are automatically removed if the following option is set as follows:
 
@@ -174,7 +174,7 @@ Both ways are explained below:
 <p align="center">
    <a href="https://user-images.githubusercontent.com/27991883/162586419-af173e9e-9210-4cfc-81c1-0cbdf795edb8.png"><img src="https://user-images.githubusercontent.com/27991883/162586419-af173e9e-9210-4cfc-81c1-0cbdf795edb8.png" width=600px></a>
    <br>
-   Source: Hansen, et al. CiliaQ: a simple, open-source software for automated quantification<br>of ciliary morphology and fluorescence in 2D, 3D, and 4D images. <i>Eur. Phys. J. E_ 44, 18</i> (2021).<br><a href="https://doi.org/10.1140/epje/s10189-021-00031-y">doi: 10.1140/epje/s10189-021-00031-y</a>. Licensed under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>.
+   Source: Hansen, et al. CiliaQ: a simple, open-source software for automated quantification<br>of ciliary morphology and fluorescence in 2D, 3D, and 4D images. <i>Eur. Phys. J. E</i> 44, 18 (2021).<br><a href="https://doi.org/10.1140/epje/s10189-021-00031-y">doi: 10.1140/epje/s10189-021-00031-y</a>. Licensed under <a href=https://creativecommons.org/licenses/by/4.0/>CC BY 4.0</a>.
 </p>
 
 * **Smooth the skeleton path over the reference distance (length, profiles, tangents)**, new in v0.2.2, on by default: the skeleton runs from voxel to voxel, so its path can zigzag, depending on the image resolution and noise level of the image, most of all between the planes of a z-stack. Think of a ramp drawn on squared paper: counted square by square along its steps, it comes out too long; measured along the slope, it is right. Smoothing measures along the slope: the path is smoothed over the *reference distance* (see below) before the length, the bending index, the intensity profiles, the tangents and the curvature are computed. In tests, tilted cilia were measured 21-26 % too long without smoothing, and within -1 to +6 % with it (medians). Keep the reference distance at about 1 µm: a larger distance also smooths real bends, so curved cilia get shorter. Switch smoothing off only to compare with results of v0.2.1 or older, which had no smoothing, and do not pool lengths measured with and without it.
@@ -237,7 +237,7 @@ Both ways are explained below:
 
 * **Save 3D visualizations for whole image:** 
    * If 3D visualization of the noise-filtered reconstruction channel is done, then the file will be saved as filename + suffix "_CQ_RP_3D.png” (static images) or "_CQ_RP_3D.tif” (timelapse images).
-   * If 3D visualization of the detected skeletons is done, then the file will be saved as filename + suffix "_CQ_SKL_3D.png" (static images) or "_CQ_RP_3D.tif” (timelapse images).
+   * If 3D visualization of the detected skeletons is done, then the file will be saved as filename + suffix "_CQ_SKL_3D.png" (static images) or "_CQ_SKL_3D.tif” (timelapse images).
 
 * **Output number format:** Decide between the number format of US (0.00) or Germany (0,00). Note: If you use excel for further data analysis, select this depending on how your excel shows digits.
 --- 

@@ -32,8 +32,10 @@ segmented channel whose intensities match those of the unsegmented copy, and it 
 
 1. **Object extent.** All voxels of the preprocessed image at or above the *threshold for the object extent* can
    belong to an object. The threshold is determined by an [automatic method](Intensity-thresholds-in-CiliaQ-Preparator) or given as a custom value. The stack
-   handling and *Threshold every time step independently* of the main dialog apply to it as for any other threshold.
-   Voxels above the threshold that touch each other, also across planes, form the islands.
+   handling and *Threshold every time step independently* of the main dialog apply to the expansion method as for any other threshold method,
+   except that a separate threshold for each slice is not possible since the objects are expanded in all three dimensions (CiliaQ
+   Preparator then uses the stack histogram).
+   Voxels above the threshold that touch each other, also across planes, form one object.
 2. **Seeds,** from one of three sources:
    - *Ridge detection - filaments (recommended for cilia)*: for cilia and flagella. Each filament found by
      [ridge detection](Ridge-detection-in-CiliaQ-Preparator) is a seed.
@@ -95,8 +97,8 @@ crosshairs and object colours added.
 Three decisions: **the seed source**, **the seed settings** and **the threshold for the object extent**.
 
 1. **Choose the seed source by the shape of your objects.** Cilia and flagella: *Ridge detection*. Basal bodies and
-   other spots: *Spot detection*. Never use spot seeds on cilia: spot detection finds a row of spots along a filament,
-   and the cilium is cut into pieces (in a test on the same image, spot seeds gave 488 objects, ridge seeds 23).
+   other spots: *Spot detection*. Never use spot seeds on cilia: spot detection may report a line of spots on a cilium,
+   and, in turn, the cilium may be cut into pieces.
 2. **Set the seeds as you would set the method itself.** Ridge seeds: the ridge detection dialog opens next, with all
    its settings; find them as on the [ridge detection page](Ridge-detection-in-CiliaQ-Preparator). Spot seeds: measure
    the diameter of a basal body and set the contrast as on the

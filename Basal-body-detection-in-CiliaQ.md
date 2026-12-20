@@ -15,11 +15,12 @@ So what CiliaQ reports as a *basal body without a cilium* is a centrosome (or a 
 the name BB in its dialogs, macro keys and result columns, so that settings, macros and results stay comparable with
 those of earlier versions.
 
-**Metaphorical explanation:** Think of the cilia as boats and the basal bodies as moorings. For every mooring, CiliaQ
-looks for the nearest boat within a rope of a given length (the *maximum distance*). Each mooring is tied to at most
-one boat, and each boat to at most one mooring. A boat that is tied to a mooring is measured from the mooring on, and
-its free end is the tip. Boats without a mooring, and moorings without a boat, can be kept or sent away (the *Remove*
-setting).
+**Metaphorical explanation:** Think of the cilia as boats and the basal bodies as moorings. CiliaQ ties the moorings
+to the boats so that all ropes together are as short as possible, and no rope may be longer than a given length (the
+*maximum distance*). So a mooring is usually tied to its nearest boat, unless another mooring lies even closer to that
+boat. Each mooring is tied to at most one boat, and each boat to at most one mooring. A boat that is tied to a mooring
+is measured from the mooring on, and its free end is the tip. Boats without a mooring, and moorings without a boat,
+can be kept or sent away (the *Remove* setting).
 
 **Requirements:** CiliaQ v0.2.2 (the basal body dialog and its *Help* button). The basal bodies must be segmented, e.g.
 with [spot detection](Spot-detection-in-CiliaQ-Preparator) in CiliaQ Preparator. The image needs a calibration, since
@@ -36,7 +37,8 @@ the distances are given in µm.
    analysis is switched off), it measures to the nearest voxel of the cilium instead. A spot that lies along the
    cilium, e.g. faint basal body stain that a projection brings into one plane with the cilium, is therefore far from
    both ends and does not win against the basal body at the base.
-3. **Pair them.** CiliaQ chooses the pairing with the smallest total distance (the Hungarian method): every basal body
+3. **Pair them.** CiliaQ chooses the pairing for which the squared distances add up to the smallest total (the
+   Hungarian method; squaring the distances favours close pairs): every basal body
    gets at most one cilium, and every cilium at most one basal body. A basal body and a cilium that are farther apart
    than the *maximum distance* are not paired.
 4. **Use the pairs.** For a cilium with a basal body:
@@ -92,7 +94,8 @@ the distances are given in µm.
 - **Minimum BB object size:** *the smallest object that counts as a basal body.*
 - **Increase range for connecting:** *whether diagonal neighbours belong to the same basal body.*
 - **BB channel contains labels:** *one value per basal body, so touching basal bodies stay apart.*
-- **Assign:** *each basal body to the closest cilium* (the only option).
+- **Assign:** *each basal body to the closest cilium* (the only option; CiliaQ chooses the pairs for all basal bodies
+  together, as described in step 3 above).
 - **Max allowed distance:** *the length of the rope*: how far a basal body may be from its cilium.
 - **Remove:** *what happens to cilia and basal bodies without a partner.*
 
