@@ -317,7 +317,7 @@ What you can do:
   that contains crossings, and compare with your usual radius.
 - **Check whether the copy matters for your measurement.** If the copy hangs on its filament as a short side branch,
   the length that CiliaQ measures does not change, because CiliaQ measures the length along the longest path through
-  the filament's skeleton (the longest of the most direct paths between two end points of the skeleton). If the copy is an object of its own and it is hort (does not follow the whole in-focus image), the minimum filament length could be fine-tuned to remove it.
+  the filament's skeleton (the longest of the most direct paths between two end points of the skeleton). If the copy is an object of its own and short (does not follow the whole in-focus filament), the minimum filament length could be fine-tuned to remove it.
 
 **When to switch on the parallel rule:** filaments that often run side by side and are traced as one object. Check
 first that sigma is not set below the derived value: with the derived sigma, filaments a few pixels apart are usually

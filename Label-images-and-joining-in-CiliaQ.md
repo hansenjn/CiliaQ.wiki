@@ -74,8 +74,8 @@ in all). Pieces of different labels are never joined.
 4. Leave the other settings as for masks. One thing to keep in mind is the **minimum cilium size** (in voxels): a
    label image from ridge detection holds thin lines, one to a few voxels wide, so its cilia have far fewer voxels than
    in a full-width mask. In our test on ICC IF z-stacks (0.07 µm / px, 0.7 µm / z-slice), most cilia of 4-8 µm had about 140-290 voxels
-   (110-460 in all), indicating that a minimum cilium size of 100 voxels would be a good minimum size. Keep the default of
-   10 voxels, or set the minimum size from the smallest real cilia in your own images.
+   (110-460 in all), so a minimum cilium size of about 100 voxels would have suited these images. For your own images,
+   start with the default of 10 voxels and raise it to just below the size of the smallest real cilia.
 
 ### Notes that CiliaQ gives
 

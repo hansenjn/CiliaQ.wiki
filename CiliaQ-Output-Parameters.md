@@ -66,7 +66,7 @@ Do not count the rows of the results table to obtain the number of cilia. Depend
  - If you selected *nothing based on BB-cilia-linking* or *cilia without BBs*, basal bodies without a cilium are added as such rows.
  - If you selected *BBs without cilia* or *cilia without BBs and BBs without cilia*, they are not added and are counted in `#BBs excluded:` instead.
 
-To obtain the fraction of ciliated cells, you therefore first obtain the number of ciliated cells, either by subtracting `#BBs excluded:` from `of total #BB:`, or by counting the rows that contain both ciliary and basal body values (depending on your settings), and then divide it by `of total #BB:`. Counting ciliated cells with that method certainly assumes that your segmentation and detection settings for basal bodies and cilia are accurate, i.e., do not include any noise particles, do not miss any cilia or basal bodies, and do never or rarely detect the two centrioles of a cell as two basal body objects.
+To obtain the fraction of ciliated cells, you therefore first obtain the number of ciliated cells, either by subtracting `#BBs excluded:` from `of total #BB:`, or by counting the rows that contain both ciliary and basal body values (depending on your settings), and then divide it by `of total #BB:`. Counting ciliated cells with that method certainly assumes that your segmentation and detection settings for basal bodies and cilia are accurate, i.e., do not include any noise particles, do not miss any cilia or basal bodies, and never or rarely detect the two centrioles of a cell as two basal body objects.
 
 ## Explanation of the different parameters
 
