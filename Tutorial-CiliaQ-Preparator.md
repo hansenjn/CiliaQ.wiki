@@ -205,7 +205,7 @@ measured in *Before you start* (step 5):
 |---|---|---|---|
 | 1. Median filter | 1, only if the image is grainy; off if cilia are only 1–3 pixels wide | 1 | off |
 | 2. Gaussian blur (before the background) | a third to half of the cilium width | 2 | 0.5–1 |
-| 3. Subtract Background | about three times the cilium width, and larger than the bright structures you want to remove beside the cilia, e.g. cell bodies | 15 (about 1 µm) | 6 |
+| 3. Subtract Background | about three times the cilium width, and less than half as wide as the broad bright structures you want to remove beside the cilia, e.g. cell bodies | 15 (about 1 µm) | 6 |
 
 To convert a size in µm into pixels, divide it by the pixel size in µm (*Image › Properties…*): 1 µm at 0.07 µm per
 pixel is 1 / 0.07 ≈ 15 pixels. These values are a start, not a recipe: check the result (see
